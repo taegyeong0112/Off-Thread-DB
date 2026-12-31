@@ -1,6 +1,6 @@
 # Opinion database
 
-A comparison group for Off-Thread: 82,200 student and 38,549 non-student texts from 24 source files, kept apart by source. Nothing else in this repository reads it yet.
+A comparison group for Off-Thread: 350,590 student and 243,469 non-student texts from 26 sources, kept apart by source. Nothing else in this repository reads it yet.
 
 ## Search
 
@@ -11,14 +11,16 @@ python opinion-db/search.py '"cell phone" OR "cell phones"'
 python opinion-db/search.py homework --group non-student --source debate-org-opinions
 ```
 
-The first run takes a few seconds to build a local index that Git ignores. Search in the language of the source.
+`--source debate-org-debates` covers all of its parts. The first run takes about 20 seconds and 800 MB of disk to build a local index that Git ignores. Search in the language of the source.
 
 ## Sources
 
-One SQLite file per source in `sources/`. Every file uses the tables in [schema.sql](schema.sql).
+One SQLite file per source in `sources/`. The two largest sources are split into numbered parts because GitHub rejects files over 100 MB. Each debate stays whole within one part. Every file uses the tables in [schema.sql](schema.sql).
 
 | File | Contents | Student | Non-student | Language | License |
 | --- | --- | ---: | ---: | --- | --- |
+| `debate-org-comments-1` to `-3` | [Comments under debate.org debates, 2008-2018](https://zenodo.org/records/13887286) | 138,729 | 134,518 | en | CC BY-NC-SA 3.0 |
+| `debate-org-debates-1` to `-5` | [debate.org debate rounds, 2007-2018](https://zenodo.org/records/13887286) | 129,661 | 70,402 | en | CC BY-NC-SA 3.0 |
 | `persuade2` | [US essays, grades 6-12](https://github.com/scrosseye/persuade_corpus_2.0) | 13,145 | 0 | en | CC BY 4.0 |
 | `debate-org-opinions` | [debate.org answers to questions, 2007-2017](https://zenodo.org/records/13887286) | 16,292 | 19,612 | en | CC BY-NC-SA 3.0 |
 | `asap2` | [US test essays, grades 6-10](https://github.com/scrosseye/asap_2.0) | 9,747 | 0 | en | CC BY 4.0 |
@@ -55,14 +57,14 @@ Changes made to every source: texts were filtered and put into the shared tables
 | `grp` | `학생` (student) or `비학생` (non-student) |
 | `grp_basis`, `grp_confidence` | Why the text was placed in that group, and how sure that is |
 | `context_id` | The question, prompt or discussion the text answers, in `contexts` |
-| `own_stance` | `support`, `oppose` or `neutral`, only when the author chose it. Empty means unknown, not neutral. |
+| `own_stance` | `support`, `oppose` or `neutral`, only when the author chose it. Empty means unknown, not neutral. When `own_stance_basis` is `debate_side`, it is the side taken in a debate and may differ from the author's real view. |
 | `same_text_count` | How many identical copies were merged |
 
 `post_links` holds replies. Its `target_id` is empty when the other text was left out. The `propositions`, `axes`, `axis_scores` and `stance_labels` tables are empty, ready for later analysis.
 
 ## Limits
 
-- **Most texts have no stance.** They need a `support`, `oppose`, `neutral` or `unresolved` label for a specific target before they can be compared with comments under the [demo contract](../docs/CONTRACT.md).
+- **Many texts have no stance.** They need a `support`, `oppose`, `neutral` or `unresolved` label for a specific target before they can be compared with comments under the [demo contract](../docs/CONTRACT.md).
 - **Neither group is a representative sample.** Many texts are school assignments or survey answers, not comments.
 - **Debate.org groups rest on unverified profile ages.** Ages 13 to 18 count as student and 25 or older as non-student.
 - **Filtering is by keyword.** Some sensitive text or names of other people can remain. Delete a row if someone asks.

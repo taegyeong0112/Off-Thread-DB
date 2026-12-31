@@ -40,7 +40,7 @@ def search(query, group=None, source=None, limit=10):
     if group:
         sql, values = sql + ' and grp = ?', values + [GROUPS[group]]
     if source:
-        sql, values = sql + ' and file = ?', values + [source]
+        sql, values = sql + " and (file = ? or file glob ? || '-[0-9]')", values + [source, source]
     return sqlite3.connect(INDEX).execute(sql + ' order by rank limit ?', values + [limit]).fetchall()
 
 
@@ -48,7 +48,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('query', help='SQLite FTS5 query, in the language of the source')
     parser.add_argument('--group', choices=GROUPS)
-    parser.add_argument('--source', help='file name in sources/ without .db')
+    parser.add_argument('--source', help='file name in sources/ without .db or the part number')
     parser.add_argument('--limit', type=int, default=10)
     args = parser.parse_args()
     for file, id_, grp, who, lang, stance, title, text in search(args.query, args.group, args.source, args.limit):

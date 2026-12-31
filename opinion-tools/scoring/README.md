@@ -40,9 +40,21 @@ AI를 손으로 부를 때: `find spec.json c.json --db 폴더` → `prompts c.j
 - counts: matched(단어가 맞은 글), judged(읽은 글), failed(AI 답이 잘못돼 뺀 글), off_topic, points, null_by_axis
 - 분포는 DB에 있는 글의 분포다. 여론의 비율이 아니다.
 
+## 집단별 통계와 빠진 의견 (point_stats.py)
+```
+python3 point_stats.py groups points.json --by group -o stats.json
+python3 point_stats.py missing points.json comments.json -o missing.json
+```
+- groups: 집단마다 글 수, 양쪽 비율과 95% 범위, 다섯 단계 분포. `--by school`처럼 점에 있는 아무 열쇠로 나눌 수 있다. 20개보다 적은 집단은 '자료 부족'(enough=false)으로 두고 비율을 내지 않는다.
+- differences: 그냥 비교한 차이와, 같은 출처 안에서만 비교한 차이. 출처마다 쓰는 사람과 말투가 달라서 집단 차이는 clear(같은 출처 안에서도 뚜렷함)일 때만 말한다.
+- missing: 바깥 글은 많은데 댓글은 드문 구역(빨간 상자) 하나와 대표 글. comments.json은 댓글을 같은 축으로 채점한 같은 형식의 파일이다. 같은 토론의 글은 바깥 글에서 뺀다. clear가 false면 우연일 수 있으니 화면에서 단정하지 말 것.
+- 화면에서 고른 구역의 글이 필요하면 `missing(ref, comments, axes, box=[[-1,-.5],[0,.5],[-1,0]])`.
+- 사이트마다 분위기가 달라서, 빠진 의견이 '사이트 차이'일 수 있다. 예: 해커뉴스 휴대폰 토론은 모든 출처와 견주면 clear=true(우연일 확률 0.9%)지만 해커뉴스끼리 견주면 false(63%)다. 결과를 보여줄 때 무엇과 견줬는지 함께 적을 것.
+- `--only group=학생`이나 `--only source.file=해커뉴스_학교·청소년·AI`로 바깥 글을 좁힌다.
+
 ## 파일
 - spec_phone.json, spec_phone_4axes.json: 주제 '학교 휴대폰 금지'의 입력 예시
 - spec_rights_internet.json, spec_rights_petition.json: 주제 '학생의 인권과 교권 중 무엇을 더 존중해야 하는가?'의 입력 예시
-- 시험: `python3 test_opinion_points.py`. 시험에 쓰인 글은 모두 지어낸 글이다.
+- 시험: `python3 test_opinion_points.py`, `python3 test_point_stats.py`. 시험에 쓰인 글은 모두 지어낸 글이다.
 - 채점 결과(points_*.json)와 댓글 예시에는 실제 글이 들어 있어 이 레포에 넣지 않았다.
 - opinion_points.py는 `출처별 의견 DB` 원본의 표 구조를 읽는다. DB 폴더는 `--db`로 준다.

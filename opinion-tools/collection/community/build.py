@@ -1,7 +1,7 @@
 # raw/*.jsonl → 커뮤니티별 DB. python3 build.py bluesky|lemmy|stackexchange|hackernews
 import json,sys,re,os,csv,glob,collections
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','shared'))
-from common import *;from group import who;import issues as I
+from common import *;import issues as I
 from stance import ST,SIDE
 N=sys.argv[1]
 CF={'bluesky':(71,'커뮤니티_블루스카이','Bluesky 공개 글 (2025-12~2026-12, 사회 이슈 검색)','https://bsky.app (공식 API api.bsky.app)','개발자 규칙: 삭제 요청을 처리할 방법이 있어야 함. 글의 저작권은 쓴 사람','링크와 짧은 인용만. 원문 묶음을 공개 레포에 올리지 말 것'),
@@ -9,7 +9,7 @@ CF={'bluesky':(71,'커뮤니티_블루스카이','Bluesky 공개 글 (2025-12~20
 'stackexchange':(73,'커뮤니티_스택익스체인지_최근','Stack Exchange 9개 게시판의 사회 이슈 질문·답변 (주로 2026-04 이후)','https://api.stackexchange.com','CC BY-SA 4.0. 공개할 때 원글 주소와 글쓴이 표시 필요','조건부 (출처 표시, 같은 조건)'),
 'hackernews':(74,'커뮤니티_해커뉴스_사회이슈','Hacker News 사회 이슈 글타래의 댓글 (2025-01~2026-08, 그 뒤는 실행한 날 순위에 있던 글)','https://news.ycombinator.com (공식 API, 옛 글은 huggingface.co/datasets/open-index/hacker-news)','사본은 ODC-By 1.0. 댓글의 저작권은 쓴 사람','원문을 공개 레포에 올리지 말 것')}[N]
 no,fn,name,url,lic,pub=CF
-d=DB(fn,('c_'+N,name,url,lic,pub,'2026-12-31','글쓴이가 글에서 스스로 밝힌 신분만 사용. 밝히지 않았으면 미상.','글쓴이 이름·번호는 받지 않음(author_no 비어 있음). 같은 사람이 여러 글을 썼을 수 있음. 이슈 판별은 단어 기준(issues 표). 커뮤니티 이용자의 의견이며 전체 여론이 아님.'),no)
+d=DB(fn,('c_'+N,name,url,lic,pub,'2026-12-31','글쓴이 신분을 판별하지 않음','글쓴이 이름·번호는 받지 않음(author_no 비어 있음). 같은 사람이 여러 글을 썼을 수 있음. 이슈 판별은 단어 기준(issues 표). 커뮤니티 이용자의 의견이며 전체 여론이 아님.'),no)
 d.c.executescript('''create table issues(issue text primary key,name text,question text,words text);
 create table post_issues(post_id integer references posts,issue text references issues,basis text);
 create table post_meta(post_id integer primary key references posts,community text,kind text,created_utc text,collected_utc text,likes integer,dislikes integer,replies integer,shares integer,bot_label integer,link_share integer,repeat_n integer,query text,stance_query text);
@@ -26,7 +26,6 @@ if N=='bluesky':
 def cl(t):
     t=re.sub(r'<pre>.*?</pre>',' [코드] ',t or '',flags=re.S);t=re.sub(r'<a [^>]*>.*?</a>',' [link] ',t,flags=re.S);t=re.sub(r'!?\[([^\]]*)\]\(https?:[^)]*\)',r'\1 [link]',t)
     t=re.sub(r'\b[\w-]+(?:\.[\w-]+)+/\S*(?:\.\.\.|…)?','[link]',t);t=clean(t,True);return re.sub(r'@[\w-]+(?:\.[\w-]+)*(?:@[\w.-]+)?','@[name]',re.sub(r'\b[\w-]+(?:\.[\w-]+)*\.bsky\.social\b','[name]',t))
-noq=lambda t:re.sub(r'(?:^|<p>|\n)\s*(?:&gt;|>).*?(?=<p>|\n|$)',' ',t or '',flags=re.S)
 R=[];S=set();drop=collections.Counter()
 for f in fs:
     for l in open(f):
@@ -53,8 +52,8 @@ for r,t,B in R:
     if N=='bluesky':ck=r['q'];ti='Bluesky 검색: '+I.KO[ck];kd='search'
     else:ck=r['root'];ti=clean(r['title']);kd='question' if N=='stackexchange' else 'thread'
     if ck not in X:X[ck]=d.ctx(kd,ti,None,', '.join(I.KO[k] for k in (B if N=='bluesky' else I.tag(r['title']))) or None,None if N=='bluesky' else y)
-    w=who(cl(noq(r['text'])));z,tr=(t,0) if len(t)<=2500 else (t[:2500].rsplit(' ',1)[0],1);n=C[key(t)]
-    i=d.post(context_id=X[ck],kind={'질문':'question','답변':'answer','새 글':'post','인용':'quote_post'}.get(r['kind'],'comment'),grp=w[0],grp_basis=w[1],grp_confidence=w[2],who=w[3],year=y,lang=r.get('lang') or 'en',text=z,truncated=tr,same_text_count=n)
+    z,tr=(t,0) if len(t)<=2500 else (t[:2500].rsplit(' ',1)[0],1);n=C[key(t)]
+    i=d.post(context_id=X[ck],kind={'질문':'question','답변':'answer','새 글':'post','인용':'quote_post'}.get(r['kind'],'comment'),grp='미상',grp_basis='신분을 판별하지 않음',grp_confidence=None,who=None,year=y,lang=r.get('lang') or 'en',text=z,truncated=tr,same_text_count=n)
     M[r['id']]=i;M[r.get('num') or r['id']]=i;U.writerow([i,r['id']])
     for k,b in B.items():d.c.execute('insert into post_issues values(?,?,?)',(i,k,b))
     ls=int(bool(r.get('link_title')) or '[link]' in t)

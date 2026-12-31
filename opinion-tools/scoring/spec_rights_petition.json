@@ -1,0 +1,51 @@
+{
+ "version": "axis-points-1",
+ "topic": "학생의 인권과 교권 중 무엇을 더 존중해야 하는가?",
+ "search": [
+  [
+   "student rights",
+   "students' rights",
+   "student's rights",
+   "rights of students",
+   "rights of the student",
+   "teacher authority",
+   "teacher's authority",
+   "teachers' authority",
+   "authority of teachers",
+   "authority of the teacher",
+   "교권",
+   "학생인권",
+   "학생 인권",
+   "학생의 인권",
+   "학생들의 인권"
+  ]
+ ],
+ "axes": [
+  {
+   "id": "stance",
+   "name": "입장",
+   "low": "학생 인권을 더 존중해야 한다",
+   "high": "교권을 더 존중해야 한다"
+  },
+  {
+   "id": "aggression",
+   "name": "공격성",
+   "low": "온건",
+   "high": "공격적"
+  },
+  {
+   "id": "evidence",
+   "name": "근거 수준",
+   "low": "주장만",
+   "high": "근거 제시"
+  }
+ ],
+ "options": {
+  "candidates": 75,
+  "read_chars": 450,
+  "genres": [
+   "청원·공공 의견"
+  ],
+  "max_source_share": 0.8
+ }
+}

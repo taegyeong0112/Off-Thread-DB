@@ -1,0 +1,18 @@
+# 실제 글, 원글 주소, 글 번호가 들어 있는 파일은 올리지 않는다
+points_*.json
+missing_*.json
+groups_*.json
+comments*.json
+labels.json
+보정표본/
+원글번호_*.csv
+*.xlsx
+*.db
+*.jsonl
+*.tar.gz
+raw/
+hnold/
+hntext/
+out/
+dl/
+__pycache__/

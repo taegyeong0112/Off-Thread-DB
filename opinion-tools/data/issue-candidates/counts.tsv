@@ -1,0 +1,1009 @@
+id	field	statement	posts	블루스카이	해커뉴스_사회이슈	노스트르	레미	레딧	마지널레볼루션	마지널레볼루션_2019년까지	바이오로고스	카토크	쿼터투스리	피스풀사이언스	스택익스체인지_최근
+voter_id	선거	Supports requiring photo ID to vote	656	223	175	12	0	38	66	142	0	0	0	0	0
+proof_citizenship	선거	Supports requiring proof of citizenship to register to vote	84	32	17	2	0	22	6	5	0	0	0	0	0
+mail_voting	선거	Supports voting by mail	371	45	96	2	0	49	156	22	0	1	0	0	0
+electoral_college	선거	Wants to abolish the electoral college	1398	760	236	10	3	34	185	166	0	0	0	1	3
+gerrymander	선거	Wants to ban gerrymandering	1596	676	355	18	6	298	90	153	0	0	0	0	0
+ranked_choice	선거	Supports ranked choice voting	591	296	112	1	2	27	132	16	0	0	0	5	0
+campaign_money	선거	Wants limits on money in politics	335	108	75	0	0	26	37	89	0	0	0	0	0
+filibuster	선거	Wants to end the filibuster	366	64	38	1	3	44	92	124	0	0	0	0	0
+court_expand	선거	Supports expanding the Supreme Court	124	36	22	0	0	14	30	22	0	0	0	0	0
+election_2020	선거	Says the 2020 election was legitimate	448	46	41	0	0	92	244	24	0	0	0	1	0
+third_term	선거	Trump should be allowed to serve a third term.	158	6	42	0	0	78	19	13	0	0	0	0	0
+impeach	선거	Wants Trump impeached	1236	245	148	3	2	217	278	340	0	0	0	3	0
+border_wall	이민	Supports building the border wall	183	11	20	1	0	9	52	90	0	0	0	0	0
+birthright	이민	Supports birthright citizenship	404	9	91	0	0	193	63	48	0	0	0	0	0
+sanctuary	이민	Supports sanctuary cities	116	4	46	0	0	13	31	20	0	2	0	0	0
+ice_abolish	이민	Wants to abolish ICE	164	143	10	0	0	5	3	3	0	0	0	0	0
+ice_masks	이민	Says ICE agents should not wear masks	87	21	36	0	0	16	13	1	0	0	0	0	0
+national_guard	이민	Supports sending the National Guard to cities	287	44	56	1	0	79	82	24	1	0	0	0	0
+h1b	이민	Supports H-1B visas	1548	4	786	0	0	140	406	212	0	0	0	0	0
+assault_ban	총기	Supports banning assault weapons	524	125	50	4	0	43	84	216	0	0	0	2	0
+concealed_carry	총기	Supports concealed carry	156	23	26	0	0	14	40	49	4	0	0	0	0
+student_debt	경제	Supports student loan forgiveness	521	155	86	12	0	48	162	58	0	0	0	0	0
+free_college	교육	Supports free college	349	98	31	4	0	25	73	118	0	0	0	0	0
+rent_control	경제	Supports rent control	935	170	294	2	0	6	255	208	0	0	0	0	0
+build_housing	경제	Wants zoning loosened to build more housing	1713	117	658	7	0	48	551	332	0	0	0	0	0
+childcare	경제	Supports government funded childcare	238	36	41	0	0	59	47	55	0	0	0	0	0
+paid_leave	경제	Supports mandatory paid parental leave	322	32	27	1	0	113	72	77	0	0	0	0	0
+four_day	경제	Supports a four day work week	192	54	102	5	0	5	16	10	0	0	0	0	0
+right_to_work	경제	Supports right-to-work laws	175	28	54	0	0	19	31	43	0	0	0	0	0
+socialism	경제	Likes socialism	905	71	93	8	1	135	290	307	0	0	0	0	0
+welfare	경제	Supports welfare programs	1789	50	129	3	0	121	463	1023	0	0	0	0	0
+snap_work	경제	Supports work requirements for food stamps	566	25	45	1	0	98	93	302	0	2	0	0	0
+estate_tax	경제	Opposes the estate tax	680	23	59	4	0	25	223	346	0	0	0	0	0
+tip_tax	경제	Supports no tax on tips	483	27	81	0	0	45	145	185	0	0	0	0	0
+drug_prices	의료	Supports government negotiating drug prices	667	41	29	1	0	34	279	280	1	1	0	1	0
+obamacare	의료	Supports Obamacare	3557	198	336	0	1	389	353	2279	0	0	0	1	0
+insurer_denial	의료	Health insurance companies denying treatment is a major problem	240	31	40	1	1	26	45	95	0	1	0	0	0
+contraception	의료	Supports access to birth control	839	33	60	1	0	69	284	387	0	0	0	5	0
+abortion_pill	의료	Supports access to abortion pills	71	19	18	10	0	2	19	3	0	0	0	0	0
+covid_mandate	의료	COVID vaccine mandates were right.	243	26	29	4	0	16	164	0	3	0	0	1	0
+mask_mandate	의료	Supports mask mandates	1113	21	33	1	0	27	973	14	34	9	1	0	0
+decriminalize_hard	사법	Supports decriminalizing all drugs	1287	495	207	25	1	68	179	311	0	0	1	0	0
+psychedelics	사법	Supports legalizing psychedelics	274	14	23	1	0	45	109	82	0	0	0	0	0
+vape_ban	사법	Supports banning vapes	189	7	45	0	0	53	44	40	0	0	0	0	0
+defund_police	사법	Supports defunding the police	342	67	67	0	0	13	193	1	0	1	0	0	0
+body_cameras	사법	Supports police body cameras	217	48	67	2	0	20	51	28	0	1	0	0	0
+private_prisons	사법	Wants private prisons abolished	188	52	34	1	0	31	16	54	0	0	0	0	0
+tough_crime	사법	Wants harsher punishment for criminals	150	13	21	0	0	28	44	44	0	0	0	0	0
+dp_fair	사법	The death penalty is applied fairly.	76	34	18	4	0	8	1	11	0	0	0	0	0
+same_sex	사회	Supports same-sex marriage	1154	526	85	15	1	56	126	339	0	0	0	3	3
+gender_care	사회	Wants to ban gender-affirming care for minors	338	41	41	0	0	202	50	4	0	0	0	0	0
+trans_military	사회	Supports transgender people serving in the military	33	9	3	0	0	11	4	6	0	0	0	0	0
+trans_bathroom	사회	Wants bathrooms restricted by birth sex	122	14	12	0	0	41	14	41	0	0	0	0	0
+reparations	사회	Supports reparations for slavery	685	47	29	6	0	62	356	184	1	0	0	0	0
+columbus	사회	Supports Indigenous Peoples' Day	150	16	20	1	0	15	69	27	0	2	0	0	0
+christian_nation	사회	Says America is a Christian nation	661	474	41	17	1	42	45	15	12	0	0	12	2
+hate_speech	사회	Supports banning hate speech	455	99	160	73	0	36	38	48	0	0	0	0	1
+campus_protest	교육	Supports student protesters	189	22	76	0	0	11	43	37	0	0	0	0	0
+social_moderation	기술	Wants social media to remove misinformation	71	2	37	1	0	3	24	1	1	0	0	2	0
+low_birthrate	사회	Says falling birth rates are a serious problem	1745	46	254	6	0	154	776	508	1	0	0	0	0
+legacy_admission	교육	Opposes legacy admissions	199	49	52	0	0	6	45	47	0	0	0	0	0
+charter	교육	Supports charter schools	758	124	53	3	0	250	122	206	0	0	0	0	0
+homeschool	교육	Supports homeschooling	980	38	140	3	0	493	167	132	7	0	0	0	0
+dept_education	교육	Wants to abolish the Department of Education	303	157	28	20	0	25	39	33	0	0	0	1	0
+public_broadcast	교육	Wants to defund NPR and PBS	333	10	28	0	0	40	95	157	0	3	0	0	0
+standard_tests	교육	Supports standardized tests like the SAT	784	4	58	0	0	101	285	336	0	0	0	0	0
+college_worth	교육	Says college is worth it	212	3	31	0	0	67	39	72	0	0	0	0	0
+crt_schools	교육	Supports teaching about racism and slavery in school	179	14	4	0	0	30	112	19	0	0	0	0	0
+homework	교육	Says homework is useless or too much	338	16	131	0	0	140	26	24	0	0	0	1	0
+nato	외교	Supports NATO	556	130	114	6	0	80	166	59	0	0	0	1	0
+ukraine_nato	외교	Supports Ukraine joining NATO	321	90	86	11	0	25	97	12	0	0	0	0	0
+iran_strike	외교	Supports military strikes on Iran	895	182	330	17	0	24	211	128	0	0	0	2	1
+venezuela	외교	Supports US military action in Venezuela	1911	95	200	11	0	729	398	476	0	2	0	0	0
+greenland	외교	Supports the US acquiring Greenland	1100	89	349	2	0	119	458	77	1	1	0	4	0
+foreign_aid	외교	Wants foreign aid cut	489	20	64	3	0	60	214	128	0	0	0	0	0
+military_spend	외교	Supports higher military spending	955	67	132	6	0	51	256	443	0	0	0	0	0
+palestine_state	외교	Supports a Palestinian state	349	70	177	8	0	20	44	30	0	0	0	0	0
+genocide	외교	Says Israel is committing genocide in Gaza	1584	516	854	44	7	106	45	12	0	0	0	0	0
+taiwan	외교	Wants the US to defend Taiwan	410	10	139	1	0	18	209	33	0	0	0	0	0
+nukes	외교	Wants nuclear weapons abolished	311	35	129	2	1	5	74	65	0	0	0	0	0
+draft	외교	Supports a military draft	297	10	42	3	0	27	96	118	0	1	0	0	0
+epstein	기타	The government should release all the Epstein files.	655	171	85	11	4	334	43	1	0	0	0	6	0
+doge	기타	Supports DOGE	484	8	143	0	0	36	293	4	0	0	0	0	0
+snowden	기타	Says Snowden is a hero	269	1	91	5	1	28	33	110	0	0	0	0	0
+tiktok_ban	기술	Supports banning TikTok	238	2	166	1	0	7	61	0	0	1	0	0	0
+ai_art	기술	Says AI training on art without permission is theft	467	80	225	10	11	24	83	19	0	0	14	0	1
+ai_jobs	기술	Says AI will destroy jobs	685	104	261	6	1	94	208	11	0	0	0	0	0
+ai_harm	기술	Says AI is harmful to society	507	67	205	2	1	40	176	13	1	0	1	0	1
+data_centers	기술	Opposes data centers being built	1315	169	947	24	2	59	108	5	0	1	0	0	0
+prediction_markets	기술	Says prediction markets are gambling	775	144	451	45	0	6	90	37	0	0	2	0	0
+crypto	기술	Wants cryptocurrency regulated	307	11	39	18	0	6	198	35	0	0	0	0	0
+space_mars	기술	Supports sending humans to Mars	159	3	16	0	0	1	62	77	0	0	0	0	0
+gambling_ads	기술	Wants gambling ads banned	259	78	145	3	0	4	11	4	0	0	14	0	0
+lottery	사회	Defends the lottery	899	24	121	0	1	41	243	466	0	1	2	0	0
+casino	사회	Supports legal casinos	134	12	33	0	0	12	28	42	0	1	6	0	0
+lab_meat	기술	Supports lab-grown meat	243	100	54	6	0	0	70	13	0	0	0	0	0
+vegetarian	기술	Says people should eat less meat	1036	161	243	8	1	19	232	366	3	0	0	1	2
+big_government	경제	We should have a bigger government providing more services.	97	6	36	1	0	5	19	30	0	0	0	0	0
+gov_waste	경제	Government is almost always wasteful and inefficient.	50	3	17	1	0	4	21	4	0	0	0	0	0
+corp_profit	경제	Corporations make too much profit.	119	47	43	1	0	9	9	10	0	0	0	0	0
+aid_dependency	경제	Government aid to the poor does more harm than good by making people dependent.	921	29	60	4	0	44	232	551	0	1	0	0	0
+inequality	경제	There is too much economic inequality.	304	34	188	2	1	9	22	48	0	0	0	0	0
+hard_work	경제	Most people can get ahead if they are willing to work hard.	91	14	48	0	0	8	8	12	0	1	0	0	0
+econ_fair	경제	The economic system is generally fair to most Americans.	677	103	336	10	2	57	93	76	0	0	0	0	0
+free_trade	경제	America has gained more than it has lost from free trade.	802	23	369	1	0	25	196	187	0	0	0	0	1
+social_security	경제	Social Security benefits should not be cut.	635	125	190	2	0	30	127	160	0	1	0	0	0
+infrastructure	경제	The government should spend more on roads and bridges.	112	19	51	1	0	5	12	19	0	5	0	0	0
+science_funding	교육	The government should spend more on scientific research.	128	10	68	0	0	2	30	12	2	0	0	3	1
+school_funding	교육	The government should spend more on education.	194	60	59	1	0	10	20	41	0	2	0	1	0
+space_spending	기술	The government should spend more on space exploration.	178	15	78	1	2	10	31	40	0	0	0	1	0
+parks	경제	The government should spend more on parks.	59	12	16	1	0	2	15	11	1	1	0	0	0
+addiction	의료	The government should spend more on dealing with drug addiction.	294	37	95	2	0	34	70	55	0	0	0	1	0
+voting_right	선거	Voting is a fundamental right that should not be restricted.	412	161	135	2	3	20	36	53	0	2	0	0	0
+illegal_voting	선거	Ineligible people are successfully kept from voting in our elections.	381	52	88	3	0	23	126	88	0	0	0	0	1
+compromise	선거	Compromise in politics is just selling out.	229	98	62	0	6	19	24	20	0	0	0	0	0
+two_parties	선거	There is hardly any difference between the two parties.	194	47	103	1	2	23	10	7	1	0	0	0	0
+us_democracy	선거	Democracy in the United States is working well.	441	80	260	5	5	8	39	42	0	0	0	0	2
+us_greatest	사회	The United States is one of the greatest countries in the world.	42	6	27	0	0	3	3	3	0	0	0	0	0
+trust_press	기타	The news media can be trusted.	234	33	121	1	0	15	30	27	2	3	0	2	0
+trust_court	기타	The Supreme Court can be trusted.	1187	271	572	11	3	97	141	79	1	1	0	10	1
+trust_congress	기타	Congress can be trusted.	1512	423	670	6	7	141	176	86	1	0	0	1	1
+trust_banks	기타	Banks can be trusted.	529	45	287	30	0	16	68	83	0	0	0	0	0
+trust_bigbiz	기타	Big business can be trusted.	229	37	156	0	0	11	12	11	0	2	0	0	0
+trust_science	기타	Scientists can be trusted.	523	39	215	2	0	18	65	84	57	1	0	42	0
+trust_medicine	의료	The medical profession can be trusted.	131	31	53	0	0	8	17	19	2	0	0	1	0
+trust_military	기타	The military can be trusted.	674	109	336	3	1	52	86	84	2	1	0	0	0
+churches_good	사회	Churches have a positive effect on the country.	874	408	162	24	5	29	79	70	63	0	0	32	2
+tech_companies	기술	Technology companies have a positive effect on the country.	806	78	621	5	1	13	49	38	0	0	1	0	0
+colleges_good	교육	Colleges and universities have a positive effect on the country.	880	95	374	1	0	27	222	156	1	0	0	4	0
+public_schools	교육	Public schools have a positive effect on the country.	1494	362	319	4	3	263	263	268	2	1	0	9	0
+united_nations	외교	The United Nations is good.	32	4	18	1	0	1	4	4	0	0	0	0	0
+european_union	외교	The European Union is good.	2067	115	1675	14	1	46	114	98	0	0	0	1	3
+china_view	외교	China is good.	1465	64	1034	3	0	33	174	140	8	9	0	0	0
+china_tough	외교	The US should get tougher with China on economic issues.	443	17	317	38	0	4	46	19	0	2	0	0	0
+foreign_students	교육	It is good for US universities to accept international students.	244	17	136	0	0	4	59	28	0	0	0	0	0
+world_affairs	외교	America should focus on problems at home instead of overseas.	125	11	48	43	0	12	5	5	0	1	0	0	0
+peace_strength	외교	The best way to ensure peace is military strength.	69	25	33	2	0	3	5	1	0	0	0	0	0
+legal_immigration	이민	The US should admit more legal immigrants.	4146	73	1178	10	0	632	1030	1220	0	0	0	2	1
+citizenship_path	이민	Undocumented immigrants should get a path to citizenship.	209	14	38	2	0	41	40	73	0	0	0	0	1
+immig_identity	이민	If America is too open to immigrants we risk losing our identity.	304	4	82	2	0	35	72	109	0	0	0	0	0
+immig_crime	이민	Immigrants increase crime.	259	30	81	1	0	33	58	56	0	0	0	0	0
+immig_jobs	이민	Immigrants take jobs away from Americans.	179	13	55	1	0	34	27	49	0	0	0	0	0
+immig_economy	이민	Immigrants are good for the economy.	788	40	171	1	0	63	235	278	0	0	0	0	0
+race_attention	사회	There is too much attention paid to race.	58	5	20	0	0	13	8	12	0	0	0	0	0
+racial_equality	사회	The country has not gone far enough in giving Black people equal rights.	54	10	12	0	0	8	14	9	1	0	0	0	0
+white_privilege	사회	White people benefit from advantages that Black people do not have.	81	21	16	0	0	14	11	19	0	0	0	0	0
+blm	사회	I support the Black Lives Matter movement.	179	52	27	2	3	3	64	28	0	0	0	0	0
+slavery_history	사회	Paying more attention to the history of slavery and racism is good for society.	960	186	360	3	0	84	170	146	7	1	0	0	3
+women_obstacles	사회	Women still face significant obstacles to getting ahead.	43	9	11	0	0	4	12	7	0	0	0	0	0
+harassment	사회	Men getting away with sexual harassment is a major problem.	66	17	29	0	0	6	3	11	0	0	0	0	0
+feminism	사회	I am a feminist.	111	26	30	3	0	3	23	25	0	0	0	1	0
+birth_sex	사회	Whether someone is a man or a woman is determined by sex at birth.	26	3	12	0	0	7	2	1	0	0	0	0	1
+trans_acceptance	사회	Greater acceptance of transgender people is good for society.	959	541	161	4	1	185	36	29	0	0	0	2	0
+gay_ok	사회	Same-sex relations are not wrong.	23	4	6	0	0	1	6	6	0	0	0	0	0
+premarital	사회	Sex before marriage is not wrong.	9	2	3	0	0	0	3	1	0	0	0	0	0
+affairs	사회	Extramarital affairs are always wrong.	23	5	6	1	0	0	6	4	1	0	0	0	0
+marriage_priority	사회	Society is better off if people make marriage and children a priority.	397	31	134	8	0	22	106	95	0	0	0	1	0
+stay_home	사회	Children are better off when a parent stays home.	66	5	25	0	0	10	12	14	0	0	0	0	0
+spanking	사회	Children sometimes need a good hard spanking.	17	6	4	0	0	3	3	1	0	0	0	0	0
+sex_education	교육	Sex education should be taught in public schools.	49	14	18	0	0	5	5	7	0	0	0	0	0
+divorce	사회	Divorce should be easier to get.	81	10	26	2	0	5	18	20	0	0	0	0	0
+school_prayer	교육	Public schools should not be allowed to require prayer.	20	9	2	0	1	1	2	3	1	0	0	1	0
+god_moral	사회	Belief in God is essential to being moral.	77	18	26	1	0	2	7	5	8	0	0	10	0
+evolution	사회	Humans have evolved over time.	181	8	64	0	0	0	23	23	27	0	0	30	6
+bible_literal	사회	The Bible is the literal word of God.	223	55	64	3	13	4	18	3	39	0	0	23	1
+afterlife	사회	There is life after death.	25	5	9	0	0	0	4	0	2	0	0	5	0
+free_speech	사회	Even racists should be allowed to speak in public.	3025	356	1646	198	2	190	353	258	4	0	0	10	8
+campus_speech	교육	Colleges should let people speak freely even if it offends students.	117	15	24	6	0	1	40	31	0	0	0	0	0
+offended	사회	People being too easily offended is a major problem.	37	1	16	0	0	5	4	11	0	0	0	0	0
+prison_time	사법	People convicted of crimes spend too much time in prison.	350	55	175	2	2	15	40	57	0	1	0	3	0
+police_force	사법	There are situations where it is okay for police to hit a citizen.	668	454	64	10	0	11	82	47	0	0	0	0	0
+more_guns	총기	More guns in the country is bad for society.	1157	157	307	10	1	165	196	312	4	3	0	2	0
+guns_kill	총기	People who want to kill are less likely to do it without a gun.	90	10	39	2	0	9	14	14	2	0	0	0	0
+gun_permit	총기	People should need a police permit to buy a gun.	148	45	31	3	0	24	16	23	0	5	0	1	0
+gmo	의료	Genetically modified foods are worse for your health.	56	8	7	1	0	1	17	21	1	0	0	0	0
+additives	의료	Additives in food pose a serious risk to health.	48	4	35	0	0	8	1	0	0	0	0	0	0
+pesticides	의료	Eating food grown with pesticides is a health risk.	37	9	16	1	0	3	5	3	0	0	0	0	0
+gene_edit	의료	Gene editing to treat a serious disease in a baby is appropriate.	29	0	15	1	0	3	6	2	1	0	0	1	0
+overmedication	의료	People rely too much on prescription drugs they do not need.	173	35	45	2	0	13	38	39	1	0	0	0	0
+medical_cost	의료	The cost of medical treatment is a big problem.	528	114	128	1	2	50	61	171	0	1	0	0	0
+covid_lockdown	의료	There should have been more COVID restrictions.	269	15	50	3	0	8	176	0	12	2	0	3	0
+robot_work	기술	Robots doing much of the work would be good for the country.	418	44	231	1	0	14	55	70	0	3	0	0	0
+ai_hiring	기술	Computers should not make hiring decisions.	43	5	31	0	0	4	2	1	0	0	0	0	0
+safety_driver	기술	Driverless cars should be required to have a person who can take control.	706	54	512	12	0	0	46	66	0	10	0	0	6
+social_news	기타	News on social media is accurate.	25	1	19	0	0	0	3	2	0	0	0	0	0
+misinformation	기타	Steps should be taken to restrict misinformation.	331	51	192	4	0	13	46	6	10	0	0	9	0
+factcheck	기타	Fact-checkers deal fairly with all sides.	96	11	71	1	0	2	3	3	3	1	0	1	0
+media_bias	기타	News organizations favor one side.	217	40	141	1	0	5	17	12	0	0	0	1	0
+internet_right	기술	The government should provide high-speed internet access for all.	138	5	117	1	0	0	8	7	0	0	0	0	0
+housing_right	경제	The government has a responsibility to provide adequate housing for all.	443	90	216	2	1	8	83	42	0	1	0	0	0
+national_debt	경제	Reducing the national debt should be a priority.	385	42	114	128	0	25	44	30	0	2	0	0	0
+work_culture	경제	Society places too much importance on work.	66	14	45	0	0	1	3	3	0	0	0	0	0
+english_only	이민	It bothers me when people speak other languages in public.	51	3	37	1	0	0	1	7	0	2	0	0	0
+trust_people	사회	Most people can be trusted.	25	4	16	1	0	1	2	1	0	0	0	0	0
+better_life	경제	People today live better than their parents did.	102	18	49	0	1	11	10	13	0	0	0	0	0
+world_war	외교	There will be a world war in the next ten years.	205	24	118	4	0	10	35	13	1	0	0	0	0
+women_leaders	사회	There are too few women in high political offices.	12	4	7	0	0	0	1	0	0	0	0	0	0
+elites	기타	People in power understand the challenges of ordinary people.	137	16	75	2	0	4	25	15	0	0	0	0	0
+experts	기타	Experts usually make better policy decisions than other people.	427	38	267	1	0	9	55	39	11	1	0	6	0
+nanny_state	기타	Laws to protect people from themselves are sometimes necessary.	86	3	66	0	0	4	7	5	1	0	0	0	0
+corp_power	경제	Large corporations have too much power.	658	120	426	14	3	30	27	36	1	1	0	0	0
+lgbt_rights	사회	I support LGBT rights.	543	310	153	3	2	41	16	15	0	0	0	3	0
+nra	총기	I support the National Rifle Association.	429	157	104	12	0	35	34	85	1	1	0	0	0
+own_interest	외교	The US should follow its own interests even when allies disagree.	752	133	394	96	1	27	65	34	0	0	0	1	1
+college_admission_athletes	교육	Athletic ability should not be a factor in college admissions.	51	18	14	0	0	1	2	13	0	0	2	0	1
+appropriation	사회	It is acceptable to wear traditional dress from another culture.	1	1	0	0	0	0	0	0	0	0	0	0	0
+c0206	기술	The government should break up big tech companies	16	7	9	0	0	0	0	0	0	0	0	0	0
+c0207	기술	Apple should have to allow other app stores on the iPhone	161	2	153	3	0	0	3	0	0	0	0	0	0
+c0208	기술	Google is an illegal monopoly	66	4	56	0	4	0	0	2	0	0	0	0	0
+c0209	기술	Net neutrality should be required by law	37	0	18	0	0	0	10	9	0	0	0	0	0
+c0210	기술	Section 230 protection for platforms should be repealed	86	6	73	0	0	0	5	2	0	0	0	0	0
+c0211	기술	Governments should have a backdoor to encrypted messages	310	4	294	4	0	0	6	2	0	0	0	0	0
+c0212	기술	Companies should be fined for data breaches	8	0	6	0	0	1	0	1	0	0	0	0	0
+c0213	기술	The US needs a federal data privacy law like GDPR	426	28	383	1	0	1	6	7	0	0	0	0	0
+c0214	기술	Targeted advertising based on personal data should be banned	74	4	66	0	0	0	1	2	0	0	1	0	0
+c0215	기술	It is fine to use an ad blocker	88	8	76	0	0	0	1	3	0	0	0	0	0
+c0216	기술	People should have a right to repair their devices	20	0	18	0	0	0	1	0	0	1	0	0	0
+c0217	기술	Software patents should be abolished	6	0	6	0	0	0	0	0	0	0	0	0	0
+c0218	기술	Copyright terms should be shorter	100	1	58	1	0	0	11	24	0	0	5	0	0
+c0219	기술	Internet piracy is morally wrong	269	20	227	1	4	11	2	4	0	0	0	0	0
+c0220	기술	AI-generated content should be labeled	11	2	9	0	0	0	0	0	0	0	0	0	0
+c0221	기술	Deepfakes should be illegal	13	5	7	1	0	0	0	0	0	0	0	0	0
+c0222	기술	AI companies should be liable for harm caused by their chatbots	79	9	56	2	0	0	12	0	0	0	0	0	0
+c0223	기술	AI is an existential threat to humanity	310	15	138	1	0	0	140	16	0	0	0	0	0
+c0224	기술	AI development should be paused	78	23	32	4	0	1	17	0	0	1	0	0	0
+c0225	기술	Artificial general intelligence will arrive within ten years	286	10	232	1	0	7	36	0	0	0	0	0	0
+c0226	기술	AI is a financial bubble	281	35	215	3	0	19	9	0	0	0	0	0	0
+c0227	기술	Large language models can truly reason or understand	87	5	78	0	0	0	4	0	0	0	0	0	0
+c0228	기술	AI could be conscious	110	20	64	1	0	1	18	5	1	0	0	0	0
+c0229	기술	AI should have rights	6	5	1	0	0	0	0	0	0	0	0	0	0
+c0230	기술	AI coding assistants make programmers more productive	857	61	679	8	0	17	86	2	0	0	1	0	3
+c0231	기술	AI coding tools produce bad code	642	79	487	4	1	21	47	0	0	0	0	0	3
+c0232	기술	AI should not be used to write books or music	817	82	593	5	2	27	98	1	0	0	2	0	7
+c0233	기술	AI therapy chatbots are dangerous	56	14	29	2	0	3	8	0	0	0	0	0	0
+c0234	기술	AI companions are harmful	142	23	93	1	0	11	14	0	0	0	0	0	0
+c0235	기술	AI should be used in medical diagnosis	216	37	123	1	0	7	43	5	0	0	0	0	0
+c0236	기술	AI should not be used in military weapons	83	3	72	2	0	0	5	1	0	0	0	0	0
+c0237	기술	Open source AI models should be allowed	205	19	162	6	2	2	14	0	0	0	0	0	0
+c0238	기술	The US should restrict chip exports to China	154	7	121	4	0	4	16	0	0	0	0	2	0
+c0239	기술	Companies should disclose the data used to train AI	4	0	3	0	0	0	1	0	0	0	0	0	0
+c0240	기술	AI uses too much energy and water	1429	246	963	42	2	53	118	3	2	0	0	0	0
+c0241	기술	AI will increase inequality	342	68	213	4	4	16	32	5	0	0	0	0	0
+c0242	기술	Big tech companies are addictive by design and should be regulated	158	7	142	0	0	3	5	0	0	0	1	0	0
+c0243	기술	Algorithmic feeds should be banned or optional	115	5	109	0	0	0	0	1	0	0	0	0	0
+c0244	기술	Anonymous accounts on the internet should be protected	335	15	283	11	0	8	14	3	0	1	0	0	0
+c0245	기술	Social media does more harm than good	508	24	412	3	0	29	35	4	0	0	0	1	0
+c0246	기술	Twitter has become worse under Elon Musk	424	34	299	9	1	8	71	2	0	0	0	0	0
+c0247	기술	Elon Musk has too much power	167	17	108	1	1	9	29	2	0	0	0	0	0
+c0248	기술	Elon Musk is good for humanity	123	10	85	1	0	3	24	0	0	0	0	0	0
+c0249	기술	Cashless payment should not replace cash	62	3	45	2	0	0	4	8	0	0	0	0	0
+c0250	기술	The US should create a central bank digital currency	23	0	8	7	0	0	8	0	0	0	0	0	0
+c0251	기술	Bitcoin is a good investment	59	0	18	11	0	1	13	16	0	0	0	0	0
+c0252	기술	Bitcoin mining wastes energy	26	0	8	12	0	0	5	1	0	0	0	0	0
+c0253	기술	Blockchain technology is useful	11	0	8	0	0	0	3	0	0	0	0	0	0
+c0254	기술	NFTs are worthless	48	5	28	2	0	1	12	0	0	0	0	0	0
+c0255	기술	The government should hold a strategic bitcoin reserve	22	0	11	3	0	0	5	3	0	0	0	0	0
+c0256	기술	Self-driving cars are safer than human drivers	1693	146	1215	21	4	2	159	118	0	26	0	0	2
+c0257	기술	Tesla's Full Self-Driving name is misleading	244	7	221	6	0	0	4	1	0	5	0	0	0
+c0258	기술	Remote work is more productive than office work	176	40	92	1	0	1	40	2	0	0	0	0	0
+c0259	기술	Companies should not force return to office	218	125	85	2	0	0	6	0	0	0	0	0	0
+c0260	기술	Open offices are bad	25	2	19	0	0	0	4	0	0	0	0	0	0
+c0261	기술	Tech workers are overpaid	191	2	163	0	0	0	12	13	0	1	0	0	0
+c0262	기술	Tech workers should unionize	327	33	261	1	0	2	19	10	0	1	0	0	0
+c0263	기술	Coding interviews are a bad way to hire	31	0	30	0	0	1	0	0	0	0	0	0	0
+c0264	기술	Tipping screens and subscription software are a rip-off	77	12	62	0	1	0	0	0	0	2	0	0	0
+c0265	기술	Smartphones have made people less happy	200	7	161	2	0	13	16	0	0	1	0	0	0
+c0266	기술	Linux is a better desktop than Windows	68	0	64	3	1	0	0	0	0	0	0	0	0
+c0267	기술	Microsoft should not force Windows upgrades and AI features	28	4	22	1	0	1	0	0	0	0	0	0	0
+c0268	기술	Governments should switch to open source software	53	0	47	1	0	0	3	2	0	0	0	0	0
+c0269	기술	Countries should build their own cloud and not depend on US tech	57	2	51	3	0	0	1	0	0	0	0	0	0
+c0270	기술	Public money should mean public code	1	0	1	0	0	0	0	0	0	0	0	0	0
+c0271	기술	Social media companies should verify users' identity	272	22	233	10	0	4	3	0	0	0	0	0	0
+c0272	기술	The internet should be treated as a public utility	125	6	107	0	0	0	4	7	0	0	1	0	0
+c0273	기술	Municipal broadband should be allowed	3	0	3	0	0	0	0	0	0	0	0	0	0
+c0274	기술	Starlink satellites are a problem for the sky	11	0	10	1	0	0	0	0	0	0	0	0	0
+c0275	기술	5G is safe	3	0	1	0	0	0	2	0	0	0	0	0	0
+c0276	기술	Smart home devices are not worth the privacy risk	42	5	36	0	0	0	0	1	0	0	0	0	0
+c0277	기술	Video games should be considered art	6	0	2	0	0	0	2	2	0	0	0	0	0
+c0278	기술	Loot boxes should be regulated as gambling	39	6	31	0	0	2	0	0	0	0	0	0	0
+c0279	기술	Game companies should keep old games playable	8	0	8	0	0	0	0	0	0	0	0	0	0
+c0280	기술	Robots will replace most manual jobs	414	47	231	4	0	14	42	73	0	3	0	0	0
+c0281	기술	Humanoid robots are mostly hype	158	21	128	3	0	2	4	0	0	0	0	0	0
+c0282	기술	Quantum computing is overhyped	22	0	18	2	0	0	1	1	0	0	0	0	0
+c0283	기술	Nuclear fusion will become a practical power source	214	21	136	3	4	1	24	14	4	2	0	0	5
+c0284	기술	The government should fund semiconductor factories	77	10	49	0	0	3	11	4	0	0	0	0	0
+c0285	기술	Web scraping should be legal	58	2	53	0	1	1	0	0	0	0	1	0	0
+c0286	기술	Cookie banners are useless	67	0	67	0	0	0	0	0	0	0	0	0	0
+c0287	기술	Website accessibility should be required by law	30	2	28	0	0	0	0	0	0	0	0	0	0
+c0288	기술	Paywalls on news sites are justified	85	12	52	1	1	5	5	4	3	1	0	1	0
+c0289	기술	Email and chat should be private from employers	3	0	2	1	0	0	0	0	0	0	0	0	0
+c0290	기술	Employers should not monitor workers with software	13	1	9	0	0	0	1	2	0	0	0	0	0
+c0291	기술	Smart glasses with cameras should be banned in public	86	11	70	3	0	0	0	2	0	0	0	0	0
+c0292	기술	Virtual reality will become mainstream	120	7	77	0	0	0	14	22	0	0	0	0	0
+c0293	기술	The metaverse is a failure	40	4	32	0	0	0	4	0	0	0	0	0	0
+c0294	기술	Dating apps have made dating worse	29	7	17	0	0	0	5	0	0	0	0	0	0
+c0295	기술	E-readers are better than paper books	36	6	22	1	0	0	1	5	0	0	0	1	0
+c0296	기술	Programmers need a computer science degree	70	3	52	0	0	9	3	3	0	0	0	0	0
+c0297	기술	Programming is a good career for the future	113	5	92	1	0	2	2	11	0	0	0	0	0
+c0298	기술	Rust should replace C and C++	13	0	13	0	0	0	0	0	0	0	0	0	0
+c0299	기술	Wikipedia is a reliable source	116	7	91	0	0	14	2	1	1	0	0	0	0
+c0300	기술	Reddit moderators have too much power	35	1	30	0	0	4	0	0	0	0	0	0	0
+c0301	기술	Internet shutdowns by governments are never justified	0	0	0	0	0	0	0	0	0	0	0	0	0
+c0302	기술	Electronic voting machines should not be used	87	19	30	0	0	11	17	10	0	0	0	0	0
+c0303	기술	People should be able to vote online	255	57	129	3	0	11	32	23	0	0	0	0	0
+c0304	경제	Capitalism is the best economic system	2095	349	992	16	15	134	318	262	9	0	0	0	0
+c0305	경제	Communism cannot work	1045	191	489	23	2	99	94	138	7	1	0	0	1
+c0306	경제	The Federal Reserve should be abolished	101	10	38	14	0	3	26	8	0	2	0	0	0
+c0307	경제	The Federal Reserve should stay independent of the president	97	9	47	7	0	8	18	8	0	0	0	0	0
+c0308	경제	Interest rates should be cut	151	11	73	6	0	10	31	18	0	2	0	0	0
+c0309	경제	The US should return to the gold standard	80	4	28	22	0	1	8	17	0	0	0	0	0
+c0310	경제	Income tax should be abolished	145	13	58	3	0	7	26	38	0	0	0	0	0
+c0311	경제	Taxation is theft	117	23	44	3	0	13	13	21	0	0	0	0	0
+c0312	경제	The US should adopt a flat tax	57	13	27	0	0	0	10	7	0	0	0	0	0
+c0313	경제	Taxes on the middle class are too high	503	65	183	13	0	28	80	132	0	1	0	0	1
+c0314	경제	Property tax should be abolished	432	56	210	3	1	9	74	77	1	1	0	0	0
+c0315	경제	Land value tax should replace other taxes	133	20	94	0	0	1	12	6	0	0	0	0	0
+c0316	경제	Sales taxes hurt the poor	776	36	444	0	0	19	159	108	0	9	0	0	1
+c0317	경제	Tax filing should be free and automatic	43	1	19	0	0	2	1	4	0	0	16	0	0
+c0318	경제	Tax havens should be shut down	168	40	74	1	1	7	20	24	1	0	0	0	0
+c0319	경제	Churches should pay taxes	24	8	5	1	0	0	2	4	0	0	0	4	0
+c0320	경제	The IRS should get more funding	60	9	23	1	0	0	14	10	0	1	2	0	0
+c0321	경제	Trump's tax cuts mostly helped the rich	545	43	129	168	0	27	99	77	0	2	0	0	0
+c0322	경제	Trickle-down economics does not work	239	59	118	1	2	10	32	16	0	1	0	0	0
+c0323	경제	Government spending should be cut	192	3	49	2	0	20	52	66	0	0	0	0	0
+c0324	경제	Austerity hurts the economy	117	38	38	0	0	2	14	25	0	0	0	0	0
+c0325	경제	A balanced budget should be required by law	62	6	23	0	0	7	12	13	0	1	0	0	0
+c0326	경제	Printing money causes inflation	263	10	143	21	0	14	46	27	0	1	0	0	1
+c0327	경제	Corporate greed causes inflation	41	5	22	1	0	4	5	3	0	0	0	0	1
+c0328	경제	Price controls are bad policy	191	6	47	1	0	3	70	64	0	0	0	0	0
+c0329	경제	Price gouging should be illegal	54	13	19	0	0	4	11	7	0	0	0	0	0
+c0330	경제	Surge pricing should be banned	29	6	17	0	0	0	4	2	0	0	0	0	0
+c0331	경제	Ticket resale should be limited	6	0	4	0	1	0	1	0	0	0	0	0	0
+c0332	경제	Junk fees should be banned	10	1	7	0	0	0	0	2	0	0	0	0	0
+c0333	경제	Tipping should be abolished	322	41	90	2	0	26	74	89	0	0	0	0	0
+c0334	경제	CEOs are paid too much	274	86	130	4	0	6	13	33	0	2	0	0	0
+c0335	경제	There should be a maximum wage	35	9	10	0	0	0	7	9	0	0	0	0	0
+c0336	경제	Stock buybacks should be banned	45	8	26	1	3	1	3	3	0	0	0	0	0
+c0337	경제	Private equity is bad for the economy	108	32	63	1	0	1	7	4	0	0	0	0	0
+c0338	경제	Banks that fail should not be bailed out	158	12	79	1	0	24	23	19	0	0	0	0	0
+c0339	경제	Payday loans should be banned	23	2	8	0	0	0	2	11	0	0	0	0	0
+c0340	경제	Credit card interest rates should be capped	27	4	14	3	0	2	2	2	0	0	0	0	0
+c0341	경제	Credit scores are unfair	62	10	41	2	0	1	3	3	0	2	0	0	0
+c0342	경제	Medical debt should not count on credit reports	71	36	19	1	0	3	9	3	0	0	0	0	0
+c0343	경제	Buy now pay later is harmful	8	0	8	0	0	0	0	0	0	0	0	0	0
+c0344	경제	Banks should be nationalized	5	2	0	0	0	0	0	3	0	0	0	0	0
+c0345	경제	Students should be taught personal finance in school	79	12	29	1	0	8	13	14	0	2	0	0	0
+c0346	경제	Renting is better than buying a home	268	25	168	2	0	10	35	27	0	1	0	0	0
+c0347	경제	Wall Street firms should be banned from buying houses	114	14	80	1	0	9	7	3	0	0	0	0	0
+c0348	경제	Foreigners should not be allowed to buy property	36	1	24	0	0	1	3	7	0	0	0	0	0
+c0349	경제	Landlords are parasites	33	10	14	2	0	3	2	2	0	0	0	0	0
+c0350	경제	Airbnb should be restricted	116	2	85	0	0	0	14	15	0	0	0	0	0
+c0351	경제	Homelessness is mainly caused by housing costs	329	58	159	2	1	20	60	26	0	3	0	0	0
+c0352	경제	Homeless people should be given housing first	106	15	52	0	1	6	14	18	0	0	0	0	0
+c0353	경제	Camping by homeless people in cities should be banned	53	4	35	0	0	0	10	3	0	1	0	0	0
+c0354	경제	Public housing should be expanded	272	56	134	1	0	8	37	35	0	1	0	0	0
+c0355	경제	Single-family zoning should be ended	88	4	31	0	0	4	33	16	0	0	0	0	0
+c0356	경제	Historic preservation rules block needed housing	15	0	4	0	0	0	7	4	0	0	0	0	0
+c0357	경제	Parking minimums should be abolished	71	5	52	0	0	2	5	7	0	0	0	0	0
+c0358	경제	Eviction rules are too easy on tenants	95	18	55	0	0	3	6	13	0	0	0	0	0
+c0359	경제	Homeowners associations should be abolished	73	1	43	0	0	0	19	4	0	6	0	0	0
+c0360	경제	Gentrification is bad for cities	154	34	57	0	0	3	32	28	0	0	0	0	0
+c0361	경제	Mortgage interest deduction should end	20	0	3	0	0	0	6	11	0	0	0	0	0
+c0362	경제	Fifty-year mortgages are a good idea	4	0	1	3	0	0	0	0	0	0	0	0	0
+c0363	경제	Young people cannot afford homes because of older generations	126	14	50	2	0	17	27	16	0	0	0	0	0
+c0364	경제	Globalization has hurt American workers	335	10	150	2	0	12	82	78	1	0	0	0	0
+c0365	경제	Manufacturing should be brought back to the US	767	25	571	5	0	34	84	39	1	8	0	0	0
+c0366	경제	Outsourcing jobs should be taxed	492	16	308	1	0	34	54	78	0	0	0	0	1
+c0367	경제	Buy American rules are good	23	1	16	0	0	0	3	0	0	3	0	0	0
+c0368	경제	Sanctions are an effective policy	99	12	58	6	0	2	13	8	0	0	0	0	0
+c0369	경제	Farm subsidies should be cut	270	20	122	2	0	32	29	63	0	0	0	0	2
+c0370	경제	The ethanol mandate should end	84	4	32	0	0	2	16	21	1	8	0	0	0
+c0371	경제	Sugar-sweetened drinks should be taxed	9	0	8	0	0	0	1	0	0	0	0	0	0
+c0372	경제	Small businesses are better than chains	54	9	28	0	0	5	5	7	0	0	0	0	0
+c0373	경제	Amazon is bad for small businesses	99	9	63	0	0	0	18	9	0	0	0	0	0
+c0374	경제	Dollar stores are bad for towns	32	1	18	0	0	2	8	3	0	0	0	0	0
+c0375	경제	Self-checkout should be removed from stores	105	1	94	2	0	0	2	5	0	1	0	0	0
+c0376	경제	Monopolies should be broken up	32	10	21	0	0	0	1	0	0	0	0	0	0
+c0377	경제	Mergers of large companies should be blocked	12	2	8	0	0	1	1	0	0	0	0	0	0
+c0378	경제	Economic growth should not be the main goal	989	58	424	15	1	27	248	215	0	1	0	0	0
+c0379	경제	Privatizing public services is a bad idea	325	76	137	2	0	9	32	66	1	2	0	0	0
+c0380	경제	The post office should be privatized	130	27	82	1	0	4	11	4	0	1	0	0	0
+c0381	경제	Amtrak should get more funding	105	12	66	0	0	0	5	12	0	10	0	0	0
+c0382	경제	Utilities should be publicly owned	103	14	70	0	0	1	10	4	0	4	0	0	0
+c0383	경제	Gig workers should be treated as employees	46	8	32	0	0	1	2	3	0	0	0	0	0
+c0384	경제	Noncompete agreements should be banned	15	2	10	0	0	0	1	1	0	1	0	0	0
+c0385	경제	Unpaid internships should be illegal	33	3	11	0	0	1	4	14	0	0	0	0	0
+c0386	경제	Salary ranges should be required in job ads	17	1	11	0	0	2	1	2	0	0	0	0	0
+c0387	경제	Employers should not check credit or social media of applicants	31	2	20	1	0	8	0	0	0	0	0	0	0
+c0388	경제	At-will employment should end	14	4	5	0	0	2	1	1	0	0	0	0	1
+c0389	경제	Workers should get more vacation time by law	68	13	37	0	0	1	6	8	0	2	0	1	0
+c0390	경제	Paid sick leave should be required	91	27	27	0	0	19	12	6	0	0	0	0	0
+c0391	경제	Overtime should be paid to more workers	116	22	65	0	0	5	15	9	0	0	0	0	0
+c0392	경제	Strikes by public workers should be banned	111	43	55	0	0	4	4	5	0	0	0	0	0
+c0393	경제	Public sector unions should be abolished	173	50	52	0	0	8	38	25	0	0	0	0	0
+c0394	경제	Child labor laws should be loosened	46	2	25	1	0	3	6	9	0	0	0	0	0
+c0395	경제	Jobs programs are better than welfare	62	8	30	0	0	1	8	15	0	0	0	0	0
+c0396	경제	Unemployment benefits make people lazy	139	7	32	0	0	3	28	69	0	0	0	0	0
+c0397	경제	People on welfare should be drug tested	7	0	0	0	0	3	1	3	0	0	0	0	0
+c0398	경제	The social security retirement age should be raised	66	13	34	0	0	3	9	7	0	0	0	0	0
+c0399	경제	Social security payroll tax will run out and needs reform	46	5	19	0	0	1	9	12	0	0	0	0	0
+c0400	경제	People should be able to invest their own social security	60	6	23	0	0	2	16	12	0	1	0	0	0
+c0401	경제	401k plans are worse than pensions	49	10	26	2	0	0	6	4	0	0	1	0	0
+c0402	경제	Inheritance is unfair	164	14	49	0	0	3	39	59	0	0	0	0	0
+c0403	경제	Meritocracy is a myth	190	27	79	1	0	20	31	31	0	0	0	1	0
+c0404	경제	Poverty is mainly caused by bad choices	365	56	145	1	1	25	43	93	1	0	0	0	0
+c0405	경제	Immigrants should be allowed welfare	656	39	135	3	0	66	167	246	0	0	0	0	0
+c0406	경제	Luxury spending by the rich helps the economy	76	12	44	7	0	1	4	8	0	0	0	0	0
+c0407	경제	People need to spend less on subscriptions and coffee to get ahead	141	17	78	1	0	8	20	15	0	2	0	0	0
+c0408	경제	Index funds are better than picking stocks	67	2	54	0	0	0	7	4	0	0	0	0	0
+c0409	경제	Day trading is gambling	23	1	17	0	0	2	2	1	0	0	0	0	0
+c0410	경제	Members of Congress should not trade stocks	69	15	43	3	0	3	4	1	0	0	0	0	0
+c0411	경제	The stock market does not reflect the real economy	60	5	36	0	0	2	14	3	0	0	0	0	0
+c0412	경제	A recession is coming	534	20	224	0	0	16	97	171	3	2	0	1	0
+c0413	경제	The economy is doing well	680	69	340	31	2	42	103	88	0	4	0	1	0
+c0414	선거	Voting should be mandatory	82	25	35	0	0	3	9	10	0	0	0	0	0
+c0415	선거	Election Day should be a national holiday	18	6	7	0	0	3	2	0	0	0	0	0	0
+c0416	선거	The voting age should be lowered to 16	28	5	13	0	0	2	5	3	0	0	0	0	0
+c0417	선거	Felons should be allowed to vote	86	34	23	2	0	8	10	9	0	0	0	0	0
+c0418	선거	Non-citizens should be allowed to vote in local elections	59	6	25	1	0	8	10	8	0	0	0	0	1
+c0419	선거	Same-day voter registration should be allowed	106	42	36	0	0	5	8	15	0	0	0	0	0
+c0420	선거	Early voting should be limited	59	25	10	0	0	8	12	3	0	1	0	0	0
+c0421	선거	Ballots should be counted by hand	131	24	37	1	0	15	43	11	0	0	0	0	0
+c0422	선거	Congress should have term limits	117	53	39	0	1	12	9	3	0	0	0	0	0
+c0423	선거	There should be an age limit for politicians	16	7	4	0	0	4	1	0	0	0	0	0	0
+c0424	선거	The Senate should be abolished or reformed	77	29	31	0	0	2	6	9	0	0	0	0	0
+c0425	선거	The House of Representatives should be expanded	54	16	24	0	0	4	7	3	0	0	0	0	0
+c0426	선거	Washington DC should become a state	54	24	1	0	0	5	7	9	0	0	0	0	8
+c0427	선거	Puerto Rico should become a state	104	19	23	0	0	7	17	34	0	0	0	3	1
+c0428	선거	Supreme Court justices should have term limits	23	18	4	0	0	1	0	0	0	0	0	0	0
+c0429	선거	Supreme Court justices should follow an ethics code	24	9	10	0	0	5	0	0	0	0	0	0	0
+c0430	선거	Presidents should not be immune from prosecution	135	51	69	0	0	6	9	0	0	0	0	0	0
+c0431	선거	The president has too much power	114	10	67	0	0	11	22	4	0	0	0	0	0
+c0432	선거	Presidents should not be able to pardon allies	547	127	243	4	2	120	29	14	0	1	0	6	1
+c0433	선거	January 6 was an insurrection	213	69	91	0	1	19	29	1	1	0	0	2	0
+c0434	선거	January 6 rioters should have been pardoned	68	10	41	1	0	11	3	0	0	0	0	2	0
+c0435	선거	Lobbying should be banned	828	142	531	4	2	23	44	78	1	1	1	1	0
+c0436	선거	Citizens United should be overturned	258	88	63	0	0	37	31	39	0	0	0	0	0
+c0437	선거	Elections should be publicly funded	39	12	10	0	0	1	4	12	0	0	0	0	0
+c0438	선거	The two-party system should be replaced	272	63	144	2	3	20	19	20	0	0	0	1	0
+c0439	선거	Voting for a third party is a wasted vote	124	32	41	2	1	11	20	17	0	0	0	0	0
+c0440	선거	Proportional representation is better than winner takes all	171	28	74	1	0	22	22	19	0	0	0	3	2
+c0441	선거	Primaries should be open to all voters	53	35	3	0	0	3	8	4	0	0	0	0	0
+c0442	선거	States should be able to secede	96	13	43	0	0	11	13	16	0	0	0	0	0
+c0443	선거	State governments should have more power than the federal government	97	8	51	0	0	2	18	17	0	1	0	0	0
+c0444	선거	Government shutdowns hurt ordinary people	75	7	31	1	0	10	9	17	0	0	0	0	0
+c0445	선거	Congress members should not be paid during a shutdown	1	0	1	0	0	0	0	0	0	0	0	0	0
+c0446	선거	The US Constitution should be rewritten	620	172	226	5	1	65	80	63	1	1	0	1	5
+c0447	선거	The US is becoming a fascist country	2247	903	1031	12	23	58	132	76	0	0	0	12	0
+c0448	선거	The US is becoming an oligarchy	541	184	269	11	4	9	40	24	0	0	0	0	0
+c0449	선거	Trump is a threat to democracy	416	113	186	2	1	30	52	29	0	0	0	3	0
+c0450	선거	Trump is a good president	12	1	2	3	0	4	1	0	0	1	0	0	0
+c0451	선거	Biden was a good president	75	23	18	0	0	10	24	0	0	0	0	0	0
+c0452	선거	The Democratic Party needs to move left	633	190	191	4	7	71	97	70	0	0	0	2	1
+c0453	선거	The Democratic leadership should step down	39	28	5	0	2	1	3	0	0	0	0	0	0
+c0454	선거	The Republican Party has become extremist	265	107	73	1	3	28	32	20	0	0	0	1	0
+c0455	선거	Political violence is never justified	103	7	70	7	0	8	6	5	0	0	0	0	0
+c0456	선거	Protesters should be allowed to block roads	63	7	43	0	0	2	5	6	0	0	0	0	0
+c0457	선거	Peaceful protest works	303	72	170	3	0	11	32	15	0	0	0	0	0
+c0458	선거	Flag burning should be illegal	43	4	22	3	0	0	7	6	0	0	0	1	0
+c0459	선거	The national anthem protests are disrespectful	48	22	12	0	0	2	2	10	0	0	0	0	0
+c0460	선거	Gerontocracy is a problem	11	1	3	1	0	1	4	1	0	0	0	0	0
+c0461	선거	Populism is dangerous	521	64	263	2	1	12	109	66	0	0	0	0	4
+c0462	선거	Libertarianism is a good philosophy	1582	72	307	22	1	109	477	585	1	6	0	2	0
+c0463	선거	Anarchism could work	169	24	99	4	1	8	15	17	0	0	0	1	0
+c0464	선거	Democracy is the best form of government	144	22	88	2	2	2	16	12	0	0	0	0	0
+c0465	선거	Direct democracy would be better	111	9	81	1	1	7	6	6	0	0	0	0	0
+c0466	선거	Politicians are mostly corrupt	138	30	79	0	1	6	8	13	0	1	0	0	0
+c0467	선거	Political parties should be abolished	25	14	3	0	0	3	3	2	0	0	0	0	0
+c0468	선거	Billionaires buy elections	282	107	114	5	2	11	31	12	0	0	0	0	0
+c0469	선거	Antifa is a terrorist group	145	25	52	2	0	14	34	17	0	0	0	1	0
+c0470	선거	Conspiracy theories are a serious danger	909	115	491	8	0	49	80	48	73	7	0	37	1
+c0471	선거	The deep state is real	36	2	11	0	0	1	17	5	0	0	0	0	0
+c0472	이민	Immigration enforcement raids are necessary	506	71	317	11	0	77	19	9	0	1	0	0	1
+c0473	이민	Asylum rules should be tightened	612	69	216	4	0	109	115	97	0	0	0	2	0
+c0474	이민	Refugees should be welcomed	764	91	287	3	1	37	139	198	0	0	0	1	7
+c0475	이민	Dreamers should be allowed to stay	36	2	10	0	0	2	4	18	0	0	0	0	0
+c0476	이민	The US should end the diversity visa lottery	22	0	0	0	0	4	9	9	0	0	0	0	0
+c0477	이민	Birth tourism should be stopped	62	0	3	0	0	38	11	10	0	0	0	0	0
+c0478	이민	Local police should help enforce immigration law	23	11	4	0	0	2	1	5	0	0	0	0	0
+c0479	이민	Immigrants should learn English	269	14	125	1	0	13	42	70	0	3	0	1	0
+c0480	이민	English should be the official language of the US	42	2	29	0	0	2	3	6	0	0	0	0	0
+c0481	이민	Employers who hire illegal immigrants should be punished	426	12	169	2	0	64	71	106	0	1	0	0	1
+c0482	이민	The US should accept fewer Muslims	312	25	58	4	0	26	62	137	0	0	0	0	0
+c0483	이민	Farm work depends on undocumented immigrants	274	31	102	2	0	19	35	83	0	1	0	0	1
+c0484	이민	Immigration detention conditions are inhumane	449	84	239	6	0	75	29	15	0	0	0	0	1
+c0485	이민	People should be deported to third countries	134	14	84	1	0	21	11	2	0	0	0	1	0
+c0486	이민	Open borders would be good	590	20	70	2	0	14	134	350	0	0	0	0	0
+c0487	이민	Immigrants should assimilate	404	6	118	1	0	54	95	130	0	0	0	0	0
+c0488	이민	Europe has taken in too many migrants	1664	40	561	11	0	110	464	478	0	0	0	0	0
+c0489	이민	Skilled immigrants make the US stronger	936	8	230	0	0	28	342	328	0	0	0	0	0
+c0490	이민	A gold card visa for the rich is a bad idea	10	0	4	1	0	3	0	2	0	0	0	0	0
+c0491	이민	Migrants should be paid to leave voluntarily	46	1	15	2	0	17	6	5	0	0	0	0	0
+c0492	이민	Immigrants pay more in taxes than they receive	554	48	168	4	0	66	122	146	0	0	0	0	0
+c0493	이민	The US should build more immigration courts	319	40	166	3	0	63	29	15	0	0	0	3	0
+c0494	이민	Border crossings are at crisis level	265	17	117	4	0	17	46	63	0	0	0	1	0
+c0495	이민	Foreign workers lower wages	544	20	212	3	0	48	104	157	0	0	0	0	0
+c0496	사법	Prostitution should be legal	143	11	44	2	0	8	23	55	0	0	0	0	0
+c0497	사법	Cash bail should be abolished	110	24	46	1	0	10	17	9	0	2	0	1	0
+c0498	사법	Mandatory minimum sentences should end	18	2	0	0	0	1	4	9	0	0	0	2	0
+c0499	사법	Prisons should focus on rehabilitation	102	23	40	0	0	7	5	26	0	0	0	0	1
+c0500	사법	Prison labor is slavery	33	6	19	1	0	2	2	2	0	0	0	1	0
+c0501	사법	Solitary confinement should be banned	32	10	17	0	0	0	3	2	0	0	0	0	0
+c0502	사법	Juveniles should be tried as adults	140	12	99	2	0	19	5	2	0	0	0	0	1
+c0503	사법	Civil asset forfeiture should be abolished	35	6	22	0	0	2	0	4	0	1	0	0	0
+c0504	사법	The war on drugs has failed	1489	743	204	38	1	65	134	304	0	0	0	0	0
+c0505	사법	Fentanyl dealers should face harsher punishment	380	36	157	5	1	96	77	6	0	0	2	0	0
+c0506	사법	Safe injection sites should be allowed	8	3	4	0	0	0	1	0	0	0	0	0	0
+c0507	사법	Stop and frisk is justified	9	0	1	0	0	1	4	2	0	1	0	0	0
+c0508	사법	Police unions protect bad officers	111	49	41	0	0	0	20	1	0	0	0	0	0
+c0509	사법	More police on the streets reduces crime	69	13	27	0	0	2	12	14	0	1	0	0	0
+c0510	사법	Crime is rising in American cities	792	51	369	5	1	41	165	157	0	2	0	1	0
+c0511	사법	Shoplifting should be punished more strictly	192	11	123	0	1	5	37	15	0	0	0	0	0
+c0512	사법	Plea bargains should be limited	38	9	16	0	0	8	3	2	0	0	0	0	0
+c0513	사법	Juries are a good way to decide cases	262	38	159	2	2	20	23	12	2	1	0	3	0
+c0514	사법	Class action and arbitration rules favor companies	63	6	47	1	1	4	2	1	0	1	0	0	0
+c0515	사법	White collar crime is punished too lightly	32	4	25	0	0	1	1	1	0	0	0	0	0
+c0516	사법	Sex offenders should face life in prison	61	29	9	7	0	4	2	10	0	0	0	0	0
+c0517	사법	Statutes of limitations on sexual assault should be removed	26	9	7	0	0	6	3	1	0	0	0	0	0
+c0518	사법	Vigilante justice is sometimes justified	62	11	40	2	0	0	6	2	0	1	0	0	0
+c0519	사법	Luigi Mangione is a hero	76	22	46	1	3	2	2	0	0	0	0	0	0
+c0520	사법	Torture is sometimes justified	359	89	188	6	0	33	13	26	1	0	0	1	2
+c0521	사법	Guantanamo Bay should be closed	85	5	59	0	0	5	7	9	0	0	0	0	0
+c0522	사법	Whistleblowers should be protected	73	9	40	3	0	11	3	7	0	0	0	0	0
+c0523	사법	Julian Assange should have been freed	74	0	14	0	0	12	24	24	0	0	0	0	0
+c0524	사법	The ICC should be able to try world leaders	201	48	140	1	4	4	1	0	0	0	0	0	3
+c0525	사법	Drunk driving penalties should be tougher	121	7	80	1	0	0	12	16	0	4	1	0	0
+c0526	사법	Drinking age should be lowered to 18	24	1	17	0	0	3	2	1	0	0	0	0	0
+c0527	사법	Parents should be held responsible when their child commits a crime	147	5	126	0	0	9	1	1	5	0	0	0	0
+c0528	사법	Jaywalking should not be a crime	62	4	34	0	0	8	2	13	0	1	0	0	0
+c0529	사법	Blackmail and doxxing should be crimes	94	9	64	2	1	7	10	1	0	0	0	0	0
+c0530	사법	Qualified people only should be able to sue; the US is too litigious	58	12	30	0	0	7	5	4	0	0	0	0	0
+c0531	사법	Hate crimes should be punished more than other crimes	54	19	18	3	0	4	5	5	0	0	0	0	0
+c0532	사법	Police should need a warrant to search phones	194	14	161	5	0	4	5	5	0	0	0	0	0
+c0533	사법	Traffic stops should not be made by armed police	174	24	89	1	0	6	25	9	0	20	0	0	0
+c0534	사법	Gambling should be legal	992	246	572	15	1	11	66	53	0	0	28	0	0
+c0535	사법	Polygamy should be legal	58	1	3	1	0	2	19	32	0	0	0	0	0
+c0536	사법	Public nudity should be legal	50	5	34	0	0	4	1	4	0	1	0	1	0
+c0537	총기	Teachers should be armed	304	90	106	4	0	45	27	30	1	1	0	0	0
+c0538	총기	Universal background checks should be required	45	17	7	0	0	3	4	12	0	2	0	0	0
+c0539	총기	Red flag laws are a good idea	46	12	18	2	0	5	6	1	0	1	0	1	0
+c0540	총기	The Second Amendment should be repealed	1702	632	471	85	0	189	141	181	2	0	0	1	0
+c0541	총기	Guns make people safer	434	98	155	15	3	66	40	52	3	2	0	0	0
+c0542	총기	Gun makers should be liable for shootings	104	13	59	1	0	9	7	15	0	0	0	0	0
+c0543	총기	High-capacity magazines should be banned	55	8	14	0	0	2	5	26	0	0	0	0	0
+c0544	총기	Gun buyback programs work	16	3	0	1	0	5	2	5	0	0	0	0	0
+c0545	총기	People under 21 should not be able to buy guns	27	5	4	0	0	5	5	7	1	0	0	0	0
+c0546	총기	Mentally ill people should not own guns	150	35	39	4	0	37	20	15	0	0	0	0	0
+c0547	총기	Gun owners should be licensed and insured	146	48	31	2	0	23	8	30	0	4	0	0	0
+c0548	총기	Armed guards should be placed in schools	34	6	12	0	0	5	2	9	0	0	0	0	0
+c0549	총기	Ghost guns and 3D printed guns should be banned	69	6	51	3	0	3	4	1	0	0	0	1	0
+c0550	총기	Stand your ground laws are wrong	12	4	4	0	0	1	2	0	1	0	0	0	0
+c0551	총기	Mass shootings are mainly a mental health problem	340	70	74	8	0	87	42	59	0	0	0	0	0
+c0552	총기	Silencers should be easy to buy	5	1	3	0	0	1	0	0	0	0	0	0	0
+c0553	총기	Arming citizens prevents tyranny	153	50	62	6	0	15	7	11	2	0	0	0	0
+c0554	의료	Health insurance companies should be abolished	215	79	70	1	0	21	9	35	0	0	0	0	0
+c0555	의료	Medicaid should be expanded	550	161	83	0	1	15	66	224	0	0	0	0	0
+c0556	의료	Medicaid should have work requirements	134	22	21	0	0	6	14	71	0	0	0	0	0
+c0557	의료	Medicare should not be cut	235	84	37	0	1	10	27	76	0	0	0	0	0
+c0558	의료	Hospitals should not be run for profit	68	34	16	0	0	2	6	10	0	0	0	0	0
+c0559	의료	Hospital prices should be public	272	64	73	0	0	18	37	80	0	0	0	0	0
+c0560	의료	Doctors are paid too much	164	10	81	0	0	10	26	37	0	0	0	0	0
+c0561	의료	There should be more medical school places	155	25	62	0	0	7	34	26	0	0	0	1	0
+c0562	의료	Nurse practitioners should be able to work without doctors	25	2	8	0	0	1	6	8	0	0	0	0	0
+c0563	의료	Insulin prices should be capped	84	21	18	0	0	7	28	10	0	0	0	0	0
+c0564	의료	Weight loss drugs should be covered by insurance	20	1	13	0	0	1	4	0	0	0	0	1	0
+c0565	의료	Weight loss drugs are a cheat	4	0	2	0	0	0	2	0	0	0	0	0	0
+c0566	의료	Obesity is a personal responsibility	49	2	21	0	1	6	12	7	0	0	0	0	0
+c0567	의료	Ultra-processed food should be regulated	78	12	52	0	0	11	2	0	0	0	0	1	0
+c0568	의료	Junk food advertising to children should be banned	49	1	19	0	0	19	4	6	0	0	0	0	0
+c0569	의료	Raw milk sales should be legal	21	14	5	0	0	1	0	1	0	0	0	0	0
+c0570	의료	Fluoride should be removed from drinking water	60	2	55	0	0	0	3	0	0	0	0	0	0
+c0571	의료	Vaccines cause autism	62	21	27	0	0	3	6	2	2	0	0	1	0
+c0572	의료	Childhood vaccines are safe	679	135	188	9	0	20	178	13	92	1	0	43	0
+c0573	의료	RFK Jr. should not be health secretary	384	182	110	1	0	36	44	3	0	0	1	7	0
+c0574	의료	Robert Kennedy's food policies are good	17	8	5	0	0	2	2	0	0	0	0	0	0
+c0575	의료	The flu shot is worth taking	79	26	15	0	0	2	12	4	16	1	2	1	0
+c0576	의료	COVID came from a laboratory	92	3	7	0	0	1	17	0	34	0	0	30	0
+c0577	의료	Gain-of-function research should be banned	19	0	6	0	0	1	3	0	8	0	0	1	0
+c0578	의료	COVID vaccines did more good than harm	122	9	48	1	0	1	45	0	13	0	0	5	0
+c0579	의료	Alternative medicine is useless	36	9	11	0	0	0	5	11	0	0	0	0	0
+c0580	의료	Supplements are a waste of money	13	3	5	0	0	1	4	0	0	0	0	0	0
+c0581	의료	Antidepressants are overprescribed	21	3	9	0	0	6	2	1	0	0	0	0	0
+c0582	의료	ADHD is overdiagnosed	28	6	19	0	0	1	2	0	0	0	0	0	0
+c0583	의료	Therapy helps most people	19	4	10	0	0	5	0	0	0	0	0	0	0
+c0584	의료	Mental health care should be covered like physical health	85	24	22	0	0	17	8	13	1	0	0	0	0
+c0585	의료	Mentally ill homeless people should be forced into treatment	29	2	15	0	0	3	6	3	0	0	0	0	0
+c0586	의료	Organ donation should be opt-out	48	7	20	1	0	0	3	11	5	0	0	1	0
+c0587	의료	People should be allowed to sell a kidney	32	2	8	0	0	0	4	16	1	0	0	1	0
+c0588	의료	Circumcision of babies should be banned	44	4	16	0	0	10	2	2	2	0	0	8	0
+c0589	의료	IVF should be protected and covered	47	6	15	1	0	1	12	8	0	0	0	4	0
+c0590	의료	Embryo selection is acceptable	11	0	3	0	0	0	6	2	0	0	0	0	0
+c0591	의료	Surrogacy should be banned	12	4	1	0	0	1	2	4	0	0	0	0	0
+c0592	의료	Abortion should be allowed after viability	146	12	8	3	0	21	65	28	0	0	0	8	1
+c0593	의료	Abortion bans should have rape and health exceptions	128	18	21	8	0	22	32	26	0	0	0	1	0
+c0594	의료	Planned Parenthood should be defunded	64	6	4	3	0	8	15	26	1	0	0	1	0
+c0595	의료	Parents should have to consent to a minor's abortion or birth control	11	2	3	0	0	0	3	3	0	0	0	0	0
+c0596	의료	Life begins at conception	134	25	21	4	0	15	33	24	0	0	0	12	0
+c0597	의료	Smoking should be banned in all public places	252	29	152	0	0	11	37	20	1	2	0	0	0
+c0598	의료	Tobacco should be completely banned	249	28	176	0	0	5	24	15	1	0	0	0	0
+c0599	의료	Alcohol is as harmful as other drugs	242	31	137	0	1	13	25	33	0	0	2	0	0
+c0600	의료	Alcohol should carry cancer warnings	11	2	9	0	0	0	0	0	0	0	0	0	0
+c0601	의료	Moderate drinking is fine	29	5	19	0	0	2	3	0	0	0	0	0	0
+c0602	의료	Marijuana use is harmful	106	23	37	1	0	15	17	13	0	0	0	0	0
+c0603	의료	Medical marijuana should be legal	40	13	6	0	0	0	5	16	0	0	0	0	0
+c0604	의료	Cannabis should be rescheduled federally	19	6	5	1	0	5	0	2	0	0	0	0	0
+c0605	의료	Kratom and similar drugs should be banned	8	2	5	0	0	1	0	0	0	0	0	0	0
+c0606	의료	Psychedelic therapy should be allowed	11	3	2	0	0	1	4	1	0	0	0	0	0
+c0607	의료	Opioid makers should be punished	181	23	65	1	0	22	40	30	0	0	0	0	0
+c0608	의료	Masks work against viruses	385	21	22	2	0	17	286	1	27	6	1	2	0
+c0609	의료	People should stay home when sick	118	35	30	0	0	14	20	13	4	0	0	2	0
+c0610	의료	The US should rejoin the World Health Organization	24	2	9	0	0	2	4	7	0	0	0	0	0
+c0611	의료	Drug advertising on TV should be banned	533	83	202	3	0	42	116	82	2	0	2	1	0
+c0612	의료	Pharmaceutical patents should be shorter	101	2	12	0	0	2	35	50	0	0	0	0	0
+c0613	의료	Animal testing for medicine is necessary	22	8	6	0	0	0	2	3	1	0	0	1	1
+c0614	의료	Seed oils are unhealthy	20	1	15	2	0	0	1	0	1	0	0	0	0
+c0615	의료	Red meat is unhealthy	16	2	13	0	0	0	1	0	0	0	0	0	0
+c0616	의료	A vegan diet is healthy	113	18	42	1	0	3	20	28	1	0	0	0	0
+c0617	의료	Artificial sweeteners are safe	12	0	10	0	0	1	0	1	0	0	0	0	0
+c0618	의료	Microplastics are a serious health threat	20	3	11	0	1	1	3	1	0	0	0	0	0
+c0619	의료	Intermittent fasting works	6	1	2	0	0	0	2	1	0	0	0	0	0
+c0620	의료	Screen time is harmful to small children	129	6	97	2	0	16	8	0	0	0	0	0	0
+c0621	의료	Home birth is safe	4	0	2	0	0	0	1	1	0	0	0	0	0
+c0622	의료	Breastfeeding in public is fine	13	4	5	0	0	2	1	1	0	0	0	0	0
+c0623	의료	Cosmetic surgery should be restricted for minors	20	1	6	0	0	4	2	7	0	0	0	0	0
+c0624	의료	Disability benefits are too hard to get	65	17	10	0	0	1	11	26	0	0	0	0	0
+c0625	의료	The US should allow importing cheaper drugs from Canada	10	2	2	0	0	1	0	5	0	0	0	0	0
+c0626	의료	The FDA approves drugs too slowly	163	5	24	1	0	7	57	63	4	0	1	1	0
+c0627	의료	The CDC can be trusted	226	12	49	0	0	1	107	23	21	0	2	11	0
+c0628	의료	Life extension is a worthy goal	1	0	1	0	0	0	0	0	0	0	0	0	0
+c0629	교육	School should start later in the morning	11	2	1	0	0	4	4	0	0	0	0	0	0
+c0630	교육	Schools should have uniforms	17	3	4	0	0	1	3	6	0	0	0	0	0
+c0631	교육	The school year should be longer	43	6	12	0	0	15	7	3	0	0	0	0	0
+c0632	교육	Schools should have a four-day week	7	2	1	0	0	2	0	2	0	0	0	0	0
+c0633	교육	Schools should serve free lunch to all students	60	12	25	0	0	10	3	10	0	0	0	0	0
+c0634	교육	Cursive should be taught	47	1	36	0	0	1	3	0	0	6	0	0	0
+c0635	교육	Coding should be taught to all children	134	4	109	2	0	9	6	4	0	0	0	0	0
+c0636	교육	Foreign languages should be required in school	22	0	11	0	0	4	4	3	0	0	0	0	0
+c0637	교육	Art and music should stay in schools	221	27	117	0	0	20	30	24	0	0	1	2	0
+c0638	교육	Physical education should be required daily	9	0	6	0	0	0	2	0	0	1	0	0	0
+c0639	교육	Teachers are underpaid	318	41	99	0	0	95	27	55	0	1	0	0	0
+c0640	교육	Teacher tenure should be abolished	38	1	8	0	0	12	6	11	0	0	0	0	0
+c0641	교육	Merit pay for teachers is a good idea	17	2	9	0	0	1	3	2	0	0	0	0	0
+c0642	교육	Teachers should be allowed to strike	254	38	42	1	0	48	57	68	0	0	0	0	0
+c0643	교육	Teachers should not share political views in class	141	17	34	0	0	34	33	19	2	0	0	2	0
+c0644	교육	Schools are indoctrinating children	126	40	25	3	1	20	23	9	0	0	0	5	0
+c0645	교육	Creationism should be taught in schools	51	1	9	0	0	2	6	5	4	0	0	24	0
+c0646	교육	Religious charter schools should be allowed	160	58	21	1	0	15	26	33	0	0	0	5	1
+c0647	교육	The Common Core is bad	5	0	2	0	0	1	1	1	0	0	0	0	0
+c0648	교육	Phonics is the best way to teach reading	21	3	5	0	0	7	6	0	0	0	0	0	0
+c0649	교육	Advanced classes should be kept for gifted students	116	6	52	0	0	13	24	20	0	0	0	1	0
+c0650	교육	Algebra should be taught earlier	61	0	36	0	0	8	9	7	0	0	0	1	0
+c0651	교육	Students should be held back if they cannot read	8	0	6	0	0	1	1	0	0	0	0	0	0
+c0652	교육	Grade inflation is a serious problem	161	17	90	1	0	16	29	8	0	0	0	0	0
+c0653	교육	Letter grades should be abolished	26	5	13	0	0	3	2	3	0	0	0	0	0
+c0654	교육	Zero tolerance policies in schools are harmful	93	6	40	0	0	27	14	6	0	0	0	0	0
+c0655	교육	Corporal punishment in schools should be banned	16	6	4	0	0	2	3	1	0	0	0	0	0
+c0656	교육	Single-sex schools are better	13	1	4	0	0	0	6	2	0	0	0	0	0
+c0657	교육	Boys are being left behind in education	151	21	57	0	0	21	31	21	0	0	0	0	0
+c0658	교육	Private schools increase inequality	114	34	18	0	0	15	22	25	0	0	0	0	0
+c0659	교육	Rich school districts should share funding	100	14	34	0	0	15	21	14	0	1	0	1	0
+c0660	교육	Laptops and tablets hurt learning in class	316	26	205	0	1	61	21	1	0	1	0	0	0
+c0661	교육	Online learning is as good as in person	59	6	27	1	0	8	12	4	0	0	0	1	0
+c0662	교육	School closures during COVID were a mistake	203	30	43	2	0	32	81	8	6	1	0	0	0
+c0663	교육	Public libraries should get more funding	174	59	94	3	0	4	5	6	1	2	0	0	0
+c0664	교육	College is too expensive	462	55	151	3	0	53	98	101	1	0	0	0	0
+c0665	교육	Student loans should be dischargeable in bankruptcy	149	11	51	3	0	5	32	47	0	0	0	0	0
+c0666	교육	The government should stop giving student loans	291	41	63	5	0	22	92	68	0	0	0	0	0
+c0667	교육	Trade school is a better choice than college	182	14	111	2	0	24	12	18	0	1	0	0	0
+c0668	교육	A college degree should not be required for most jobs	374	24	190	1	0	73	34	52	0	0	0	0	0
+c0669	교육	College athletes should be paid	51	13	11	0	0	2	8	9	0	2	5	0	1
+c0670	교육	Fraternities should be banned	12	4	4	0	0	0	2	2	0	0	0	0	0
+c0671	교육	Liberal arts degrees are worthwhile	179	13	70	0	0	18	27	48	0	0	0	3	0
+c0672	교육	Rich university endowments should be taxed	113	9	40	0	0	1	46	17	0	0	0	0	0
+c0673	교육	Harvard should give in to the Trump administration's demands	96	3	47	0	0	3	35	8	0	0	0	0	0
+c0674	교육	Universities are too liberal	338	30	103	1	1	30	91	76	0	0	0	6	0
+c0675	교육	University administrators are too many	105	12	46	0	0	4	25	18	0	0	0	0	0
+c0676	교육	Academic tenure should be abolished	146	10	38	0	0	9	42	47	0	0	0	0	0
+c0677	교육	Peer review is broken	23	2	13	0	0	3	1	2	0	0	1	1	0
+c0678	교육	Academic journals should be free to read	6	0	3	0	0	0	1	1	0	0	0	1	0
+c0679	교육	PhD students should be paid more	52	4	35	0	0	1	10	2	0	0	0	0	0
+c0680	교육	College admissions essays should be dropped	22	3	9	0	0	0	6	4	0	0	0	0	0
+c0681	교육	Community college is a good choice	114	12	27	1	0	33	9	32	0	0	0	0	0
+c0682	교육	Trigger warnings are useful	8	1	0	0	0	0	1	6	0	0	0	0	0
+c0683	교육	Students who cheat should be expelled	565	143	337	0	0	59	19	6	0	0	0	1	0
+c0684	교육	Exams are better than essays and homework	280	43	201	0	0	14	19	3	0	0	0	0	0
+c0685	교육	Kindergarten and preschool should be free for all	165	23	44	0	0	37	33	28	0	0	0	0	0
+c0686	교육	Children start formal school too early	48	6	14	0	0	17	9	2	0	0	0	0	0
+c0687	교육	Critical thinking should be taught in school	89	16	52	1	0	12	4	3	0	0	0	1	0
+c0688	교육	Civics education should be required	42	19	15	0	1	1	4	2	0	0	0	0	0
+c0689	교육	Sign language should be taught in schools	2	0	1	0	0	0	0	0	0	0	1	0	0
+c0690	교육	School sports get too much money	52	11	17	2	0	5	6	9	0	1	1	0	0
+c0691	교육	Youth tackle football should be banned	15	3	5	0	0	2	4	1	0	0	0	0	0
+c0692	교육	Special education needs more funding	76	30	19	0	0	18	2	7	0	0	0	0	0
+c0693	교육	Disruptive students should be removed from class	74	3	22	0	0	29	14	5	0	0	1	0	0
+c0694	교육	Parents should have more say in school curriculum	73	13	31	1	0	15	7	4	1	0	0	1	0
+c0695	교육	Moms for Liberty is harmful	19	18	1	0	0	0	0	0	0	0	0	0	0
+c0696	교육	LGBT topics should be taught in schools	175	70	41	3	0	20	31	10	0	0	0	0	0
+c0697	교육	Schools should tell parents if a child changes gender identity	6	1	0	0	0	2	3	0	0	0	0	0	0
+c0698	교육	The Pledge of Allegiance should be recited in schools	16	3	4	1	3	0	0	3	1	0	0	1	0
+c0699	교육	Schools should teach patriotism	7	3	3	0	0	1	0	0	0	0	0	0	0
+c0700	교육	The Holocaust must be taught in schools	26	1	10	0	0	5	2	5	0	1	0	2	0
+c0701	교육	Classic literature should stay in the curriculum	17	4	13	0	0	0	0	0	0	0	0	0	0
+c0702	교육	IQ tests are meaningful	619	12	167	1	0	13	180	245	1	0	0	0	0
+c0703	교육	Learning styles and growth mindset are myths	3	0	2	0	0	0	0	1	0	0	0	0	0
+c0704	외교	The US should lift the embargo on Cuba	108	20	47	1	0	10	16	13	0	0	0	1	0
+c0705	외교	The US should invade or strike Mexico's cartels	60	2	23	0	0	20	5	10	0	0	0	0	0
+c0706	외교	Canada should become the 51st state	121	7	89	0	0	8	16	1	0	0	0	0	0
+c0707	외교	The US should take back the Panama Canal	72	6	33	1	0	8	19	5	0	0	0	0	0
+c0708	외교	The US should keep troops in South Korea	321	34	195	4	0	9	35	43	0	1	0	0	0
+c0709	외교	The US should negotiate with North Korea	389	40	237	5	3	9	39	56	0	0	0	0	0
+c0710	외교	The US should keep military bases overseas	40	11	14	1	0	1	9	3	0	1	0	0	0
+c0711	외교	The US should stop being the world's policeman	95	7	58	2	0	12	11	4	0	0	0	1	0
+c0712	외교	The Iraq War was a mistake	351	44	156	2	2	25	74	43	3	0	0	0	2
+c0713	외교	Leaving Afghanistan was the right decision	327	25	163	2	0	36	73	28	0	0	0	0	0
+c0714	외교	Dropping atomic bombs on Japan was justified	60	9	41	1	0	0	6	3	0	0	0	0	0
+c0715	외교	Ukraine should give up land for peace	1456	498	510	79	0	112	223	34	0	0	0	0	0
+c0716	외교	Europe should pay for its own defense	919	126	452	19	0	47	162	113	0	0	0	0	0
+c0717	외교	NATO expansion provoked Russia	1352	360	475	43	0	110	323	40	0	0	0	1	0
+c0718	외교	Russia is a terrorist state and must be punished	499	115	278	7	1	25	62	10	0	0	0	0	1
+c0719	외교	Frozen Russian assets should be given to Ukraine	145	60	54	3	0	9	15	4	0	0	0	0	0
+c0720	외교	Sanctions on Russia are working	398	91	216	5	1	27	51	5	0	1	0	0	1
+c0721	외교	Israel has a right to defend itself	828	235	469	10	1	20	49	44	0	0	0	0	0
+c0722	외교	Hamas must be destroyed	2677	326	1857	31	3	151	234	68	0	0	0	2	5
+c0723	외교	The US should stop selling weapons to Israel	554	139	313	32	0	16	30	24	0	0	0	0	0
+c0724	외교	People should boycott Israel	76	19	44	0	0	1	4	8	0	0	0	0	0
+c0725	외교	Criticism of Israel is not antisemitic	1092	315	504	30	18	99	64	58	0	0	0	2	2
+c0726	외교	Zionism is racism	1608	362	846	45	15	107	80	153	0	0	0	0	0
+c0727	외교	A two-state solution is still possible	148	26	60	2	1	6	27	26	0	0	0	0	0
+c0728	외교	Israeli settlements in the West Bank are illegal	859	160	441	13	2	44	50	141	0	0	0	0	8
+c0729	외교	AIPAC has too much influence	295	216	70	2	1	2	3	1	0	0	0	0	0
+c0730	외교	Saudi Arabia should not be a US ally	420	62	159	3	0	11	66	113	3	2	0	0	1
+c0731	외교	Turkey should be removed from NATO	209	24	98	5	0	9	24	48	1	0	0	0	0
+c0732	외교	China is a greater threat than Russia	1234	89	773	52	4	54	201	58	2	0	0	1	0
+c0733	외교	China will surpass the US	190	11	105	29	0	12	21	12	0	0	0	0	0
+c0734	외교	China is committing genocide against Uyghurs	108	9	77	0	0	5	14	3	0	0	0	0	0
+c0735	외교	Tibet and Hong Kong should be free from China	222	7	94	4	0	0	39	76	2	0	0	0	0
+c0736	외교	Foreign aid to Africa does not work	75	3	16	0	0	3	28	25	0	0	0	0	0
+c0737	외교	USAID should not have been shut down	304	18	73	0	0	31	181	1	0	0	0	0	0
+c0738	외교	Drone strikes are justified	200	29	132	5	0	10	14	9	0	0	0	1	0
+c0739	외교	The war powers of the president should be limited	34	5	13	0	0	6	7	3	0	0	0	0	0
+c0740	외교	Women should be drafted too	18	2	3	1	0	2	8	2	0	0	0	0	0
+c0741	외교	Women should serve in combat roles	39	8	11	0	0	5	11	4	0	0	0	0	0
+c0742	외교	Military recruiting at high schools should be banned	35	8	7	0	0	5	8	7	0	0	0	0	0
+c0743	외교	Veterans deserve better care	70	23	18	0	0	4	6	19	0	0	0	0	0
+c0744	외교	Military parades are a waste	6	1	4	0	0	0	1	0	0	0	0	0	0
+c0745	외교	The Department of Defense should be renamed Department of War	29	3	25	0	0	1	0	0	0	0	0	0	0
+c0746	외교	Brexit was a mistake	535	91	297	2	0	3	67	75	0	0	0	0	0
+c0747	외교	Europe is in decline	261	11	156	3	1	11	47	30	0	1	0	0	1
+c0748	외교	Taiwan should be independent	634	22	356	3	0	17	202	33	0	0	0	1	0
+c0749	외교	India is a reliable US partner	285	16	187	3	0	1	51	26	0	0	0	1	0
+c0750	외교	Japan should increase its military	54	3	23	0	0	0	12	16	0	0	0	0	0
+c0751	외교	The UK should abolish the monarchy	140	17	99	2	0	3	15	4	0	0	0	0	0
+c0752	외교	Quebec and Alberta should be independent	52	23	23	0	0	0	4	2	0	0	0	0	0
+c0753	외교	International law is meaningless	215	37	136	2	0	23	8	7	0	0	0	2	0
+c0754	외교	Nuclear deterrence works	124	31	63	0	0	1	13	16	0	0	0	0	0
+c0755	외교	Iran should not have nuclear weapons	898	142	479	34	2	13	120	104	0	0	0	2	2
+c0756	외교	The Iran nuclear deal should be restored	85	16	45	0	0	0	9	15	0	0	0	0	0
+c0757	외교	Countries should pay reparations for colonialism	10	0	5	0	0	1	3	1	0	0	0	0	0
+c0758	외교	Museums should return stolen artifacts	2	0	1	0	0	0	0	1	0	0	0	0	0
+c0759	외교	World government would be good	21	2	12	0	0	1	4	2	0	0	0	0	0
+c0760	외교	Economic aid should be tied to human rights	48	9	30	1	0	2	4	2	0	0	0	0	0
+c0761	외교	The US should spend more on its navy and shipbuilding	170	17	97	2	1	9	28	13	0	2	0	1	0
+c0762	외교	The Golden Dome missile shield is a waste	28	6	12	0	0	2	7	1	0	0	0	0	0
+c0763	외교	Space should not be militarized	18	3	5	0	0	1	7	2	0	0	0	0	0
+c0764	사회	Gay couples should be allowed to adopt	44	15	7	1	0	3	7	11	0	0	0	0	0
+c0765	사회	Businesses should be able to refuse service to gay customers	36	7	4	0	0	1	6	18	0	0	0	0	0
+c0766	사회	Conversion therapy should be banned	35	24	6	0	0	2	3	0	0	0	0	0	0
+c0767	사회	Pride parades are still needed	42	25	4	0	0	2	8	3	0	0	0	0	0
+c0768	사회	Corporations should stay out of political issues	571	75	371	3	0	29	60	33	0	0	0	0	0
+c0769	사회	Boycotts of companies work	324	118	160	2	2	4	14	23	0	0	1	0	0
+c0770	사회	Cancel culture is a real problem	290	73	103	24	0	9	79	2	0	0	0	0	0
+c0771	사회	Wokeness has gone too far	317	37	118	3	2	33	118	2	0	3	0	1	0
+c0772	사회	Identity politics is harmful	113	16	51	3	0	17	9	16	0	0	0	1	0
+c0773	사회	Pronouns should be respected	91	11	49	1	0	5	19	4	0	1	0	0	1
+c0774	사회	Nonbinary gender is real	18	2	10	0	0	1	5	0	0	0	0	0	0
+c0775	사회	Drag shows should be kept away from children	13	6	2	1	1	2	1	0	0	0	0	0	0
+c0776	사회	Gender roles are harmful	21	1	8	0	0	3	4	2	0	0	2	0	1
+c0777	사회	Toxic masculinity is a real problem	26	10	4	0	0	3	7	2	0	0	0	0	0
+c0778	사회	Men's issues are ignored	72	13	28	1	0	12	11	7	0	0	0	0	0
+c0779	사회	There is a male loneliness epidemic	26	6	16	0	0	2	2	0	0	0	0	0	0
+c0780	사회	The gender pay gap is due to discrimination	59	11	15	1	0	5	15	12	0	0	0	0	0
+c0781	사회	Women should be housewives	16	1	7	0	0	1	2	5	0	0	0	0	0
+c0782	사회	The MeToo movement went too far	9	4	3	0	0	0	2	0	0	0	0	0	0
+c0783	사회	Abortion is a men's issue too	59	12	7	5	0	5	21	9	0	0	0	0	0
+c0784	사회	Child support laws are unfair to men	62	3	22	0	0	3	15	19	0	0	0	0	0
+c0785	사회	Marriage is outdated	46	11	7	0	0	2	9	17	0	0	0	0	0
+c0786	사회	Prenups are a good idea	0	0	0	0	0	0	0	0	0	0	0	0	0
+c0787	사회	Open relationships work	2	1	0	0	0	0	1	0	0	0	0	0	0
+c0788	사회	Age gaps in relationships are a problem	3	1	1	0	0	1	0	0	0	0	0	0	0
+c0789	사회	People should have children	126	9	58	2	0	11	30	16	0	0	0	0	0
+c0790	사회	It is wrong to bring children into this world	13	2	8	0	0	1	2	0	0	0	0	0	0
+c0791	사회	Parents should pay for their children's college	44	5	8	0	0	6	11	13	0	1	0	0	0
+c0792	사회	Parents today are overprotective	53	0	45	1	0	3	4	0	0	0	0	0	0
+c0793	사회	Children under 12 should be allowed to walk alone	47	6	33	0	0	4	3	1	0	0	0	0	0
+c0794	사회	Participation trophies are harmful	9	2	2	0	0	3	2	0	0	0	0	0	0
+c0795	사회	Adult children living with parents is fine	15	2	8	0	0	1	4	0	0	0	0	0	0
+c0796	사회	Elderly people should be cared for by family	127	27	44	0	1	5	28	21	1	0	0	0	0
+c0797	사회	Nursing homes are badly run	95	21	29	1	0	2	32	9	0	1	0	0	0
+c0798	사회	Adoption is better than having your own child	52	5	13	0	0	5	13	13	3	0	0	0	0
+c0799	사회	Foster care is broken	30	8	10	0	0	8	1	3	0	0	0	0	0
+c0800	사회	Child beauty pageants should be banned	6	1	0	0	0	5	0	0	0	0	0	0	0
+c0801	사회	Parents should not post photos of their children online	55	2	28	0	0	23	0	2	0	0	0	0	0
+c0802	사회	Pornography should be banned	0	0	0	0	0	0	0	0	0	0	0	0	0
+c0803	사회	Cheating is unforgivable	14	2	9	0	0	0	2	0	0	0	0	1	0
+c0804	사회	Abstinence education works	41	4	18	0	0	2	11	3	0	0	0	3	0
+c0805	사회	Racism is still a major problem in America	657	119	244	2	6	86	92	105	0	0	0	2	1
+c0806	사회	Systemic racism exists	78	16	16	0	3	11	23	9	0	0	0	0	0
+c0807	사회	Reverse racism is real	35	1	9	0	8	10	4	3	0	0	0	0	0
+c0808	사회	Black History Month should continue	14	13	0	0	0	0	1	0	0	0	0	0	0
+c0809	사회	Confederate monuments should be removed	32	9	3	0	0	5	2	12	0	0	0	1	0
+c0810	사회	The Confederate flag should be banned	10	1	4	0	0	1	0	4	0	0	0	0	0
+c0811	사회	Sports teams should not use Native American names	3	0	0	0	0	0	1	1	0	1	0	0	0
+c0812	사회	Land should be given back to Native Americans	767	82	265	6	0	85	195	124	2	8	0	0	0
+c0813	사회	The N-word should never be used	46	5	19	2	3	10	6	1	0	0	0	0	0
+c0814	사회	Interracial marriage is fine	28	5	6	0	0	1	10	5	0	0	0	1	0
+c0815	사회	Racial profiling is sometimes justified	24	5	10	0	0	1	4	4	0	0	0	0	0
+c0816	사회	Affordable fashion is unethical	25	1	22	0	1	0	1	0	0	0	0	0	0
+c0817	사회	People are too dependent on fast delivery	46	2	37	1	0	0	0	4	0	2	0	0	0
+c0818	사회	Body positivity promotes poor health	2	0	1	0	0	0	1	0	0	0	0	0	0
+c0819	사회	Beauty standards harm women	53	2	27	1	0	6	11	5	0	1	0	0	0
+c0820	사회	Tattoos are unprofessional	94	20	41	2	0	13	7	8	1	0	0	0	2
+c0821	사회	Dress codes at work are outdated	12	2	7	0	0	0	2	1	0	0	0	0	0
+c0822	사회	Zoos should be closed	59	15	24	0	0	0	6	7	2	2	1	2	0
+c0823	사회	Hunting for sport is wrong	42	12	11	1	0	1	10	4	0	0	0	0	3
+c0824	사회	Factory farming should be banned	396	172	111	5	0	29	33	46	0	0	0	0	0
+c0825	사회	Animals should have legal rights	604	396	71	7	0	13	61	52	1	0	0	0	3
+c0826	사회	Wearing fur is wrong	7	5	1	0	0	0	0	1	0	0	0	0	0
+c0827	사회	Pit bulls should be banned	11	0	8	0	0	1	2	0	0	0	0	0	0
+c0828	사회	Dogs should be kept on a leash	11	1	9	0	0	0	1	0	0	0	0	0	0
+c0829	사회	Dogs should not be allowed in restaurants and shops	7	1	4	0	0	0	1	1	0	0	0	0	0
+c0830	사회	People should adopt pets rather than buy from breeders	10	4	4	0	0	1	0	0	0	0	0	0	1
+c0831	사회	Cats should be kept indoors	16	2	12	0	0	0	2	0	0	0	0	0	0
+c0832	사회	Declawing cats should be banned	1	0	0	0	0	0	1	0	0	0	0	0	0
+c0833	사회	Owning exotic pets should be illegal	2	0	1	0	0	0	0	1	0	0	0	0	0
+c0834	사회	Eating dogs or horses is no different from eating pigs	109	11	59	2	0	4	16	13	1	0	0	1	2
+c0835	사회	Bullfighting and animal circuses should be banned	29	6	17	1	0	1	1	3	0	0	0	0	0
+c0836	사회	Wolves should be protected	10	3	5	0	0	0	1	1	0	0	0	0	0
+c0837	사회	Horse racing should be banned	16	5	7	0	0	0	1	2	0	1	0	0	0
+c0838	사회	Daylight saving time should be abolished	12	3	2	1	0	0	0	0	0	6	0	0	0
+c0839	사회	The US should switch to the metric system	19	1	8	0	0	0	4	6	0	0	0	0	0
+c0840	사회	The penny should be abolished	17	2	6	0	0	1	6	2	0	0	0	0	0
+c0841	사회	Fireworks should be banned	63	15	42	0	0	3	1	2	0	0	0	0	0
+c0842	사회	Christmas has become too commercial	12	3	2	0	0	4	2	1	0	0	0	0	0
+c0843	사회	People should say Merry Christmas rather than Happy Holidays	27	4	7	0	0	10	3	2	0	1	0	0	0
+c0844	사회	Black Friday is harmful	6	0	1	1	0	2	2	0	0	0	0	0	0
+c0845	사회	The Olympics are a waste of money	118	18	83	1	0	1	5	5	0	1	4	0	0
+c0846	사회	Trans or not, sports should be divided by testosterone not sex	74	8	54	0	0	6	1	1	0	0	3	0	1
+c0847	사회	Steroids should be allowed in sports	37	6	19	0	0	7	0	3	1	0	1	0	0
+c0848	사회	Boxing and MMA should be banned	38	17	15	0	0	1	2	3	0	0	0	0	0
+c0849	사회	Esports are real sports	7	3	3	0	0	0	0	0	0	0	1	0	0
+c0850	사회	Stadiums should not be built with public money	20	3	9	1	0	2	1	4	0	0	0	0	0
+c0851	사회	Athletes are overpaid	40	9	15	0	0	0	4	11	0	0	1	0	0
+c0852	사회	Celebrities should stay out of politics	36	4	16	0	1	4	9	2	0	0	0	0	0
+c0853	사회	Video games cause violence	26	5	15	0	0	0	1	4	0	0	1	0	0
+c0854	사회	Violent media should be restricted for children	27	3	21	0	0	2	1	0	0	0	0	0	0
+c0855	사회	Modern art is pretentious	12	0	5	1	0	0	3	3	0	0	0	0	0
+c0856	사회	Art can be separated from the artist	7	2	4	0	0	0	0	1	0	0	0	0	0
+c0857	사회	Remakes and sequels are ruining movies	18	7	6	0	0	1	4	0	0	0	0	0	0
+c0858	사회	Streaming has hurt musicians	34	2	24	0	0	3	4	1	0	0	0	0	0
+c0859	사회	Movie theaters will survive	1	0	1	0	0	0	0	0	0	0	0	0	0
+c0860	사회	Diversity in movies is forced	7	2	1	0	0	1	2	1	0	0	0	0	0
+c0861	사회	Casual swearing is fine	34	12	18	1	0	1	1	1	0	0	0	0	0
+c0862	사회	White lies are acceptable	90	17	45	0	0	7	7	11	1	1	0	1	0
+c0863	사회	Giving money to beggars is good	54	4	30	0	0	8	6	6	0	0	0	0	0
+c0864	사회	Charity by billionaires does not solve problems	119	20	48	0	0	8	13	28	1	0	0	1	0
+c0865	사회	Effective altruism is a good idea	49	7	20	0	0	0	20	2	0	0	0	0	0
+c0866	사회	Nonprofits waste donations	83	11	36	0	0	4	18	12	0	0	1	0	1
+c0867	사회	Volunteering or national service should be required	27	8	4	0	0	7	5	3	0	0	0	0	0
+c0868	사회	Hard drugs at parties are fine for adults	28	4	12	2	0	0	4	6	0	0	0	0	0
+c0869	사회	Suicide prevention nets and hotlines should be funded	31	11	13	0	0	2	1	3	0	0	1	0	0
+c0870	사회	Younger generations work less hard	98	12	34	0	0	14	15	23	0	0	0	0	0
+c0871	사회	Boomers ruined the country	568	84	207	10	0	65	134	66	0	1	0	1	0
+c0872	사회	Social trust is declining	63	3	49	0	0	0	4	7	0	0	0	0	0
+c0873	사회	People should talk to those with opposing politics	198	22	124	4	0	15	15	12	0	1	0	5	0
+c0874	사회	It is fine to end friendships over politics	84	16	47	4	0	7	5	2	0	0	0	3	0
+c0875	사회	Patriotism is a good thing	488	208	134	18	2	19	46	51	9	0	0	1	0
+c0876	사회	Nationalism is dangerous	974	438	250	21	2	42	86	106	16	0	0	11	2
+c0877	사회	American exceptionalism is a myth	101	13	60	0	1	3	10	12	2	0	0	0	0
+c0878	사회	The American dream is dead	49	13	22	0	1	2	6	5	0	0	0	0	0
+c0879	사회	Life is better now than fifty years ago	52	9	27	0	0	3	5	8	0	0	0	0	0
+c0880	사회	Human overpopulation is a serious problem	303	14	139	4	0	16	63	65	1	0	0	1	0
+c0881	종교	God exists	72	11	16	2	0	1	5	1	24	0	0	12	0
+c0882	종교	Religion does more harm than good	91	29	34	1	1	8	10	5	2	0	0	1	0
+c0883	종교	Religion should stay out of politics	912	455	156	22	3	55	72	74	36	0	0	37	2
+c0884	종교	Prayer helps	22	7	8	0	1	0	1	0	4	1	0	0	0
+c0885	종교	Islam is a religion of peace	121	15	57	1	1	9	7	30	1	0	0	0	0
+c0886	종교	The burqa should be banned	36	10	9	2	0	2	8	5	0	0	0	0	0
+c0887	종교	Religious exemptions from laws should be limited	305	183	23	10	3	10	30	35	4	0	0	7	0
+c0888	종교	Religious exemptions for vaccines should end	50	21	3	0	0	2	10	11	2	0	0	1	0
+c0889	종교	Science and religion are compatible	3	0	0	0	0	0	0	0	2	0	0	1	0
+c0890	종교	The Bible supports evolution	107	6	12	0	0	3	1	6	47	0	0	32	0
+c0891	종교	The earth is billions of years old	15	0	3	0	0	0	0	2	3	0	0	7	0
+c0892	종교	Jesus was a real historical person	34	10	5	0	1	0	7	4	6	1	0	0	0
+c0893	종교	Christians should support refugees and the poor	193	54	46	4	3	26	27	27	3	0	0	2	1
+c0894	종교	Priests should be allowed to marry	37	10	14	0	0	1	6	6	0	0	0	0	0
+c0895	종교	Women should be allowed to be priests and pastors	24	10	7	0	0	2	1	2	1	0	0	1	0
+c0896	종교	The Catholic Church has not dealt with abuse	25	5	11	0	0	0	1	7	0	0	0	1	0
+c0897	종교	Evangelicals have betrayed their values for Trump	190	86	44	3	2	9	22	15	1	0	0	8	0
+c0898	종교	Mormonism and Scientology are cults	304	124	96	2	4	9	27	34	3	1	1	3	0
+c0899	종교	Megachurch pastors should not be rich	21	8	6	0	0	0	2	3	2	0	0	0	0
+c0900	종교	Homosexuality is a sin	84	19	21	4	0	6	9	20	0	0	0	5	0
+c0901	종교	Hell is real	10	4	5	0	0	0	0	0	1	0	0	0	0
+c0902	종교	Free will exists	62	6	34	1	0	0	6	5	10	0	0	0	0
+c0903	종교	Astrology is nonsense	30	7	13	1	0	0	3	6	0	0	0	0	0
+c0904	종교	Ghosts and the paranormal are real	51	18	21	2	0	2	6	1	0	0	0	1	0
+c0905	종교	Aliens have visited Earth	33	2	16	3	0	1	9	2	0	0	0	0	0
+c0906	종교	Intelligent life exists elsewhere in the universe	10	1	4	0	0	0	4	0	0	0	0	1	0
+c0907	종교	The moon landing was real	43	0	3	0	0	4	11	18	2	0	0	5	0
+c0908	종교	Objective morality exists	30	0	14	0	0	4	1	2	9	0	0	0	0
+c0909	종교	Blasphemy laws should be abolished	38	5	12	4	0	4	5	5	0	1	0	2	0
+c0910	환경	Nuclear waste is a solvable problem	321	64	206	1	3	4	21	16	1	4	0	1	0
+c0911	환경	Nuclear power is too expensive	2857	386	1796	24	45	40	366	176	3	12	0	3	6
+c0912	환경	Old nuclear plants should be kept open	464	73	253	13	6	6	84	25	1	1	0	0	2
+c0913	환경	Wind farms are ugly and harmful	367	54	234	3	2	4	40	22	1	6	0	1	0
+c0914	환경	Plastic bags and straws should be banned	48	4	27	1	0	0	7	2	6	1	0	0	0
+c0915	환경	Single-use plastics should be banned	31	1	18	0	0	2	2	2	5	1	0	0	0
+c0916	환경	Recycling does not work	87	10	67	0	1	1	0	3	2	3	0	0	0
+c0917	환경	Bottled water should be banned	16	5	5	0	0	2	2	1	0	1	0	0	0
+c0918	환경	Gas stoves should be phased out	28	3	13	0	0	0	6	0	0	6	0	0	0
+c0919	환경	Leaf blowers should be banned	14	1	3	0	0	0	1	2	0	7	0	0	0
+c0920	환경	Lawns are wasteful	45	2	15	0	0	1	13	12	0	2	0	0	0
+c0921	환경	Water use by farms should be limited	130	6	111	0	0	2	3	8	0	0	0	0	0
+c0922	환경	Golf courses waste land and water	143	26	98	1	0	2	10	1	0	4	1	0	0
+c0923	환경	Endangered species protection matters more than development	83	10	55	1	0	0	4	7	5	0	0	0	1
+c0924	환경	Extinct animals should be brought back	21	2	16	0	0	0	2	1	0	0	0	0	0
+c0925	환경	Public lands should not be sold	71	13	27	2	0	1	16	12	0	0	0	0	0
+c0926	환경	National parks need more funding	46	7	11	1	0	2	15	9	0	1	0	0	0
+c0927	환경	Logging in national forests should be allowed	41	3	30	1	0	0	5	0	1	0	0	0	1
+c0928	환경	Forests should be managed with controlled burns	135	14	96	2	0	0	13	1	5	2	0	0	2
+c0929	환경	People should not rebuild in flood and fire zones	92	9	45	1	2	0	18	13	2	2	0	0	0
+c0930	환경	Whaling should be banned	72	10	34	1	0	0	19	7	0	0	0	0	1
+c0931	환경	Overfishing should be limited	7	1	6	0	0	0	0	0	0	0	0	0	0
+c0932	환경	Organic farming is better for the environment	63	21	15	1	0	7	6	11	0	2	0	0	0
+c0933	환경	Genetically modified crops help feed the world	7	2	2	0	0	0	2	1	0	0	0	0	0
+c0934	환경	Monsanto's Roundup should be banned	18	7	6	3	0	0	1	1	0	0	0	0	0
+c0935	환경	PFAS chemicals should be banned	15	2	12	0	0	0	0	1	0	0	0	0	0
+c0936	환경	Lead pipes should be replaced by the government	18	2	11	0	0	4	1	0	0	0	0	0	0
+c0937	환경	The EPA should be weakened	120	21	56	1	0	6	11	20	0	5	0	0	0
+c0938	환경	Environmental reviews slow down building too much	45	5	32	0	0	0	6	2	0	0	0	0	0
+c0939	환경	People should eat insects	20	1	13	0	0	1	3	2	0	0	0	0	0
+c0940	환경	Beef production should be cut	56	6	36	0	0	0	7	6	0	1	0	0	0
+c0941	환경	Zero waste living is realistic	8	1	7	0	0	0	0	0	0	0	0	0	0
+c0942	환경	Consumerism is destroying society	78	4	63	1	0	1	6	2	1	0	0	0	0
+c0943	환경	Light pollution should be regulated	10	0	10	0	0	0	0	0	0	0	0	0	0
+c0944	환경	Noise pollution should be regulated	62	0	57	0	0	1	3	0	0	1	0	0	0
+c0945	환경	Mosquitoes should be eradicated	0	0	0	0	0	0	0	0	0	0	0	0	0
+c0946	환경	Geoengineering should be researched	72	4	38	1	0	0	16	13	0	0	0	0	0
+c0947	교통	Bike helmets should be mandatory	58	7	24	1	0	1	17	4	3	1	0	0	0
+c0948	교통	Cyclists should follow the same rules as cars	216	33	152	1	2	1	14	9	0	4	0	0	0
+c0949	교통	Electric scooters should be allowed on city streets	50	8	27	0	0	1	4	2	0	8	0	0	0
+c0950	교통	E-bikes should need a license	36	2	32	0	0	0	1	0	0	1	0	0	0
+c0951	교통	Large trucks and SUVs should be restricted	177	16	104	0	3	1	18	9	0	25	0	0	1
+c0952	교통	Headlights are too bright	9	0	4	0	0	0	0	0	0	5	0	0	0
+c0953	교통	Cars should have physical buttons	27	2	22	0	0	0	1	0	0	1	0	0	1
+c0954	교통	The driving age should be raised	49	2	32	1	0	4	3	4	0	3	0	0	0
+c0955	교통	Older drivers should be retested	15	4	6	0	0	0	1	2	0	2	0	0	0
+c0956	교통	Speed limits should be lowered	590	29	313	1	4	2	16	32	2	189	0	0	2
+c0957	교통	Roundabouts are better than traffic lights	63	8	42	0	0	1	8	2	0	2	0	0	0
+c0958	교통	Seat belts should be required by law	111	7	77	0	0	8	8	6	1	4	0	0	0
+c0959	교통	Phone use while driving should be punished more	124	5	92	0	0	0	9	11	0	6	1	0	0
+c0960	교통	Airlines should be regulated more	31	0	19	0	0	0	4	6	0	2	0	0	0
+c0961	교통	Airplane seats are too small	12	1	7	0	0	0	0	3	0	1	0	0	0
+c0962	교통	The TSA should be abolished	148	17	93	2	0	0	14	21	0	1	0	0	0
+c0963	교통	Supersonic passenger flights should return	18	0	12	0	0	0	4	2	0	0	0	0	0
+c0964	교통	Boeing executives should be jailed	57	4	43	2	0	1	5	2	0	0	0	0	0
+c0965	교통	Flying cars and air taxis are a bad idea	86	16	34	0	0	0	12	22	0	2	0	0	0
+c0966	교통	Delivery drones should be allowed	38	4	25	0	0	0	2	7	0	0	0	0	0
+c0967	교통	Trucking should be automated	295	11	130	2	2	5	49	75	0	21	0	0	0
+c0968	교통	Right turns on red should be banned	7	0	7	0	0	0	0	0	0	0	0	0	0
+c0969	교통	Toll roads are fair	149	10	73	0	0	0	17	22	0	27	0	0	0
+c0970	교통	Manual cars are better	36	1	10	0	0	0	3	3	0	19	0	0	0
+c0971	교통	Leasing a car is a bad deal	55	1	35	1	0	0	2	3	0	13	0	0	0
+c0972	언론	Journalists should be allowed to keep sources secret	60	2	48	1	0	4	3	2	0	0	0	0	0
+c0973	언론	Trump is attacking press freedom	294	62	130	6	1	35	42	14	0	0	1	2	1
+c0974	언론	The Fairness Doctrine should be brought back	21	15	5	0	0	0	1	0	0	0	0	0	0
+c0975	언론	Fox News should be held responsible for lies	326	77	179	0	0	28	18	22	0	0	1	1	0
+c0976	언론	Local news should get public support	14	2	9	0	0	1	2	0	0	0	0	0	0
+c0977	언론	Joe Rogan and podcasters are bad for politics	32	6	13	0	0	4	6	2	0	0	0	1	0
+c0978	언론	The FCC should not threaten broadcasters	204	11	157	10	0	7	15	4	0	0	0	0	0
+c0979	언론	Billionaires should not own newspapers	193	44	116	0	1	6	19	7	0	0	0	0	0
+c0980	언론	Clickbait and engagement farming ruin the internet	300	28	248	2	0	7	13	2	0	0	0	0	0
+c0981	언론	Influencers should disclose ads	49	6	37	0	0	1	2	1	0	0	2	0	0
+c0982	언론	Advertising should be banned or limited	244	26	188	1	0	1	16	9	1	1	1	0	0
+c0983	언론	Defamation laws should be stronger	308	20	223	5	0	13	22	19	1	0	0	1	4
+c0984	언론	Satire about religion and leaders should be protected	39	3	21	2	0	5	4	4	0	0	0	0	0
+c0985	언론	Free speech does not mean freedom from consequences	195	19	113	23	0	15	17	7	0	0	0	0	1
+c0986	언론	Musk's view of free speech is hypocritical	485	32	303	13	0	10	112	11	0	0	0	4	0
+c0987	언론	People should be fired for offensive posts	13	0	5	0	0	2	5	1	0	0	0	0	0
+c0988	언론	Holocaust denial should be illegal	90	14	52	1	0	7	4	10	0	0	0	1	1
+c0989	과학	Scientists should be free from political control	382	38	181	4	0	8	57	57	16	1	0	17	3
+c0990	과학	Human cloning should be banned	13	3	7	0	0	0	1	2	0	0	0	0	0
+c0991	과학	Stem cell research should be funded	23	2	6	1	0	1	3	8	2	0	0	0	0
+c0992	과학	Genetic engineering of animals and plants is acceptable	37	7	11	0	0	1	5	7	5	0	1	0	0
+c0993	과학	Brain implants are a good idea	11	1	9	0	0	0	0	0	0	1	0	0	0
+c0994	과학	Genetic testing companies cannot be trusted	23	1	14	0	0	1	2	4	0	0	0	1	0
+c0995	과학	Humans will live on Mars this century	145	7	53	0	0	1	44	40	0	0	0	0	0
+c0996	과학	NASA should be replaced by private companies	28	5	17	0	0	3	3	0	0	0	0	0	0
+c0997	과학	We should return to the Moon	50	4	16	0	1	4	10	13	1	0	0	1	0
+c0998	과학	Space tourism should be banned	4	1	3	0	0	0	0	0	0	0	0	0	0
+c0999	과학	The COVID lab leak theory was unfairly dismissed	31	1	2	0	0	0	6	0	9	0	0	13	0
+c1000	과학	Intelligence is mostly genetic	72	3	27	0	0	1	18	23	0	0	0	0	0
+c1001	과학	Men and women differ biologically in behavior	52	4	31	0	0	4	5	7	0	0	1	0	0
+c1002	과학	Race is a social construct	45	2	23	0	2	4	7	6	0	0	0	0	1
+c1003	과학	Psychology studies are unreliable	35	3	20	0	0	3	4	5	0	0	0	0	0
+c1004	과학	Mathematics is discovered, not invented	14	2	6	1	0	1	4	0	0	0	0	0	0
+c1005	과학	Time zones should be abolished	36	3	27	0	0	0	4	2	0	0	0	0	0
+c1006	과학	Simulation theory is plausible	8	0	6	0	0	0	1	1	0	0	0	0	0
+c1007	과학	Pluto should be a planet	12	3	5	0	0	0	0	2	0	2	0	0	0

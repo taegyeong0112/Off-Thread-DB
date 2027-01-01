@@ -1,0 +1,1009 @@
+id	field	statement	patterns
+voter_id	선거	Supports requiring photo ID to vote	voter id|photo id|id to vote|voter identification
+proof_citizenship	선거	Supports requiring proof of citizenship to register to vote	proof of citizenship|save act|citizenship to (vote|register)
+mail_voting	선거	Supports voting by mail	mail.?in (ballot|vot)|vote by mail|voting by mail|postal vot|absentee (ballot|vot)
+electoral_college	선거	Wants to abolish the electoral college	electoral college|popular vote
+gerrymander	선거	Wants to ban gerrymandering	gerrymander
+ranked_choice	선거	Supports ranked choice voting	ranked.?choice|instant.?runoff|\brcv\b
+campaign_money	선거	Wants limits on money in politics	citizens united|campaign financ|money (out of|in) politics|super ?pacs?|dark money
+filibuster	선거	Wants to end the filibuster	filibuster
+court_expand	선거	Supports expanding the Supreme Court	(expand|pack|packing|expanding|enlarge).{0,15}(the )?(supreme )?court|court.?pack
+election_2020	선거	Says the 2020 election was legitimate	(2020|stolen|rigged) election|election.{0,20}(stolen|rigged|fraud)
+third_term	선거	Trump should be allowed to serve a third term.	(third|3rd) term
+impeach	선거	Wants Trump impeached	\bimpeach
+border_wall	이민	Supports building the border wall	border wall|build (the|a) wall|wall (on|at|along) the (mexic|southern|border)
+birthright	이민	Supports birthright citizenship	birthright citizenship|anchor bab
+sanctuary	이민	Supports sanctuary cities	sanctuary (cit|state|polic)
+ice_abolish	이민	Wants to abolish ICE	abolish(ing)? ice|defund(ing)? ice|(get rid of|disband|dismantle|eliminate) ice\b
+ice_masks	이민	Says ICE agents should not wear masks	\bice\b.{0,80}mask|mask.{0,80}\bice\b|masked (agents|men|thugs|officers)
+national_guard	이민	Supports sending the National Guard to cities	national guard
+h1b	이민	Supports H-1B visas	h-?1-?b
+assault_ban	총기	Supports banning assault weapons	assault (weapon|rifle|style)|ar-?15|semi.?auto
+concealed_carry	총기	Supports concealed carry	(concealed|constitutional|permitless|open).?carry
+student_debt	경제	Supports student loan forgiveness	student (loan|debt).{0,60}(forgiv|cancel|relief|bail|pay)|(forgiv|cancel)\w*.{0,40}student (loan|debt)
+free_college	교육	Supports free college	(free|tuition.?free|publicly funded).{0,12}(college|university|tuition|higher ed)
+rent_control	경제	Supports rent control	rent (control|cap|freeze|stabili)
+build_housing	경제	Wants zoning loosened to build more housing	\bnimby|\byimby|upzon|build more (housing|homes|apartments)|(zoning|density).{0,50}(reform|restrict|law|abolish|ban|cost|afford|suppl)
+childcare	경제	Supports government funded childcare	(universal|free|subsidi[sz]ed|affordable|government).{0,15}(child ?care|day ?care|pre-?k)
+paid_leave	경제	Supports mandatory paid parental leave	(paid|parental|maternity|paternity|family) leave
+four_day	경제	Supports a four day work week	(four|4).?day (work ?)?week|32.?hour
+right_to_work	경제	Supports right-to-work laws	right.to.work
+socialism	경제	Likes socialism	socialis[mt].{0,60}(good|bad|better|fail|work|never|evil|great|need|support)|(capitalism).{0,40}(bad|fail|evil|best|good|broken|works?)
+welfare	경제	Supports welfare programs	\bwelfare\b.{0,60}(state|program|people|recipient|benefit|cut|need|depend|lazy|help|spend|poor)
+snap_work	경제	Supports work requirements for food stamps	food stamp|\bsnap\b.{0,40}(benefit|food|cut|program|work)
+estate_tax	경제	Opposes the estate tax	(estate|inheritance|death) tax
+tip_tax	경제	Supports no tax on tips	tax\w*.{0,10}on tips|tipping|\btips\b.{0,20}tax
+drug_prices	의료	Supports government negotiating drug prices	(drug|insulin|medicine|prescription|pharma).{0,30}(price|cost|negotiat)
+obamacare	의료	Supports Obamacare	obamacare|affordable care act|\baca\b
+insurer_denial	의료	Health insurance companies denying treatment is a major problem	(insurance|insurer|unitedhealth).{0,60}(den(y|ied|ial|ies)|claim)
+contraception	의료	Supports access to birth control	contracepti|birth control
+abortion_pill	의료	Supports access to abortion pills	mifepristone|abortion pill|medication abortion
+covid_mandate	의료	COVID vaccine mandates were right.	(covid|corona).{0,60}(mandat|requir)|(mandat\w+).{0,40}(covid|corona)
+mask_mandate	의료	Supports mask mandates	mask mandate|mandat\w+ mask|wear(ing)? (a )?masks?
+decriminalize_hard	사법	Supports decriminalizing all drugs	decriminali[sz]\w*.{0,30}(drug|heroin|cocaine|all|hard|possession)|measure 110|(legali[sz]e|legali[sz]ing) (all )?drugs|war on drugs|drug war
+psychedelics	사법	Supports legalizing psychedelics	psilocybin|psychedelic|magic mushroom|shrooms
+vape_ban	사법	Supports banning vapes	\bvap(e|es|ing)\b|e-?cig
+defund_police	사법	Supports defunding the police	defund(ing)? (the )?police|police (budget|funding)
+body_cameras	사법	Supports police body cameras	body.?(cam|worn)
+private_prisons	사법	Wants private prisons abolished	(private|for.?profit) prison
+tough_crime	사법	Wants harsher punishment for criminals	(tough|soft) on crime|mandatory minimum|harsher (sentenc|punish|penalt)
+dp_fair	사법	The death penalty is applied fairly.	(death penalty|capital punishment|execut\w+).{0,80}(innocent|wrongful|racis|fair|unfair)
+same_sex	사회	Supports same-sex marriage	(same.?sex|gay) marriage|marriage equality|obergefell
+gender_care	사회	Wants to ban gender-affirming care for minors	(gender.?affirming|puberty blocker|trans\w*.{0,20}(kids|child|minor|youth)|(kids|child\w*|minors).{0,40}transition)
+trans_military	사회	Supports transgender people serving in the military	trans\w*.{0,50}(military|army|troops|service members|serve)|(military|army).{0,50}trans(gender| people| troops)
+trans_bathroom	사회	Wants bathrooms restricted by birth sex	(bathroom|restroom).{0,60}(trans|gender|biolog|women)|trans.{0,60}(bathroom|restroom)
+reparations	사회	Supports reparations for slavery	\breparations
+columbus	사회	Supports Indigenous Peoples' Day	columbus day|indigenous people
+christian_nation	사회	Says America is a Christian nation	christian nation
+hate_speech	사회	Supports banning hate speech	hate speech.{0,80}(law|illegal|ban|protected|free|censor|crime|legal|prosecut|should)|(law|illegal|ban|protected|free|crime|legal)\b.{0,60}hate speech
+campus_protest	교육	Supports student protesters	(campus|college|universit|student).{0,50}protest
+social_moderation	기술	Wants social media to remove misinformation	(misinformation|disinformation).{0,80}(remov|moderat|censor|ban|platform)|(remov|moderat|censor|ban)\w*.{0,60}(misinformation|disinformation)
+low_birthrate	사회	Says falling birth rates are a serious problem	(birth|fertility) rate
+legacy_admission	교육	Opposes legacy admissions	legacy (admission|student|prefer|applicant)
+charter	교육	Supports charter schools	charter school
+homeschool	교육	Supports homeschooling	home.?school
+dept_education	교육	Wants to abolish the Department of Education	(department|dept\.?) of education
+public_broadcast	교육	Wants to defund NPR and PBS	\b(npr|pbs|public broadcasting)\b
+standard_tests	교육	Supports standardized tests like the SAT	standardi[sz]ed test|test.?optional|\bsats?\b.{0,50}(admission|college|score|requir)
+college_worth	교육	Says college is worth it	college.{0,30}(worth|waste|scam|useless|necessary|overrated)|degree.{0,20}(worth|waste|useless|worthless)
+crt_schools	교육	Supports teaching about racism and slavery in school	critical race theory|\bcrt\b|(teach\w*).{0,40}(racism|slavery|race)
+homework	교육	Says homework is useless or too much	homework.{0,60}(ban|no|less|too much|useless|waste|abolish|need|practice|important|kids|learn|good|bad)
+nato	외교	Supports NATO	(leav|withdraw|quit|stay|remain|pull out|exit|support|useless|obsolete|without|need|worth|abandon|strong)\w*.{0,30}\bnato\b|\bnato\b.{0,40}(useless|obsolete|worth|should|need|good|bad|protect|pays?|alliance)
+ukraine_nato	외교	Supports Ukraine joining NATO	ukrain\w*.{0,40}(join|member|in|into|admit).{0,12}nato
+iran_strike	외교	Supports military strikes on Iran	(bomb|strike|attack|war|invade)\w*.{0,20}(on|with|against)? ?iran\b|iran\b.{0,30}(bomb|strike|war\b)
+venezuela	외교	Supports US military action in Venezuela	venezuela|maduro
+greenland	외교	Supports the US acquiring Greenland	greenland
+foreign_aid	외교	Wants foreign aid cut	foreign aid|usaid
+military_spend	외교	Supports higher military spending	(military|defen[sc]e|pentagon).{0,12}(spending|budget)
+palestine_state	외교	Supports a Palestinian state	palestinian state|two.?state|recogni[sz]\w* palestine|state of palestine
+genocide	외교	Says Israel is committing genocide in Gaza	(israel|gaza|idf|netanyahu|zionis).{0,80}genocid|genocid\w*.{0,80}(israel|gaza|idf|netanyahu|zionis)
+taiwan	외교	Wants the US to defend Taiwan	(defend|protect|invade|invasion|invad\w+).{0,30}taiwan|taiwan.{0,40}(defen|invad|invasion|war)
+nukes	외교	Wants nuclear weapons abolished	(get rid of|eliminate|abolish|ban|without|disarm|reduce|need|deterren|destroy)\w*.{0,30}(nuclear weapon|nukes?\b|nuclear arsenal)|(nuclear weapon|nukes?\b).{0,40}(deterren|peace|abolish|eliminat|ban|never|safer|disarm)
+draft	외교	Supports a military draft	(military|the) draft\b.{0,40}|conscript|mandatory (military|national) service
+epstein	기타	The government should release all the Epstein files.	(releas|unredact|cover.?up|publish|hid\w*|unseal)\w*.{0,40}epstein|epstein.{0,40}(files?|list|releas)
+doge	기타	Supports DOGE	\bdoge\b(?!coin)
+snowden	기타	Says Snowden is a hero	snowden|assange
+tiktok_ban	기술	Supports banning TikTok	(ban\w*).{0,20}tik ?tok|tik ?tok.{0,30}\bban
+ai_art	기술	Says AI training on art without permission is theft	(ai|llm|openai|model).{0,60}(copyright|steal|stole|theft|artists)|(copyright|artists).{0,60}\b(ai|llm|openai)\b
+ai_jobs	기술	Says AI will destroy jobs	\bai\b.{0,40}(jobs|unemploy|replace (work|people|human|employ))|(jobs|unemploy\w+).{0,40}\bai\b
+ai_harm	기술	Says AI is harmful to society	\bai\b.{0,40}(net (positive|negative)|harm|benefit|good for|bad for|ruin|destroy|dangerous|existential)
+data_centers	기술	Opposes data centers being built	data ?cent(er|re)s?.{0,80}(water|electric|power|town|communit|ban|moratorium|local|noise|rate)
+prediction_markets	기술	Says prediction markets are gambling	(prediction market|polymarket|kalshi).{0,80}(gambl|ban|regulat|illegal|legal|insider|should|bet)
+crypto	기술	Wants cryptocurrency regulated	(regulat\w*|ban\w*).{0,40}(crypto|bitcoin)|(crypto|bitcoin).{0,40}(regulat|ban\b|scam|ponzi)
+space_mars	기술	Supports sending humans to Mars	(mars|moon).{0,40}(human|people|coloni|mission|land|crew|astronaut)
+gambling_ads	기술	Wants gambling ads banned	(gambling|betting|sportsbook|draftkings|fanduel).{0,40}(ads?\b|advert|commercial)
+lottery	사회	Defends the lottery	\blotter(y|ies)\b
+casino	사회	Supports legal casinos	casinos?.{0,60}(legal|ban|bad|good|shouldn't|should|econom|addict|town|state)|(ban|legal\w*|build|against|open)\w*.{0,20}casinos?
+lab_meat	기술	Supports lab-grown meat	(lab.?grown|cultured|cultivated|cell.?based).{0,10}meat
+vegetarian	기술	Says people should eat less meat	(less|stop|reduce|quit|without|give up|no) (eating )?(any )?(red )?meat|vegetarian|vegan
+big_government	경제	We should have a bigger government providing more services.	(big|bigger|small|smaller|limited) government|size of (the )?government
+gov_waste	경제	Government is almost always wasteful and inefficient.	government (waste|inefficien|is (wasteful|inefficient))|wasteful government|wasteful spending|taxpayer waste|government efficiency
+corp_profit	경제	Corporations make too much profit.	corporate (profits?|greed)|record profits|profiteering|price.?goug
+aid_dependency	경제	Government aid to the poor does more harm than good by making people dependent.	welfare (dependen|queen|state|recipient)|dependent on (the )?government|handouts?\b
+inequality	경제	There is too much economic inequality.	(income|wealth|economic) inequality|gap between (the )?rich
+hard_work	경제	Most people can get ahead if they are willing to work hard.	hard work|work(ing|ed)? hard(er)?\b|meritocra|bootstraps
+econ_fair	경제	The economic system is generally fair to most Americans.	rigged (system|economy|against)|system is rigged|economic system|capitalism
+free_trade	경제	America has gained more than it has lost from free trade.	free trade|globali[sz](ation|ed)|offshor(ing|ed)|outsourc
+social_security	경제	Social Security benefits should not be cut.	social security
+infrastructure	경제	The government should spend more on roads and bridges.	infrastructure (bill|spending|investment|funding|repair)|crumbling infrastructure|(fix|repair|maintain)\w* (the |our )?(roads|bridges|infrastructure)|potholes?
+science_funding	교육	The government should spend more on scientific research.	(science|research) (funding|grants?|budget)|fund(ing|ed)? (for )?(science|research|basic research)|\bNIH\b|\bNSF\b
+school_funding	교육	The government should spend more on education.	(education|school) (funding|budget|spending)|fund(ing)? (public )?(education|schools)|teacher pay|pay teachers|underfunded schools|per.?pupil
+space_spending	기술	The government should spend more on space exploration.	nasa\b|space (exploration|program)
+parks	경제	The government should spend more on parks.	national parks?|park service|public lands
+addiction	의료	The government should spend more on dealing with drug addiction.	addiction (treatment|services)|drug treatment|rehab\b|opioid|harm reduction|overdose
+voting_right	선거	Voting is a fundamental right that should not be restricted.	right to vote|voting rights|voter suppression|voting is a
+illegal_voting	선거	Ineligible people are successfully kept from voting in our elections.	(voter|election|voting) fraud|(illegals?|non.?citizens?|immigrants?) (are |to )?vot(e|ing)
+compromise	선거	Compromise in politics is just selling out.	bipartisan|political compromise|reach(ing)? across the aisle|compromise with (republicans|democrats|the (left|right))|centrists?
+two_parties	선거	There is hardly any difference between the two parties.	(both|two) (major )?parties|uniparty|both sides are
+us_democracy	선거	Democracy in the United States is working well.	(american|our|u\.?s\.?) democracy|democracy is
+us_greatest	사회	The United States is one of the greatest countries in the world.	greatest country|american exceptionalism|best country in the world|greatest nation
+trust_press	기타	The news media can be trusted.	(mainstream|legacy|corporate|news) media|\bMSM\b|fake news
+trust_court	기타	The Supreme Court can be trusted.	supreme court|scotus
+trust_congress	기타	Congress can be trusted.	\bcongress\b
+trust_banks	기타	Banks can be trusted.	\bbanks\b|bankers|wall street
+trust_bigbiz	기타	Big business can be trusted.	(big|large) (business(es)?|corporations|companies)|megacorp|corporations are
+trust_science	기타	Scientists can be trusted.	scientists|trust (the )?science|scientific (community|establishment|consensus)
+trust_medicine	의료	The medical profession can be trusted.	(medical|health) (establishment|profession|industry|professionals|experts|system)|trust (my |your )?doctors?
+trust_military	기타	The military can be trusted.	(the|our|us|american|u\.s\.) military|armed forces
+churches_good	사회	Churches have a positive effect on the country.	\bchurch(es)?\b|organized religion
+tech_companies	기술	Technology companies have a positive effect on the country.	big tech|tech (companies|giants|industry|bros?|billionaires)|silicon valley
+colleges_good	교육	Colleges and universities have a positive effect on the country.	higher ed(ucation)?\b|universities|academia
+public_schools	교육	Public schools have a positive effect on the country.	public schools?|public education|k-?12
+united_nations	외교	The United Nations is good.	united nations
+european_union	외교	The European Union is good.	european union|the EU\b
+china_view	외교	China is good.	\bccp\b|china is|chinese government|the chinese\b
+china_tough	외교	The US should get tougher with China on economic issues.	trade (war|deal|deficit) with china|(tough|tougher|hard) on china|china trade|chinese (evs?|imports|goods|companies|cars)
+foreign_students	교육	It is good for US universities to accept international students.	(international|foreign|chinese) students?|student visas?
+world_affairs	외교	America should focus on problems at home instead of overseas.	isolationis|world'?s? police|america first|interventionis|problems (here )?at home
+peace_strength	외교	The best way to ensure peace is military strength.	peace through strength|diplomacy|diplomatic solution|deterrence
+legal_immigration	이민	The US should admit more legal immigrants.	legal immigra|immigration levels|mass (im)?migration|(less|more|reduce|increase|stop|end|halt) (all )?immigration|immigration is
+citizenship_path	이민	Undocumented immigrants should get a path to citizenship.	(path(way)?|road|route) to (citizenship|legal)|amnesty|dreamers?\b|\bdaca\b
+immig_identity	이민	If America is too open to immigrants we risk losing our identity.	(national|american|cultural) identity|assimilat|nation of immigrants|great replacement|western (culture|civili[sz]ation)
+immig_crime	이민	Immigrants increase crime.	(im)?migrants?.{0,40}\bcrimes?\b|\bcrimes?\b.{0,40}(im)?migra|(migrant|illegal alien) crime
+immig_jobs	이민	Immigrants take jobs away from Americans.	(immigrants|migrants|illegals|foreign workers|foreigners).{0,40}\bjobs?\b|(taking|took|steal\w*) (our|american|your) jobs
+immig_economy	이민	Immigrants are good for the economy.	immigra(nts|tion).{0,50}(econom|taxes|gdp)|econom\w*.{0,50}immigra
+race_attention	사회	There is too much attention paid to race.	identity politics|race.?bait|playing the race card|race card|about race\b|racial issues
+racial_equality	사회	The country has not gone far enough in giving Black people equal rights.	systemic racism|racial (equality|justice|inequality)|institutional racism|structural racism
+white_privilege	사회	White people benefit from advantages that Black people do not have.	white privilege|white supremacy|being white
+blm	사회	I support the Black Lives Matter movement.	black lives matter|\bBLM\b
+slavery_history	사회	Paying more attention to the history of slavery and racism is good for society.	slavery|jim crow|critical race theory|\b1619\b
+women_obstacles	사회	Women still face significant obstacles to getting ahead.	sexism|glass ceiling|gender gap|wage gap|pay gap|patriarchy|misogyn
+harassment	사회	Men getting away with sexual harassment is a major problem.	sexual(ly)? (harass|assault|abuse)|me ?too movement|#?metoo
+feminism	사회	I am a feminist.	feminis
+birth_sex	사회	Whether someone is a man or a woman is determined by sex at birth.	biological (sex|male|female|men|women|man|woman)|two genders|two sexes|what is a woman|trans women are|gender ideology
+trans_acceptance	사회	Greater acceptance of transgender people is good for society.	trans(gender)? (people|folks|rights|community|kids|person|acceptance)|transphob
+gay_ok	사회	Same-sex relations are not wrong.	homosexual|gay (people|men|couples|rights|agenda)|being gay|lesbians?
+premarital	사회	Sex before marriage is not wrong.	premarital|sex before marriage|sex outside (of )?marriage|abstinence|purity culture|hook.?up culture
+affairs	사회	Extramarital affairs are always wrong.	adulter|infidelity|cheat(ed|ing|s)? on (his|her|my|their|your) (wife|husband|spouse|partner)|extramarital|polyamor
+marriage_priority	사회	Society is better off if people make marriage and children a priority.	(getting|get) married|marriage (is|rate)|having (kids|children)|child.?(free|less)|nuclear family|start(ing)? a family
+stay_home	사회	Children are better off when a parent stays home.	stay(ing|s)?.?(at.?)?home.?(mom|mother|parent|dad|wife)|working (mom|mother)s?|trad.?wi(fe|ves)|homemaker|dual.?income
+spanking	사회	Children sometimes need a good hard spanking.	spank|corporal punishment|hit(ting)? (your |their |my )?(kids?|child(ren)?)
+sex_education	교육	Sex education should be taught in public schools.	sex.?ed(ucation)?\b
+divorce	사회	Divorce should be easier to get.	divorce
+school_prayer	교육	Public schools should not be allowed to require prayer.	pray(er|ing)?\b.{0,30}(public )?schools?|schools?.{0,30}\bpray(er|ing)?\b
+god_moral	사회	Belief in God is essential to being moral.	moral(s|ity)?\b.{0,40}\b(god|religion|atheis)|(god|religion|atheis\w*)\b.{0,40}\bmoral|atheists?\b
+evolution	사회	Humans have evolved over time.	evolution(ary|ist)?\b|creationis|intelligent design|darwin
+bible_literal	사회	The Bible is the literal word of God.	\bbible\b|scripture
+afterlife	사회	There is life after death.	after.?life|life after death|heaven|reincarnat
+free_speech	사회	Even racists should be allowed to speak in public.	free speech|hate speech|deplatform|first amendment
+campus_speech	교육	Colleges should let people speak freely even if it offends students.	safe spaces?|campus speech|cancel culture|trigger warnings?|(college|university|campus).{0,40}free speech|free speech.{0,40}(college|universit|campus)
+offended	사회	People being too easily offended is a major problem.	(so|too|easily|get|getting) offended|snowflakes?|political(ly)? correct|thin.?skinned
+prison_time	사법	People convicted of crimes spend too much time in prison.	mass incarceration|prison (sentences?|time|terms?)|sentencing|incarcerat|years in prison|recidivis
+police_force	사법	There are situations where it is okay for police to hit a citizen.	police (brutality|violence)|excessive force|use of force|cops? (beat|hit|punch)
+more_guns	총기	More guns in the country is bad for society.	(more|fewer|number of|too many) guns|gun (ownership|owners|culture|violence)|good guy with a gun
+guns_kill	총기	People who want to kill are less likely to do it without a gun.	guns don'?t kill|(find|found) (a|another) way to kill|without (a )?guns?|(knife|knives|stabbing).{0,60}guns?|guns?.{0,60}(knife|knives|stabbing)
+gun_permit	총기	People should need a police permit to buy a gun.	gun (licen[sc]|permit|registr)|background checks?|red flag laws?|licen[sc]e (to (own|buy)|for) a? ?guns?
+gmo	의료	Genetically modified foods are worse for your health.	\bgmos?\b|genetically (modified|engineered) (food|crop|organism|plant|ingredient)
+additives	의료	Additives in food pose a serious risk to health.	food (dyes?|additives?|coloring)|preservatives|artificial (dyes?|colors?|flavou?r|sweetener)|(ultra.?)?processed foods?|seed oils?|red dye
+pesticides	의료	Eating food grown with pesticides is a health risk.	pesticides?|glyphosate|round.?up weed|monsanto|herbicides?
+gene_edit	의료	Gene editing to treat a serious disease in a baby is appropriate.	gene (editing|therapy)|genetic(ally)? engineer|designer bab|crispr|embryo (selection|screening|editing)
+overmedication	의료	People rely too much on prescription drugs they do not need.	over.?(prescri|medicat)|antidepressants?|\bssris?\b|big pharma|prescription drugs?|adderall
+medical_cost	의료	The cost of medical treatment is a big problem.	medical (bills?|debt|costs?|bankruptc)|health.?care costs?|cost of (health.?care|insulin)|afford (health.?care|insurance|treatment|medic)
+covid_lockdown	의료	There should have been more COVID restrictions.	lock.?downs?|covid (restrictions|measures|response)|shelter in place|stay.at.home order|social distancing
+robot_work	기술	Robots doing much of the work would be good for the country.	robots?\b.{0,60}(jobs?|work)|(jobs?|work)\w*.{0,60}\brobots?\b|automat(ion|ed|ing).{0,60}(jobs?|workers)|(jobs?|workers).{0,60}automat(ion|ed|ing)
+ai_hiring	기술	Computers should not make hiring decisions.	(ai|algorithm\w*|automated|software).{0,40}(hiring|recruit|resumes?|applicants?|candidates)|(hiring|recruit\w*|resumes?|applicants?).{0,40}\b(ai|algorithm\w*|automated)\b
+safety_driver	기술	Driverless cars should be required to have a person who can take control.	safety (driver|monitor|operator)|human (driver|backup|in the (car|driver))|driver'?s seat|remote (operator|driver)
+social_news	기타	News on social media is accurate.	news (on|from|via) (facebook|twitter|social media|tiktok|instagram|x\b)|(facebook|twitter|social media|tiktok).{0,30}\bnews\b
+misinformation	기타	Steps should be taken to restrict misinformation.	misinformation|disinformation
+factcheck	기타	Fact-checkers deal fairly with all sides.	fact.?check
+media_bias	기타	News organizations favor one side.	media bias|bias(ed)? (media|news|journalis|report|coverage)|journalists?\b|(nyt|new york times|cnn|fox news|washington post)\b.{0,40}bias
+internet_right	기술	The government should provide high-speed internet access for all.	broadband|high.?speed internet|internet (access|as a utility)|rural internet|net neutrality|municipal (internet|fiber)
+housing_right	경제	The government has a responsibility to provide adequate housing for all.	housing (is|as) a (human )?right|public housing|social housing|homeless|affordable housing
+national_debt	경제	Reducing the national debt should be a priority.	national debt|budget deficit|federal deficit|deficit spending|trillion (in )?debt
+work_culture	경제	Society places too much importance on work.	work.?life balance|hustle culture|over.?work(ed|ing)?\b|workaholic|burn(ed|t)?.?out|grind culture
+english_only	이민	It bothers me when people speak other languages in public.	speak(ing)? (english|spanish)|official language|english.only|learn english
+trust_people	사회	Most people can be trusted.	trust (people|strangers|anyone|others|each other)|people are (good|evil|selfish|stupid|kind|decent|awful|terrible|greedy|idiots)
+better_life	경제	People today live better than their parents did.	(our|my|their|your) parents'? (generation|could|had|were able)|previous generations?|standards? of living|boomers
+world_war	외교	There will be a world war in the next ten years.	world war (3|iii|three)|\bww ?(3|iii)\b|nuclear war|third world war
+women_leaders	사회	There are too few women in high political offices.	women in (politics|leadership|congress|government|office|power|tech|stem)|female (leaders?|politicians?|ceos?|candidates?)|women leaders
+elites	기타	People in power understand the challenges of ordinary people.	\belites?\b|out of touch|ruling class|the establishment
+experts	기타	Experts usually make better policy decisions than other people.	\bexperts\b|expertise|technocra
+nanny_state	기타	Laws to protect people from themselves are sometimes necessary.	nanny state|protect (people|us|you|me) from (themselves|ourselves|myself|yourself)|paternalis|seat.?belts?|helmet laws?|personal responsibility
+corp_power	경제	Large corporations have too much power.	corporate (power|influence|interests|control|donors|america)|lobby(ing|ists?)|oligarch|monopol
+lgbt_rights	사회	I support LGBT rights.	lgbtq?|queer|pride (month|flag|parade)
+nra	총기	I support the National Rifle Association.	\bnra\b|second amendment|2nd amendment|\b2a\b
+own_interest	외교	The US should follow its own interests even when allies disagree.	\ballies\b|national interests?
+college_admission_athletes	교육	Athletic ability should not be a factor in college admissions.	college (sports|athlet|football)|athletic scholarship|student.?athletes?|\bncaa\b
+appropriation	사회	It is acceptable to wear traditional dress from another culture.	cultural(ly)? appropriat|native american (mascot|imagery)|mascots?\b
+c0206	기술	The government should break up big tech companies	break up && google|amazon|facebook|meta|apple|big tech|microsoft|monopol
+c0207	기술	Apple should have to allow other app stores on the iPhone	app store|sideload
+c0208	기술	Google is an illegal monopoly	google && monopol|antitrust
+c0209	기술	Net neutrality should be required by law	net neutrality
+c0210	기술	Section 230 protection for platforms should be repealed	section 230
+c0211	기술	Governments should have a backdoor to encrypted messages	encrypt && backdoor|ban|government|law enforcement|police|chat control
+c0212	기술	Companies should be fined for data breaches	data breach|leaked data && fine|liab|sue|penalt|accountab
+c0213	기술	The US needs a federal data privacy law like GDPR	gdpr|privacy law|privacy regulation
+c0214	기술	Targeted advertising based on personal data should be banned	targeted ad|personalized ad|personalised ad|surveillance capitalism|tracking ads
+c0215	기술	It is fine to use an ad blocker	ad.?block|ublock
+c0216	기술	People should have a right to repair their devices	right to repair|repairab
+c0217	기술	Software patents should be abolished	software patent
+c0218	기술	Copyright terms should be shorter	copyright && term|years|expire|public domain|length
+c0219	기술	Internet piracy is morally wrong	piracy|pirat(e|ed|ing)
+c0220	기술	AI-generated content should be labeled	label && ai.generated|ai content|generated by ai|ai images
+c0221	기술	Deepfakes should be illegal	deepfake
+c0222	기술	AI companies should be liable for harm caused by their chatbots	liab|responsib|sue && chatgpt|openai|chatbot|llm|ai compan
+c0223	기술	AI is an existential threat to humanity	existential risk|ai doom|superintelligen|ai safety|extinction && ai
+c0224	기술	AI development should be paused	pause|slow down|moratorium && ai
+c0225	기술	Artificial general intelligence will arrive within ten years	\bagi\b
+c0226	기술	AI is a financial bubble	bubble && ai
+c0227	기술	Large language models can truly reason or understand	llm|chatgpt|claude|language model && reason|understand|think|intelligen|conscious
+c0228	기술	AI could be conscious	conscious|sentien && ai|llm|machine|chatgpt
+c0229	기술	AI should have rights	ai rights|robot rights|rights for ai
+c0230	기술	AI coding assistants make programmers more productive	ai|copilot|claude code|llm|cursor && productiv|faster|coding|programm
+c0231	기술	AI coding tools produce bad code	ai|llm|vibe cod && bad code|slop|bugs|technical debt|quality
+c0232	기술	AI should not be used to write books or music	ai && music|novel|book|song|author|musician
+c0233	기술	AI therapy chatbots are dangerous	ai|chatbot|chatgpt && therap|mental health
+c0234	기술	AI companions are harmful	ai && companion|girlfriend|boyfriend|friend|lonel
+c0235	기술	AI should be used in medical diagnosis	ai|llm|chatgpt && doctor|diagnos|medical|radiolog
+c0236	기술	AI should not be used in military weapons	autonomous weapon|killer robot|ai weapon|lethal autonom
+c0237	기술	Open source AI models should be allowed	open.?source|open.?weight && model|ai|llm
+c0238	기술	The US should restrict chip exports to China	chip && export|china|ban|nvidia
+c0239	기술	Companies should disclose the data used to train AI	training data && disclos|transparen|publish
+c0240	기술	AI uses too much energy and water	ai|data.?center && energy|electricity|water|power
+c0241	기술	AI will increase inequality	ai && inequal|rich|wealth|concentrat
+c0242	기술	Big tech companies are addictive by design and should be regulated	addict && algorithm|design|social media|app|feed|infinite scroll
+c0243	기술	Algorithmic feeds should be banned or optional	algorithm && feed|chronological|timeline
+c0244	기술	Anonymous accounts on the internet should be protected	anonym && online|internet|account|speech
+c0245	기술	Social media does more harm than good	social media && harm|toxic|cancer|worse|evil|poison|destroy
+c0246	기술	Twitter has become worse under Elon Musk	twitter|\bx\b && musk|elon
+c0247	기술	Elon Musk has too much power	musk|elon && power|influence|oligarch|unelected
+c0248	기술	Elon Musk is good for humanity	musk|elon && genius|visionar|hero|achiev|fraud|idiot
+c0249	기술	Cashless payment should not replace cash	cashless|cash && ban|accept|privacy|digital payment
+c0250	기술	The US should create a central bank digital currency	cbdc|digital dollar|central bank digital
+c0251	기술	Bitcoin is a good investment	bitcoin|btc && invest|scam|ponzi|store of value|worthless|bubble
+c0252	기술	Bitcoin mining wastes energy	mining && bitcoin|btc|crypto && energy|waste|electric
+c0253	기술	Blockchain technology is useful	blockchain && useful|useless|use case|solution
+c0254	기술	NFTs are worthless	\bnfts?\b
+c0255	기술	The government should hold a strategic bitcoin reserve	bitcoin|crypto && reserve
+c0256	기술	Self-driving cars are safer than human drivers	self.driving|waymo|autonomous|robotaxi|fsd && safe|human driver|crash|accident
+c0257	기술	Tesla's Full Self-Driving name is misleading	tesla|fsd|autopilot && mislead|fraud|lie|name|promis
+c0258	기술	Remote work is more productive than office work	remote|wfh|work from home && productiv
+c0259	기술	Companies should not force return to office	return to office|\brto\b
+c0260	기술	Open offices are bad	open (office|plan)|cubicle
+c0261	기술	Tech workers are overpaid	tech|engineer|developer|faang && overpaid|salar|paid too
+c0262	기술	Tech workers should unionize	tech|engineer|developer|programmer|software && union
+c0263	기술	Coding interviews are a bad way to hire	leetcode|whiteboard|coding interview|technical interview
+c0264	기술	Tipping screens and subscription software are a rip-off	subscription && software|app|pay|model|rent
+c0265	기술	Smartphones have made people less happy	smartphone|phone && addict|attention|lonel|depress|dumb
+c0266	기술	Linux is a better desktop than Windows	linux && windows|desktop
+c0267	기술	Microsoft should not force Windows upgrades and AI features	windows 11|recall|copilot && forc|microsoft
+c0268	기술	Governments should switch to open source software	government|public sector|municipal && open.?source|linux|libreoffice
+c0269	기술	Countries should build their own cloud and not depend on US tech	sovereign|dependen|independen && cloud|us tech|american tech|aws|european
+c0270	기술	Public money should mean public code	public code|publicly funded && software|code
+c0271	기술	Social media companies should verify users' identity	verif && identity|real name|id && social|online|account
+c0272	기술	The internet should be treated as a public utility	internet|broadband|isp && utility|public|municipal
+c0273	기술	Municipal broadband should be allowed	municipal broadband|community broadband|municipal fiber
+c0274	기술	Starlink satellites are a problem for the sky	starlink|satellite && astronom|debris|sky|light|kessler
+c0275	기술	5G is safe	\b5g\b && safe|radiation|health|cancer
+c0276	기술	Smart home devices are not worth the privacy risk	smart (home|tv|speaker)|alexa|\biot\b|ring camera
+c0277	기술	Video games should be considered art	video ?games? && art
+c0278	기술	Loot boxes should be regulated as gambling	loot box|gacha
+c0279	기술	Game companies should keep old games playable	stop killing games|game preserv|games? && shut down|servers
+c0280	기술	Robots will replace most manual jobs	robot|humanoid && job|replace|worker|labor
+c0281	기술	Humanoid robots are mostly hype	humanoid
+c0282	기술	Quantum computing is overhyped	quantum comput
+c0283	기술	Nuclear fusion will become a practical power source	fusion && power|energy|reactor
+c0284	기술	The government should fund semiconductor factories	chips act|intel|semiconductor|fab && subsid|fund|government|taxpayer
+c0285	기술	Web scraping should be legal	scrap(e|ing) && web|legal|data|site|consent
+c0286	기술	Cookie banners are useless	cookie (banner|consent|popup|notice)
+c0287	기술	Website accessibility should be required by law	accessib && web|site|law|ada|blind
+c0288	기술	Paywalls on news sites are justified	paywall
+c0289	기술	Email and chat should be private from employers	employer|boss|company && monitor|spy|track && employee|worker
+c0290	기술	Employers should not monitor workers with software	bossware|keylog|monitoring software|track && employees|workers
+c0291	기술	Smart glasses with cameras should be banned in public	smart glasses|meta glasses|google glass|ray.ban
+c0292	기술	Virtual reality will become mainstream	\bvr\b|virtual reality|metaverse
+c0293	기술	The metaverse is a failure	metaverse
+c0294	기술	Dating apps have made dating worse	dating app|tinder|hinge|bumble
+c0295	기술	E-readers are better than paper books	e.?reader|kindle|ebook && paper|book
+c0296	기술	Programmers need a computer science degree	degree && programm|software|developer|computer science|self.taught
+c0297	기술	Programming is a good career for the future	programm|software|coding|developer && career|future|job market|kids
+c0298	기술	Rust should replace C and C++	\brust\b && c\+\+|\bc\b|memory safe
+c0299	기술	Wikipedia is a reliable source	wikipedia && reliab|bias|trust|source|donat
+c0300	기술	Reddit moderators have too much power	reddit|subreddit && mods?\b|moderator
+c0301	기술	Internet shutdowns by governments are never justified	internet && shutdown|shut down|blackout && government|regime
+c0302	기술	Electronic voting machines should not be used	voting machine|electronic voting|paper ballot|dominion
+c0303	기술	People should be able to vote online	vot && online|internet|blockchain|app
+c0304	경제	Capitalism is the best economic system	capitalis
+c0305	경제	Communism cannot work	communis
+c0306	경제	The Federal Reserve should be abolished	federal reserve|the fed|central bank && abolish|end|evil|need|independen
+c0307	경제	The Federal Reserve should stay independent of the president	fed|powell|federal reserve && independen|trump|fire
+c0308	경제	Interest rates should be cut	interest rate|rate cut && cut|lower|raise|hike|too
+c0309	경제	The US should return to the gold standard	gold standard|fiat
+c0310	경제	Income tax should be abolished	income tax && abolish|theft|eliminat|replace|end
+c0311	경제	Taxation is theft	tax && theft|stealing|robber
+c0312	경제	The US should adopt a flat tax	flat tax|fair tax|fairtax
+c0313	경제	Taxes on the middle class are too high	tax && middle class|too high|overtax|burden
+c0314	경제	Property tax should be abolished	property tax
+c0315	경제	Land value tax should replace other taxes	land value tax|\blvt\b|georgis
+c0316	경제	Sales taxes hurt the poor	sales tax|\bvat\b|consumption tax
+c0317	경제	Tax filing should be free and automatic	turbotax|intuit|direct file|tax return|file (my|your|their) tax|tax prep
+c0318	경제	Tax havens should be shut down	tax haven|offshore|cayman|tax avoid|tax evas|loophole
+c0319	경제	Churches should pay taxes	church|religious|scientolog && tax.?exempt|taxed|pay tax|tax status
+c0320	경제	The IRS should get more funding	\birs\b && fund|agent|audit|cut|staff
+c0321	경제	Trump's tax cuts mostly helped the rich	tax cut && rich|wealthy|trump|trickle
+c0322	경제	Trickle-down economics does not work	trickle.?down|supply.?side|reaganomics
+c0323	경제	Government spending should be cut	government|federal && spending && cut|reduc|too much|wasteful
+c0324	경제	Austerity hurts the economy	austerity
+c0325	경제	A balanced budget should be required by law	balanced budget|deficit && amendment|require|balance
+c0326	경제	Printing money causes inflation	print && money|inflation
+c0327	경제	Corporate greed causes inflation	greedflation|price goug|corporate greed|profit && inflation
+c0328	경제	Price controls are bad policy	price control|price cap|price ceiling
+c0329	경제	Price gouging should be illegal	price goug|gouging
+c0330	경제	Surge pricing should be banned	surge pric|dynamic pric|surveillance pric
+c0331	경제	Ticket resale should be limited	ticket|scalp && resale|scalp|ticketmaster|live nation
+c0332	경제	Junk fees should be banned	junk fee|hidden fee|resort fee|service fee
+c0333	경제	Tipping should be abolished	tipp?(ing|ed)|\btips\b && culture|server|restaurant|wage|percent
+c0334	경제	CEOs are paid too much	ceo|executive && pay|paid|compensation|salar|bonus
+c0335	경제	There should be a maximum wage	maximum (wage|income)|cap on (wealth|income|pay)
+c0336	경제	Stock buybacks should be banned	buyback
+c0337	경제	Private equity is bad for the economy	private equity
+c0338	경제	Banks that fail should not be bailed out	bail.?out
+c0339	경제	Payday loans should be banned	payday loan|predatory lend|loan shark
+c0340	경제	Credit card interest rates should be capped	credit card && cap|interest|fee|rate
+c0341	경제	Credit scores are unfair	credit score|fico|credit report
+c0342	경제	Medical debt should not count on credit reports	medical debt
+c0343	경제	Buy now pay later is harmful	buy now.? pay later|klarna|afterpay|\bbnpl\b
+c0344	경제	Banks should be nationalized	bank && nationali[sz]|public bank|postal bank
+c0345	경제	Students should be taught personal finance in school	financial literacy|personal finance|taxes && school|taught|teach|class
+c0346	경제	Renting is better than buying a home	rent && buy|own && home|house|mortgage
+c0347	경제	Wall Street firms should be banned from buying houses	blackrock|investor|private equity|corporat|hedge fund && hous|homes
+c0348	경제	Foreigners should not be allowed to buy property	foreign|chinese && buy|own && house|homes|property|land|farm
+c0349	경제	Landlords are parasites	landlord && parasit|leech|evil|greed|provide|scum
+c0350	경제	Airbnb should be restricted	airbnb|short.term rental
+c0351	경제	Homelessness is mainly caused by housing costs	homeless && cost|housing|rent|drug|mental
+c0352	경제	Homeless people should be given housing first	housing first|homeless && give|free|shelter|house them
+c0353	경제	Camping by homeless people in cities should be banned	homeless && camp|encampment|tent|sweep
+c0354	경제	Public housing should be expanded	public housing|social housing|section 8|projects
+c0355	경제	Single-family zoning should be ended	single.family && zon|upzon|missing middle
+c0356	경제	Historic preservation rules block needed housing	historic && preserv|district && hous|build
+c0357	경제	Parking minimums should be abolished	parking && minimum|requirement|mandat
+c0358	경제	Eviction rules are too easy on tenants	evict
+c0359	경제	Homeowners associations should be abolished	\bhoas?\b|homeowners association
+c0360	경제	Gentrification is bad for cities	gentrif
+c0361	경제	Mortgage interest deduction should end	mortgage interest|mortgage deduct
+c0362	경제	Fifty-year mortgages are a good idea	50.year mortgage
+c0363	경제	Young people cannot afford homes because of older generations	boomer && house|hous|home|wealth|econom
+c0364	경제	Globalization has hurt American workers	globali[sz]
+c0365	경제	Manufacturing should be brought back to the US	manufactur|factor(y|ies) && back|reshor|bring|america|offshor
+c0366	경제	Outsourcing jobs should be taxed	outsourc|offshoring
+c0367	경제	Buy American rules are good	buy american|made in (the )?(usa|america|us)\b
+c0368	경제	Sanctions are an effective policy	sanction && work|effective|hurt|fail
+c0369	경제	Farm subsidies should be cut	farm|agricultur|corn|soy && subsid|bailout
+c0370	경제	The ethanol mandate should end	ethanol
+c0371	경제	Sugar-sweetened drinks should be taxed	soda tax|sugar tax|tax on (soda|sugar)
+c0372	경제	Small businesses are better than chains	small business|chains?|walmart|mom and pop && better|local|destroy
+c0373	경제	Amazon is bad for small businesses	amazon && small business|seller|bookstore|local|retail
+c0374	경제	Dollar stores are bad for towns	dollar (store|general|tree)
+c0375	경제	Self-checkout should be removed from stores	self.?checkout
+c0376	경제	Monopolies should be broken up	monopol|antitrust && break|broken|enforce
+c0377	경제	Mergers of large companies should be blocked	merger|acqui && block|approve|ftc|antitrust
+c0378	경제	Economic growth should not be the main goal	degrowth|endless growth|infinite growth|\bgdp\b
+c0379	경제	Privatizing public services is a bad idea	privati[sz]
+c0380	경제	The post office should be privatized	postal service|usps|post office
+c0381	경제	Amtrak should get more funding	amtrak|passenger rail
+c0382	경제	Utilities should be publicly owned	utilit|electric|power company|pg&e && public|nationali|owned
+c0383	경제	Gig workers should be treated as employees	gig (work|econ)|uber|doordash|lyft && employee|contractor|worker|driver
+c0384	경제	Noncompete agreements should be banned	non.?compete
+c0385	경제	Unpaid internships should be illegal	intern(s|ship) && unpaid|paid|free labor
+c0386	경제	Salary ranges should be required in job ads	salary && range|transparen|job (ad|post|list)|disclos
+c0387	경제	Employers should not check credit or social media of applicants	background check|social media && hir|applicant|employer
+c0388	경제	At-will employment should end	at.will|fire && reason|just cause
+c0389	경제	Workers should get more vacation time by law	vacation|paid time off|\bpto\b|holidays && law|europe|american|mandat|week
+c0390	경제	Paid sick leave should be required	sick (leave|day|time|pay)
+c0391	경제	Overtime should be paid to more workers	overtime
+c0392	경제	Strikes by public workers should be banned	strike && teacher|public|illegal|worker|transit|ban
+c0393	경제	Public sector unions should be abolished	public.?sector union|police union|teacher'?s'? union|government union
+c0394	경제	Child labor laws should be loosened	child lab|teen|minor && work|job|labor && law|hour
+c0395	경제	Jobs programs are better than welfare	job guarantee|works program|jobs program
+c0396	경제	Unemployment benefits make people lazy	unemployment && benefit|insurance|lazy|collect
+c0397	경제	People on welfare should be drug tested	drug test && welfare|benefit|snap|assistance
+c0398	경제	The social security retirement age should be raised	retirement age
+c0399	경제	Social security payroll tax will run out and needs reform	social security && insolven|run out|ponzi|trust fund|bankrupt
+c0400	경제	People should be able to invest their own social security	social security && invest|privati|opt out|401
+c0401	경제	401k plans are worse than pensions	pension && 401|better|replace|gone
+c0402	경제	Inheritance is unfair	inherit && wealth|unfair|money|trust fund|generational
+c0403	경제	Meritocracy is a myth	meritocra
+c0404	경제	Poverty is mainly caused by bad choices	poor|poverty && choice|fault|lazy|blame|decision|system
+c0405	경제	Immigrants should be allowed welfare	immigrant|migrant|illegal && welfare|benefit|medicaid|snap
+c0406	경제	Luxury spending by the rich helps the economy	luxury|yacht && rich|economy|jobs
+c0407	경제	People need to spend less on subscriptions and coffee to get ahead	avocado toast|latte|live within|budget|frugal
+c0408	경제	Index funds are better than picking stocks	index fund|s&p 500|stock pick|active manage
+c0409	경제	Day trading is gambling	day trad|options trading|robinhood|retail invest && gambl
+c0410	경제	Members of Congress should not trade stocks	congress|pelosi|politician|senator && stock|trading|insider
+c0411	경제	The stock market does not reflect the real economy	stock market && economy|reflect|main street|ordinary
+c0412	경제	A recession is coming	recession
+c0413	경제	The economy is doing well	economy && doing|good|great|strong|terrible|bad|awful
+c0414	선거	Voting should be mandatory	mandatory|compulsory && vot
+c0415	선거	Election Day should be a national holiday	election day && holiday|off work|weekend
+c0416	선거	The voting age should be lowered to 16	voting age|16.year && vot
+c0417	선거	Felons should be allowed to vote	felon|prisoner|inmate|convict && vot
+c0418	선거	Non-citizens should be allowed to vote in local elections	non.?citizen && vot
+c0419	선거	Same-day voter registration should be allowed	voter registration|register to vote|same.?day|automatic registration
+c0420	선거	Early voting should be limited	early voting|ballot drop|drop box|ballot harvest
+c0421	선거	Ballots should be counted by hand	hand.?count|count && ballot|by hand
+c0422	선거	Congress should have term limits	term limit
+c0423	선거	There should be an age limit for politicians	age limit|too old|gerontocra|geriatric && politician|congress|president|senat
+c0424	선거	The Senate should be abolished or reformed	senate && abolish|undemocratic|represent|wyoming|unfair
+c0425	선거	The House of Representatives should be expanded	house && expand|435|members|reapportion
+c0426	선거	Washington DC should become a state	\bd\.?c\.? && statehood|state\b
+c0427	선거	Puerto Rico should become a state	puerto rico
+c0428	선거	Supreme Court justices should have term limits	justice|supreme court|scotus && term limit|lifetime|life appointment
+c0429	선거	Supreme Court justices should follow an ethics code	supreme court|scotus|thomas|alito && ethic|corrupt|bribe|gift
+c0430	선거	Presidents should not be immune from prosecution	immun && president|trump
+c0431	선거	The president has too much power	president|executive && too much power|unitary|imperial|executive order
+c0432	선거	Presidents should not be able to pardon allies	pardon
+c0433	선거	January 6 was an insurrection	january 6|jan\.? ?6|j6|insurrection
+c0434	선거	January 6 rioters should have been pardoned	j6|jan\.? ?6|january 6|capitol && pardon
+c0435	선거	Lobbying should be banned	lobby|lobbyist
+c0436	선거	Citizens United should be overturned	citizens united|corporate personhood|corporations are people
+c0437	선거	Elections should be publicly funded	public && financ|fund && election|campaign
+c0438	선거	The two-party system should be replaced	two.party|third party|multi.?party|duopoly
+c0439	선거	Voting for a third party is a wasted vote	third.party|green party|libertarian && wast|spoil|vot
+c0440	선거	Proportional representation is better than winner takes all	proportional rep|winner.take|first.past
+c0441	선거	Primaries should be open to all voters	primary|primaries && open|closed|independent
+c0442	선거	States should be able to secede	seced|secession|national divorce|texit
+c0443	선거	State governments should have more power than the federal government	states'? rights|federalism|10th amendment|tenth amendment
+c0444	선거	Government shutdowns hurt ordinary people	shutdown && government|federal|democrat|republican
+c0445	선거	Congress members should not be paid during a shutdown	congress && paid|pay|salary && shutdown
+c0446	선거	The US Constitution should be rewritten	constitution && rewrit|outdated|convention|new constitution|amend
+c0447	선거	The US is becoming a fascist country	fascis
+c0448	선거	The US is becoming an oligarchy	oligarch
+c0449	선거	Trump is a threat to democracy	trump && democracy|dictator|authoritarian|king
+c0450	선거	Trump is a good president	trump && best president|good president|worst president|great job|great president
+c0451	선거	Biden was a good president	biden && good president|best president|worst president|senile|job
+c0452	선거	The Democratic Party needs to move left	democrat|dnc && left|progressive|moderate|centrist
+c0453	선거	The Democratic leadership should step down	schumer|jeffries|pelosi|dnc && resign|step down|leadership|primary|replace
+c0454	선거	The Republican Party has become extremist	republican|gop && extrem|radical|cult|maga
+c0455	선거	Political violence is never justified	political violence|assassinat
+c0456	선거	Protesters should be allowed to block roads	protest && block|road|highway|traffic
+c0457	선거	Peaceful protest works	protest && work|effective|change|nothing
+c0458	선거	Flag burning should be illegal	flag && burn|desecrat
+c0459	선거	The national anthem protests are disrespectful	anthem|kneel|kaepernick
+c0460	선거	Gerontocracy is a problem	gerontocra|octogenarian|old people && government|power
+c0461	선거	Populism is dangerous	populis
+c0462	선거	Libertarianism is a good philosophy	libertarian
+c0463	선거	Anarchism could work	anarch
+c0464	선거	Democracy is the best form of government	democracy && best|worst form|mob|fail|overrated
+c0465	선거	Direct democracy would be better	direct democracy|referendum|ballot (measure|initiative)
+c0466	선거	Politicians are mostly corrupt	politician && corrupt|liar|lie|crook
+c0467	선거	Political parties should be abolished	part(y|ies) && abolish|washington warned
+c0468	선거	Billionaires buy elections	billionaire|musk|soros|donor && election|buy|vote
+c0469	선거	Antifa is a terrorist group	antifa
+c0470	선거	Conspiracy theories are a serious danger	conspirac
+c0471	선거	The deep state is real	deep state
+c0472	이민	Immigration enforcement raids are necessary	\bice\b|raid && raid|arrest|deport
+c0473	이민	Asylum rules should be tightened	asylum
+c0474	이민	Refugees should be welcomed	refugee
+c0475	이민	Dreamers should be allowed to stay	\bdaca\b|dreamers?\b
+c0476	이민	The US should end the diversity visa lottery	visa lottery|diversity visa|diversity lottery
+c0477	이민	Birth tourism should be stopped	birth tourism|anchor bab
+c0478	이민	Local police should help enforce immigration law	287\(g\)|local police|sheriff && immigration|\bice\b
+c0479	이민	Immigrants should learn English	immigrant|speak|learn && english
+c0480	이민	English should be the official language of the US	official language|speak english
+c0481	이민	Employers who hire illegal immigrants should be punished	employer|hire|hiring|e.?verify && illegal|undocumented|immigrant
+c0482	이민	The US should accept fewer Muslims	muslim && ban|immigra|europe|country|invad
+c0483	이민	Farm work depends on undocumented immigrants	farm|crop|agricultur && immigrant|undocumented|migrant|worker
+c0484	이민	Immigration detention conditions are inhumane	detention|detain|alligator alcatraz|concentration camp && ice|immigra|migrant
+c0485	이민	People should be deported to third countries	third countr|el salvador|cecot|rwanda && deport|send|prison
+c0486	이민	Open borders would be good	open borders?
+c0487	이민	Immigrants should assimilate	assimilat|integrat && immigra|cultur
+c0488	이민	Europe has taken in too many migrants	europe|germany|sweden|uk|france && migrant|immigra|refugee
+c0489	이민	Skilled immigrants make the US stronger	skilled|talent|engineer|scientist|brain drain && immigra|visa
+c0490	이민	A gold card visa for the rich is a bad idea	gold card|golden visa|citizenship && sell|buy
+c0491	이민	Migrants should be paid to leave voluntarily	self.deport
+c0492	이민	Immigrants pay more in taxes than they receive	immigrant|undocumented|illegal && taxes|pay
+c0493	이민	The US should build more immigration courts	immigration (court|judge)|due process && immigra|deport
+c0494	이민	Border crossings are at crisis level	border && crisis|cross|secure|invasion
+c0495	이민	Foreign workers lower wages	foreign|immigrant|h.?1b|visa && wage|salar|cheap labor|underc
+c0496	사법	Prostitution should be legal	prostitut|sex work|brothel
+c0497	사법	Cash bail should be abolished	cash bail|bail reform|\bbail\b
+c0498	사법	Mandatory minimum sentences should end	mandatory minimum|three strikes|sentencing
+c0499	사법	Prisons should focus on rehabilitation	rehabilitat|recidiv
+c0500	사법	Prison labor is slavery	prison && labor|labour|slave|work && inmate|wage|13th
+c0501	사법	Solitary confinement should be banned	solitary
+c0502	사법	Juveniles should be tried as adults	juvenile|minor|teen && adult|tried|charged|court
+c0503	사법	Civil asset forfeiture should be abolished	civil forfeiture|asset forfeiture
+c0504	사법	The war on drugs has failed	war on drugs|drug war
+c0505	사법	Fentanyl dealers should face harsher punishment	fentanyl
+c0506	사법	Safe injection sites should be allowed	injection site|safe consumption|needle exchange|harm reduction
+c0507	사법	Stop and frisk is justified	stop.and.frisk|racial profil
+c0508	사법	Police unions protect bad officers	police union
+c0509	사법	More police on the streets reduces crime	more (police|cops)|police presence|hire more
+c0510	사법	Crime is rising in American cities	crime && rising|falling|down|up|rate|statistic
+c0511	사법	Shoplifting should be punished more strictly	shoplift|retail theft|\$950
+c0512	사법	Plea bargains should be limited	plea (deal|bargain)|plead guilty
+c0513	사법	Juries are a good way to decide cases	jury|juries|jury nullif
+c0514	사법	Class action and arbitration rules favor companies	arbitration|class action
+c0515	사법	White collar crime is punished too lightly	white.collar|corporate crime|sackler|executives && jail|prison|punish
+c0516	사법	Sex offenders should face life in prison	sex offender|pedophil|rapist|child molest && life|castrat|death|prison|registr
+c0517	사법	Statutes of limitations on sexual assault should be removed	statute of limitations
+c0518	사법	Vigilante justice is sometimes justified	vigilant
+c0519	사법	Luigi Mangione is a hero	luigi|mangione|brian thompson
+c0520	사법	Torture is sometimes justified	tortur|waterboard
+c0521	사법	Guantanamo Bay should be closed	guantanamo|gitmo
+c0522	사법	Whistleblowers should be protected	whistleblow
+c0523	사법	Julian Assange should have been freed	assange|wikileaks
+c0524	사법	The ICC should be able to try world leaders	\bicc\b|criminal court|war crime|hague
+c0525	사법	Drunk driving penalties should be tougher	drunk driv|\bdui\b|\bdwi\b
+c0526	사법	Drinking age should be lowered to 18	drinking age
+c0527	사법	Parents should be held responsible when their child commits a crime	parents && responsib|charged|liable && child|kid|shooter|crime
+c0528	사법	Jaywalking should not be a crime	jaywalk
+c0529	사법	Blackmail and doxxing should be crimes	dox(x|ing|ed)
+c0530	사법	Qualified people only should be able to sue; the US is too litigious	litigious|frivolous|tort reform|lawsuit && sue|culture|america
+c0531	사법	Hate crimes should be punished more than other crimes	hate crime
+c0532	사법	Police should need a warrant to search phones	warrant && phone|search|device|border|police
+c0533	사법	Traffic stops should not be made by armed police	traffic stop|pulled over|unarmed|traffic enforcement
+c0534	사법	Gambling should be legal	gambl|betting && legal|ban|illegal|addict
+c0535	사법	Polygamy should be legal	polygam|plural marriage|polyamor
+c0536	사법	Public nudity should be legal	nudity|nudist|topless
+c0537	총기	Teachers should be armed	teacher|school && arm(ed|ing)|gun|carry
+c0538	총기	Universal background checks should be required	background check && gun|firearm|universal
+c0539	총기	Red flag laws are a good idea	red flag
+c0540	총기	The Second Amendment should be repealed	second amendment|2nd amendment|\b2a\b
+c0541	총기	Guns make people safer	gun|armed && safer|self.defen|protect|defend
+c0542	총기	Gun makers should be liable for shootings	gun|firearm && manufactur|maker|liab|sue
+c0543	총기	High-capacity magazines should be banned	magazine && capacity|round|ban
+c0544	총기	Gun buyback programs work	buy.?back && gun|australia
+c0545	총기	People under 21 should not be able to buy guns	18|21 && gun|rifle|ar.?15 && age|buy|year
+c0546	총기	Mentally ill people should not own guns	mental && gun|shoot|firearm
+c0547	총기	Gun owners should be licensed and insured	gun && licen[sc]e|insurance|regist
+c0548	총기	Armed guards should be placed in schools	school && resource officer|armed guard|metal detector|security
+c0549	총기	Ghost guns and 3D printed guns should be banned	ghost gun|3d.print && gun
+c0550	총기	Stand your ground laws are wrong	stand your ground|castle doctrine|rittenhouse
+c0551	총기	Mass shootings are mainly a mental health problem	mass shoot|school shoot|shooter && mental|cause|gun
+c0552	총기	Silencers should be easy to buy	silencer|suppressor
+c0553	총기	Arming citizens prevents tyranny	tyran && gun|arm|2a|second amendment
+c0554	의료	Health insurance companies should be abolished	health insur|insurance compan|unitedhealth && abolish|parasit|evil|middlem|profit|greed
+c0555	의료	Medicaid should be expanded	medicaid && expan|cut|work|lose
+c0556	의료	Medicaid should have work requirements	medicaid && work requirement|work
+c0557	의료	Medicare should not be cut	medicare && cut|advantage|privati
+c0558	의료	Hospitals should not be run for profit	hospital && profit|private equity|nonprofit|non.profit
+c0559	의료	Hospital prices should be public	hospital|medical && price|transparen|bill
+c0560	의료	Doctors are paid too much	doctor|physician && paid|salar|overpaid|earn|supply
+c0561	의료	There should be more medical school places	residency|medical school|doctor shortage|\bama\b
+c0562	의료	Nurse practitioners should be able to work without doctors	nurse practitioner|physician assistant|\bnps?\b
+c0563	의료	Insulin prices should be capped	insulin
+c0564	의료	Weight loss drugs should be covered by insurance	ozempic|wegovy|glp.?1|semaglutide|weight loss drug
+c0565	의료	Weight loss drugs are a cheat	ozempic|glp.?1|wegovy && cheat|easy|willpower|diet|side effect
+c0566	의료	Obesity is a personal responsibility	obes|fat people|overweight && choice|responsib|fault|willpower|food
+c0567	의료	Ultra-processed food should be regulated	ultra.?processed|processed food|\bupf
+c0568	의료	Junk food advertising to children should be banned	junk food|fast food && ad|kids|child|ban|tax
+c0569	의료	Raw milk sales should be legal	raw milk
+c0570	의료	Fluoride should be removed from drinking water	fluorid
+c0571	의료	Vaccines cause autism	vaccin|tylenol && autis
+c0572	의료	Childhood vaccines are safe	vaccin|mmr|measles && safe|child|kid|risk|side effect
+c0573	의료	RFK Jr. should not be health secretary	rfk|kennedy
+c0574	의료	Robert Kennedy's food policies are good	maha|rfk|kennedy && food|dye|healthy
+c0575	의료	The flu shot is worth taking	flu (shot|vaccine|jab)
+c0576	의료	COVID came from a laboratory	lab.?leak|wuhan|gain.of.function
+c0577	의료	Gain-of-function research should be banned	gain.of.function
+c0578	의료	COVID vaccines did more good than harm	covid|mrna && vaccin|jab && safe|saved|harm|myocard|death
+c0579	의료	Alternative medicine is useless	homeopath|naturopath|alternative medicine|chiropract|acupunct
+c0580	의료	Supplements are a waste of money	supplement|vitamin && waste|useless|work|placebo|regulat
+c0581	의료	Antidepressants are overprescribed	antidepress|ssri
+c0582	의료	ADHD is overdiagnosed	adhd && overdiagnos|diagnos|adderall|real
+c0583	의료	Therapy helps most people	therap(y|ist) && help|useless|works|waste
+c0584	의료	Mental health care should be covered like physical health	mental health && insurance|cover|access|fund|care
+c0585	의료	Mentally ill homeless people should be forced into treatment	involuntar|institutionali|asylum|committed && mental|homeless
+c0586	의료	Organ donation should be opt-out	organ && donat|donor|opt.out
+c0587	의료	People should be allowed to sell a kidney	kidney|organ && sell|pay|market|buy
+c0588	의료	Circumcision of babies should be banned	circumcis
+c0589	의료	IVF should be protected and covered	\bivf\b
+c0590	의료	Embryo selection is acceptable	embryo && select|screen|design
+c0591	의료	Surrogacy should be banned	surroga
+c0592	의료	Abortion should be allowed after viability	late.term|viability|third trimester|weeks && abort
+c0593	의료	Abortion bans should have rape and health exceptions	abort && rape|exception|incest|life of the mother
+c0594	의료	Planned Parenthood should be defunded	planned parenthood
+c0595	의료	Parents should have to consent to a minor's abortion or birth control	parental consent|parents && minor|teen && abort|birth control
+c0596	의료	Life begins at conception	conception|fetus|embryo && life|person|human|alive
+c0597	의료	Smoking should be banned in all public places	smok(e|ing) && ban|public|indoor|cigarette
+c0598	의료	Tobacco should be completely banned	tobacco|cigarette && ban|illegal|tax
+c0599	의료	Alcohol is as harmful as other drugs	alcohol && harm|worse|drug|dangerous|cancer
+c0600	의료	Alcohol should carry cancer warnings	alcohol && warning|label|cancer
+c0601	의료	Moderate drinking is fine	drink && moderat|glass|wine|healthy|safe
+c0602	의료	Marijuana use is harmful	weed|marijuana|cannabis|thc && harm|addict|psychos|brain|safe
+c0603	의료	Medical marijuana should be legal	medical (marijuana|cannabis|weed)
+c0604	의료	Cannabis should be rescheduled federally	reschedul|schedule (i|1|iii|3) && cannabis|marijuana|weed
+c0605	의료	Kratom and similar drugs should be banned	kratom|7.oh
+c0606	의료	Psychedelic therapy should be allowed	psilocybin|mdma|ketamine|ayahuasca && therap|treat|depress
+c0607	의료	Opioid makers should be punished	sackler|purdue|oxycontin|opioid
+c0608	의료	Masks work against viruses	mask|n95|respirator && work|effective|protect|useless
+c0609	의료	People should stay home when sick	stay home|sick && work|cough|spread
+c0610	의료	The US should rejoin the World Health Organization	world health organi|\bwho\b && withdraw|rejoin|leave|quit
+c0611	의료	Drug advertising on TV should be banned	drug|pharma && ad|commercial|tv|advert
+c0612	의료	Pharmaceutical patents should be shorter	pharma|drug && patent
+c0613	의료	Animal testing for medicine is necessary	animal (test|experiment|research)|lab (animal|mice|monkey)|beagle
+c0614	의료	Seed oils are unhealthy	seed oil|canola|vegetable oil
+c0615	의료	Red meat is unhealthy	red meat|saturated fat && health|unhealthy|cancer|heart
+c0616	의료	A vegan diet is healthy	vegan && health|protein|nutri|diet|deficien
+c0617	의료	Artificial sweeteners are safe	sweetener|aspartame|sucralose|diet (coke|soda)
+c0618	의료	Microplastics are a serious health threat	microplastic
+c0619	의료	Intermittent fasting works	fasting
+c0620	의료	Screen time is harmful to small children	screen time|ipad kid|tablet && kids|toddler|child|baby
+c0621	의료	Home birth is safe	home ?birth|midwi
+c0622	의료	Breastfeeding in public is fine	breast.?feed
+c0623	의료	Cosmetic surgery should be restricted for minors	cosmetic surg|plastic surg|botox|filler
+c0624	의료	Disability benefits are too hard to get	disabilit|\bssdi\b|\bssi\b && benefit|qualif|den(y|ied)|fraud
+c0625	의료	The US should allow importing cheaper drugs from Canada	import && drug|medic|prescription && canada
+c0626	의료	The FDA approves drugs too slowly	\bfda\b && approv|slow|block|regulat|trust
+c0627	의료	The CDC can be trusted	\bcdc\b
+c0628	의료	Life extension is a worthy goal	longevity|life extension|aging|immortal && cure|research|live longer|bryan johnson
+c0629	교육	School should start later in the morning	school && start && later|early|8 ?am|sleep
+c0630	교육	Schools should have uniforms	uniform && school|student|kids
+c0631	교육	The school year should be longer	summer (break|vacation)|school year|year.round school
+c0632	교육	Schools should have a four-day week	four.day|4.day && school
+c0633	교육	Schools should serve free lunch to all students	school (lunch|meal|breakfast)|lunch debt
+c0634	교육	Cursive should be taught	cursive|handwriting
+c0635	교육	Coding should be taught to all children	teach|learn|kids|school && coding|code|programming && child|kids|school
+c0636	교육	Foreign languages should be required in school	foreign language|second language|learn && language && school|require|class
+c0637	교육	Art and music should stay in schools	art|music && school|class|cut|education|program
+c0638	교육	Physical education should be required daily	\bp\.?e\.?\b|gym class|recess|physical education
+c0639	교육	Teachers are underpaid	teacher && paid|pay|salar|underpaid
+c0640	교육	Teacher tenure should be abolished	tenure && teacher|school|abolish|fire
+c0641	교육	Merit pay for teachers is a good idea	merit pay|performance pay|bad teacher
+c0642	교육	Teachers should be allowed to strike	teacher && strike|union
+c0643	교육	Teachers should not share political views in class	teacher|professor && politic|indoctrinat|view|bias
+c0644	교육	Schools are indoctrinating children	indoctrinat|brainwash && school|kids|child|college
+c0645	교육	Creationism should be taught in schools	creationis|intelligent design && school|teach|taught|science
+c0646	교육	Religious charter schools should be allowed	religious|catholic|church && school && fund|public|tax|charter
+c0647	교육	The Common Core is bad	common core
+c0648	교육	Phonics is the best way to teach reading	phonics|whole language|science of reading
+c0649	교육	Advanced classes should be kept for gifted students	gifted|honors|tracking|advanced|algebra && class|student|program|school
+c0650	교육	Algebra should be taught earlier	algebra|calculus && middle school|grade|teach|california
+c0651	교육	Students should be held back if they cannot read	held back|social promotion|repeat && grade|read
+c0652	교육	Grade inflation is a serious problem	grade inflation|grading|easy a|participation troph
+c0653	교육	Letter grades should be abolished	grades && abolish|pointless|letter|matter|ungrad
+c0654	교육	Zero tolerance policies in schools are harmful	zero.tolerance|suspen|expel|expuls && school|student|disciplin
+c0655	교육	Corporal punishment in schools should be banned	corporal punish|paddl
+c0656	교육	Single-sex schools are better	single.sex|all.girls|all.boys|boys && school && girls|separate
+c0657	교육	Boys are being left behind in education	boys|men && behind|education|school|college
+c0658	교육	Private schools increase inequality	private school && inequal|rich|elite|ban|better
+c0659	교육	Rich school districts should share funding	property tax|district && school && fund|rich|poor|zip code
+c0660	교육	Laptops and tablets hurt learning in class	laptop|chromebook|ipad|tablet|screen && school|class|learn|student
+c0661	교육	Online learning is as good as in person	online (class|learning|school|course)|remote learning|zoom school
+c0662	교육	School closures during COVID were a mistake	school && clos|covid|lockdown|remote
+c0663	교육	Public libraries should get more funding	librar(y|ies) && fund|public|close|need
+c0664	교육	College is too expensive	college|tuition|university && expensive|cost|afford
+c0665	교육	Student loans should be dischargeable in bankruptcy	student loan && bankrupt|discharg
+c0666	교육	The government should stop giving student loans	student loan|federal loan && cause|stop|tuition|guarantee|end
+c0667	교육	Trade school is a better choice than college	trade school|trades|plumber|electrician|apprentic|vocational
+c0668	교육	A college degree should not be required for most jobs	degree && require|job|hiring|employer
+c0669	교육	College athletes should be paid	college athlet|\bncaa\b|\bnil\b|student.athlete
+c0670	교육	Fraternities should be banned	fratern|\bfrats?\b|sororit|greek life
+c0671	교육	Liberal arts degrees are worthwhile	liberal arts|humanities|english major|gender studies|philosophy degree
+c0672	교육	Rich university endowments should be taxed	endowment
+c0673	교육	Harvard should give in to the Trump administration's demands	harvard|columbia && trump|fund|settle|admin
+c0674	교육	Universities are too liberal	universit|college|academia|professor && liberal|left|conservative|ideolog|woke
+c0675	교육	University administrators are too many	administrat && universit|college|bloat
+c0676	교육	Academic tenure should be abolished	tenure
+c0677	교육	Peer review is broken	peer review
+c0678	교육	Academic journals should be free to read	open access|elsevier|academic publish|paywall && journal|paper|research
+c0679	교육	PhD students should be paid more	phd|grad student|postdoc && paid|stipend|exploit|worth
+c0680	교육	College admissions essays should be dropped	admission && essay|holistic
+c0681	교육	Community college is a good choice	community college
+c0682	교육	Trigger warnings are useful	trigger warning|safe space|microaggress
+c0683	교육	Students who cheat should be expelled	cheat && student|exam|college|class|school
+c0684	교육	Exams are better than essays and homework	exam|test && essay|blue book|in.person|oral
+c0685	교육	Kindergarten and preschool should be free for all	pre.?k\b|preschool|kindergarten|head start
+c0686	교육	Children start formal school too early	finland|play.based|too young|kindergart && school|academic
+c0687	교육	Critical thinking should be taught in school	critical thinking|media literacy|logic && school|teach|taught|educat
+c0688	교육	Civics education should be required	civics
+c0689	교육	Sign language should be taught in schools	sign language
+c0690	교육	School sports get too much money	school|college && football|sports && money|fund|coach|academ
+c0691	교육	Youth tackle football should be banned	football|tackle && concuss|\bcte\b|kids|youth|brain
+c0692	교육	Special education needs more funding	special (ed|needs|education)|\biep\b
+c0693	교육	Disruptive students should be removed from class	disrupt|violent|behavior && student|kid && class|teacher
+c0694	교육	Parents should have more say in school curriculum	parents && curricul|rights|school board|say in
+c0695	교육	Moms for Liberty is harmful	moms for liberty
+c0696	교육	LGBT topics should be taught in schools	lgbt|gay|gender|pride|don't say gay && school|teach|classroom|books
+c0697	교육	Schools should tell parents if a child changes gender identity	parents && pronoun|transition|gender && school|tell|notify|secret
+c0698	교육	The Pledge of Allegiance should be recited in schools	pledge of allegiance
+c0699	교육	Schools should teach patriotism	patrioti && school|teach|history|1619|1776
+c0700	교육	The Holocaust must be taught in schools	holocaust && teach|school|educat|taught
+c0701	교육	Classic literature should stay in the curriculum	shakespeare|classics|dead white && school|read|curricul|student
+c0702	교육	IQ tests are meaningful	\biqs?\b
+c0703	교육	Learning styles and growth mindset are myths	learning styles|growth mindset|grit
+c0704	외교	The US should lift the embargo on Cuba	cuba && embargo|sanction|blockade|regime
+c0705	외교	The US should invade or strike Mexico's cartels	cartel && mexico|strike|military|terrorist|invade
+c0706	외교	Canada should become the 51st state	51st state|annex && canada
+c0707	외교	The US should take back the Panama Canal	panama canal|panama
+c0708	외교	The US should keep troops in South Korea	south korea|korea && troops|nuclear|defend|north
+c0709	외교	The US should negotiate with North Korea	north korea|kim jong
+c0710	외교	The US should keep military bases overseas	military base|bases && overseas|abroad|foreign|troops|close
+c0711	외교	The US should stop being the world's policeman	world'?s? police|interventionis|regime change|isolationis
+c0712	외교	The Iraq War was a mistake	iraq war|invasion of iraq|\biraq\b
+c0713	외교	Leaving Afghanistan was the right decision	afghanistan|taliban
+c0714	외교	Dropping atomic bombs on Japan was justified	hiroshima|nagasaki|atomic bomb
+c0715	외교	Ukraine should give up land for peace	ukrain && land|territor|peace|surrender|conced|crimea|donbas
+c0716	외교	Europe should pay for its own defense	europe|nato|germany && defen[cs]e|spend|pay|own
+c0717	외교	NATO expansion provoked Russia	nato && expan|provok|encroach|russia
+c0718	외교	Russia is a terrorist state and must be punished	russia && terroris|punish|sanction|war crime|evil
+c0719	외교	Frozen Russian assets should be given to Ukraine	russian asset|frozen asset|seize && russia|asset
+c0720	외교	Sanctions on Russia are working	sanction && russia|putin
+c0721	외교	Israel has a right to defend itself	israel && right to|defend|self.defen|exist
+c0722	외교	Hamas must be destroyed	hamas
+c0723	외교	The US should stop selling weapons to Israel	israel && weapon|arms|bomb|aid|fund && stop|send|us\b|embargo
+c0724	외교	People should boycott Israel	\bbds\b|boycott && israel
+c0725	외교	Criticism of Israel is not antisemitic	antisemit|anti.semit
+c0726	외교	Zionism is racism	zionis
+c0727	외교	A two-state solution is still possible	two.state|one.state
+c0728	외교	Israeli settlements in the West Bank are illegal	west bank|settler|settlement && israel|palestin|illegal
+c0729	외교	AIPAC has too much influence	aipac|israel(i)? lobby
+c0730	외교	Saudi Arabia should not be a US ally	saudi|\bmbs\b|khashoggi
+c0731	외교	Turkey should be removed from NATO	turkey|erdogan
+c0732	외교	China is a greater threat than Russia	china && threat|enemy|danger|russia
+c0733	외교	China will surpass the US	china && surpass|overtake|ahead|winning|superpower
+c0734	외교	China is committing genocide against Uyghurs	uyghur|uighur|xinjiang
+c0735	외교	Tibet and Hong Kong should be free from China	hong kong|tibet
+c0736	외교	Foreign aid to Africa does not work	africa && aid|usaid|corrupt|help
+c0737	외교	USAID should not have been shut down	usaid
+c0738	외교	Drone strikes are justified	drone strike|drones? && kill|strike|civilian
+c0739	외교	The war powers of the president should be limited	war powers|declare war|act of war && congress
+c0740	외교	Women should be drafted too	women && draft|selective service
+c0741	외교	Women should serve in combat roles	women|female && combat|military|soldier|infantry
+c0742	외교	Military recruiting at high schools should be banned	recruit && military|army|high school|poor
+c0743	외교	Veterans deserve better care	veteran|\bva\b && care|benefit|cut|homeless|hospital
+c0744	외교	Military parades are a waste	military parade|parade && trump|birthday|tank|army
+c0745	외교	The Department of Defense should be renamed Department of War	department of war
+c0746	외교	Brexit was a mistake	brexit
+c0747	외교	Europe is in decline	europe && decline|declin|stagnat|regulat|innovat|poor
+c0748	외교	Taiwan should be independent	taiwan && independ|country|china|part of
+c0749	외교	India is a reliable US partner	india|modi && us\b|russia|trade|ally|partner
+c0750	외교	Japan should increase its military	japan && military|rearm|defense|article 9
+c0751	외교	The UK should abolish the monarchy	monarch|royal family|king charles
+c0752	외교	Quebec and Alberta should be independent	quebec|alberta && independ|separat|secede
+c0753	외교	International law is meaningless	international law|geneva convention
+c0754	외교	Nuclear deterrence works	deterren|mutually assured|\bmad\b && nuclear
+c0755	외교	Iran should not have nuclear weapons	iran && nuclear|nuke|bomb|enrich
+c0756	외교	The Iran nuclear deal should be restored	iran deal|jcpoa|nuclear deal
+c0757	외교	Countries should pay reparations for colonialism	coloniali && reparat|apolog|blame|legacy|benefit
+c0758	외교	Museums should return stolen artifacts	museum|artifact && return|stolen|british museum
+c0759	외교	World government would be good	world government|one world
+c0760	외교	Economic aid should be tied to human rights	human rights && trade|aid|china|saudi|dictator
+c0761	외교	The US should spend more on its navy and shipbuilding	navy|shipbuild
+c0762	외교	The Golden Dome missile shield is a waste	golden dome|missile defen[cs]e|iron dome
+c0763	외교	Space should not be militarized	space force|space weapon|militar && space
+c0764	사회	Gay couples should be allowed to adopt	gay|same.sex|lesbian|homosexual && adopt|parents
+c0765	사회	Businesses should be able to refuse service to gay customers	cake|bak(er|ery)|refuse service|religious freedom && gay|lgbt|wedding|discriminat
+c0766	사회	Conversion therapy should be banned	conversion therapy
+c0767	사회	Pride parades are still needed	pride (parade|month|flag|event)
+c0768	사회	Corporations should stay out of political issues	corporat|compan|brand && woke|politic|pride|stance|boycott
+c0769	사회	Boycotts of companies work	boycott
+c0770	사회	Cancel culture is a real problem	cancel culture|cancelled|canceled && people|mob|speech|career
+c0771	사회	Wokeness has gone too far	\bwoke
+c0772	사회	Identity politics is harmful	identity politic
+c0773	사회	Pronouns should be respected	pronoun
+c0774	사회	Nonbinary gender is real	non.?binary|two genders|only two
+c0775	사회	Drag shows should be kept away from children	drag (show|queen|story)
+c0776	사회	Gender roles are harmful	gender role|traditional && men|women|masculin|feminin
+c0777	사회	Toxic masculinity is a real problem	toxic masculin|manosphere|andrew tate|incel
+c0778	사회	Men's issues are ignored	men && issue|lonel|suicide|ignored|struggle|crisis
+c0779	사회	There is a male loneliness epidemic	lonel && male|men|epidemic|young
+c0780	사회	The gender pay gap is due to discrimination	pay gap|wage gap|77 cents|equal pay
+c0781	사회	Women should be housewives	housewi|trad.?wife|homemaker|stay.at.home
+c0782	사회	The MeToo movement went too far	me ?too|false accusation|believe (all )?women
+c0783	사회	Abortion is a men's issue too	men|father && abort && say|right|opinion
+c0784	사회	Child support laws are unfair to men	child support|custody|family court|alimony
+c0785	사회	Marriage is outdated	marriage|married && outdated|pointless|worth|benefit|institution
+c0786	사회	Prenups are a good idea	prenup
+c0787	사회	Open relationships work	open (relationship|marriage)|polyam|monogam
+c0788	사회	Age gaps in relationships are a problem	age gap|age differ
+c0789	사회	People should have children	have (kids|children)|childfree|child.free|childless && selfish|regret|choice|want
+c0790	사회	It is wrong to bring children into this world	antinatal|bring (kids|children|a child)|into this world
+c0791	사회	Parents should pay for their children's college	parents && pay && college|tuition
+c0792	사회	Parents today are overprotective	helicopter|free.range|overprotect|unsupervised|kids && outside|alone
+c0793	사회	Children under 12 should be allowed to walk alone	kid|child && walk && alone|school|unsupervised
+c0794	사회	Participation trophies are harmful	participation (troph|award)
+c0795	사회	Adult children living with parents is fine	live with (their|my|your) parents|move out|living at home
+c0796	사회	Elderly people should be cared for by family	elder|aging parent|nursing home && family|care
+c0797	사회	Nursing homes are badly run	nursing home|assisted living|elder care
+c0798	사회	Adoption is better than having your own child	adopt && child|kid|baby|foster
+c0799	사회	Foster care is broken	foster (care|kid|child|home|system)
+c0800	사회	Child beauty pageants should be banned	beauty pageant|child influencer|family vlog|sharenting
+c0801	사회	Parents should not post photos of their children online	photo|picture|post && kids|child && online|facebook|instagram|consent
+c0802	사회	Pornography should be banned	porn && ban|illegal|legal
+c0803	사회	Cheating is unforgivable	cheat|infidel && spouse|partner|wife|husband|forgive|affair
+c0804	사회	Abstinence education works	abstinence
+c0805	사회	Racism is still a major problem in America	racis|systemic && america|still|real|problem
+c0806	사회	Systemic racism exists	systemic racism|institutional racism|structural racism
+c0807	사회	Reverse racism is real	reverse racis|anti.?white|racist && white people
+c0808	사회	Black History Month should continue	black history|juneteenth
+c0809	사회	Confederate monuments should be removed	confedera|statue|monument && remov|robert e|slave|tear
+c0810	사회	The Confederate flag should be banned	confederate flag
+c0811	사회	Sports teams should not use Native American names	redskins|mascot|native american && team|name|sport
+c0812	사회	Land should be given back to Native Americans	land back|native|indigenous|stolen land
+c0813	사회	The N-word should never be used	n.?word|racial slur|slurs?\b
+c0814	사회	Interracial marriage is fine	interracial
+c0815	사회	Racial profiling is sometimes justified	racial profil|profil && race|police|muslim|airport
+c0816	사회	Affordable fashion is unethical	fast fashion|shein|temu|sweatshop
+c0817	사회	People are too dependent on fast delivery	amazon prime|delivery|doordash|uber eats && lazy|driver|worker
+c0818	사회	Body positivity promotes poor health	body positiv|fat accept|fat.?sham|healthy at any
+c0819	사회	Beauty standards harm women	beauty standard|makeup|thin && women|girls|body
+c0820	사회	Tattoos are unprofessional	tattoo
+c0821	사회	Dress codes at work are outdated	dress code|suit|tie|casual && work|office|professional
+c0822	사회	Zoos should be closed	\bzoos?\b|aquarium|seaworld|captiv
+c0823	사회	Hunting for sport is wrong	trophy hunt|hunting|hunters? && sport|ethic|animal|wrong|kill
+c0824	사회	Factory farming should be banned	factory farm|animal agricultur|livestock|slaughterhouse
+c0825	사회	Animals should have legal rights	animal (rights|welfare|cruel)
+c0826	사회	Wearing fur is wrong	\bfur\b|leather && animal|wear|cruel
+c0827	사회	Pit bulls should be banned	pit ?bull|xl bully|dangerous dog
+c0828	사회	Dogs should be kept on a leash	leash|off.leash
+c0829	사회	Dogs should not be allowed in restaurants and shops	dogs? && restaurant|store|grocery|airplane|service dog|emotional support
+c0830	사회	People should adopt pets rather than buy from breeders	breeder|puppy mill|adopt && dog|pet|shelter
+c0831	사회	Cats should be kept indoors	cats? && outdoor|indoor|birds
+c0832	사회	Declawing cats should be banned	declaw
+c0833	사회	Owning exotic pets should be illegal	exotic (pet|animal)|tiger|snake && pet|own
+c0834	사회	Eating dogs or horses is no different from eating pigs	eat && dog|horse|pig|cow
+c0835	사회	Bullfighting and animal circuses should be banned	bullfight|circus|rodeo|cockfight|greyhound
+c0836	사회	Wolves should be protected	wolf|wolves && protect|ranch|reintrod|hunt
+c0837	사회	Horse racing should be banned	horse rac|kentucky derby
+c0838	사회	Daylight saving time should be abolished	daylight saving|time change|standard time|change the clocks
+c0839	사회	The US should switch to the metric system	metric system|imperial (unit|system|measure)|fahrenheit|celsius
+c0840	사회	The penny should be abolished	penn(y|ies) && abolish|coin|mint|stop|cost
+c0841	사회	Fireworks should be banned	firework
+c0842	사회	Christmas has become too commercial	christmas && commerc|war on|gift|consum|early
+c0843	사회	People should say Merry Christmas rather than Happy Holidays	merry christmas|happy holidays
+c0844	사회	Black Friday is harmful	black friday
+c0845	사회	The Olympics are a waste of money	olympic
+c0846	사회	Trans or not, sports should be divided by testosterone not sex	testosterone|olympic|boxer|khelif && women|sport
+c0847	사회	Steroids should be allowed in sports	steroid|doping|enhanced games
+c0848	사회	Boxing and MMA should be banned	boxing|\bmma\b|\bufc\b
+c0849	사회	Esports are real sports	e.?sports
+c0850	사회	Stadiums should not be built with public money	stadium && public|tax|subsid|city|billion
+c0851	사회	Athletes are overpaid	athlete|footballer|player && overpaid|paid|salar|million
+c0852	사회	Celebrities should stay out of politics	celebrit|actor|hollywood|taylor swift && politic|endors|opinion
+c0853	사회	Video games cause violence	video game && violen|shoot
+c0854	사회	Violent media should be restricted for children	violent|rated|rating && kids|child && movie|tv|media|game
+c0855	사회	Modern art is pretentious	modern art|contemporary art|banana
+c0856	사회	Art can be separated from the artist	separate && art|artist|author|rowling|kanye
+c0857	사회	Remakes and sequels are ruining movies	remake|sequel|reboot|franchise|marvel && movie|film|hollywood
+c0858	사회	Streaming has hurt musicians	spotify|streaming && artist|musician|pay|royalt
+c0859	사회	Movie theaters will survive	movie theat|cinema|theaters && streaming|dying|survive
+c0860	사회	Diversity in movies is forced	divers|representation|race.?swap && movie|film|hollywood|cast|disney
+c0861	사회	Casual swearing is fine	swear|profanity|cuss
+c0862	사회	White lies are acceptable	white lie|lie|lying && okay|wrong|always|honest
+c0863	사회	Giving money to beggars is good	panhandl|beggar|homeless && give|money|cash
+c0864	사회	Charity by billionaires does not solve problems	philanthrop|charit && billionaire|gates|rich|tax
+c0865	사회	Effective altruism is a good idea	effective altruis|longtermis
+c0866	사회	Nonprofits waste donations	nonprofit|charit && waste|overhead|scam|ceo|donat
+c0867	사회	Volunteering or national service should be required	national service|mandatory service|compulsory service|community service
+c0868	사회	Hard drugs at parties are fine for adults	recreational && drug|cocaine|party|adult|responsib
+c0869	사회	Suicide prevention nets and hotlines should be funded	suicide && prevent|hotline|988
+c0870	사회	Younger generations work less hard	gen ?z|millennial|young people && lazy|work|ethic|entitled
+c0871	사회	Boomers ruined the country	boomer
+c0872	사회	Social trust is declining	social trust|high.trust|low.trust|trust && society|community
+c0873	사회	People should talk to those with opposing politics	disagree|opposing|other side|friend && politic|talk|republican|cut off
+c0874	사회	It is fine to end friendships over politics	friend|family|relationship && trump|politic|maga|cut|vote
+c0875	사회	Patriotism is a good thing	patrioti|nationalis|proud to be
+c0876	사회	Nationalism is dangerous	nationalis
+c0877	사회	American exceptionalism is a myth	exceptionalis|greatest country|shithole|third world
+c0878	사회	The American dream is dead	american dream
+c0879	사회	Life is better now than fifty years ago	better|worse && than && 50 years|past|ever|grandparents|good old
+c0880	사회	Human overpopulation is a serious problem	overpopulat|population (growth|bomb|collapse)|too many people
+c0881	종교	God exists	\bgod\b && exist|real|proof|evidence|believe|atheis
+c0882	종교	Religion does more harm than good	religion && harm|good|evil|war|poison
+c0883	종교	Religion should stay out of politics	religion|church|christian && politic|government|state|law
+c0884	종교	Prayer helps	prayer|pray(ing)? && help|work|thoughts|nothing
+c0885	종교	Islam is a religion of peace	islam|muslim && peace|violen|terror|extrem
+c0886	종교	The burqa should be banned	burqa|burka|hijab|niqab|headscar|veil
+c0887	종교	Religious exemptions from laws should be limited	religious && exempt|liberty|freedom|accommodat
+c0888	종교	Religious exemptions for vaccines should end	exempt && vaccin|religious
+c0889	종교	Science and religion are compatible	science && religion|faith|god|bible && compat|conflict
+c0890	종교	The Bible supports evolution	evolution|genesis|creation && bible|christian|god|faith
+c0891	종교	The earth is billions of years old	young earth|old earth|6,?000 years|age of the earth
+c0892	종교	Jesus was a real historical person	jesus && histor|exist|real|myth
+c0893	종교	Christians should support refugees and the poor	christian|jesus && refugee|poor|immigra|stranger|love|hypocri
+c0894	종교	Priests should be allowed to marry	priest|celiba|clergy && marr|abuse|women
+c0895	종교	Women should be allowed to be priests and pastors	women|female && pastor|priest|ordain|clergy|preach
+c0896	종교	The Catholic Church has not dealt with abuse	catholic|church|priest && abuse|cover
+c0897	종교	Evangelicals have betrayed their values for Trump	evangelical|christian && trump|hypocri|values
+c0898	종교	Mormonism and Scientology are cults	cult\b|scientolog|mormon|jehovah
+c0899	종교	Megachurch pastors should not be rich	megachurch|prosperity gospel|televangelis|osteen
+c0900	종교	Homosexuality is a sin	gay|homosexual|lgbt && sin\b|bible|christian|church
+c0901	종교	Hell is real	\bhell\b && real|eternal|god|believe
+c0902	종교	Free will exists	free will|determinis
+c0903	종교	Astrology is nonsense	astrolog|zodiac|horoscope|mercury retrograde
+c0904	종교	Ghosts and the paranormal are real	ghosts?\b|paranormal|psychic
+c0905	종교	Aliens have visited Earth	\bufos?\b|\buaps?\b|aliens? && earth|visit|disclos|government
+c0906	종교	Intelligent life exists elsewhere in the universe	fermi|extraterrest|alien && life|universe|civilization
+c0907	종교	The moon landing was real	moon landing|apollo && fake|hoax|real
+c0908	종교	Objective morality exists	objective moral|moral relativ|morality && objectiv|subjective|god
+c0909	종교	Blasphemy laws should be abolished	blasphem
+c0910	환경	Nuclear waste is a solvable problem	nuclear waste|spent fuel
+c0911	환경	Nuclear power is too expensive	nuclear && expensive|cost|renewable|cheaper|solar
+c0912	환경	Old nuclear plants should be kept open	nuclear && close|shut|restart|diablo|three mile|germany
+c0913	환경	Wind farms are ugly and harmful	wind (turbine|farm|mill)|windmill
+c0914	환경	Plastic bags and straws should be banned	plastic (bag|straw)|paper straw
+c0915	환경	Single-use plastics should be banned	single.use|plastic && ban|packag|bottle
+c0916	환경	Recycling does not work	recycl
+c0917	환경	Bottled water should be banned	bottled water
+c0918	환경	Gas stoves should be phased out	gas stove|induction|natural gas && stove|cook
+c0919	환경	Leaf blowers should be banned	leaf blower
+c0920	환경	Lawns are wasteful	\blawns?\b && waste|grass|water|native|mow|stupid
+c0921	환경	Water use by farms should be limited	water && farm|almond|alfalfa|colorado river|agricultur && drought|use
+c0922	환경	Golf courses waste land and water	golf
+c0923	환경	Endangered species protection matters more than development	endangered|species act|extinct && protect|develop|species
+c0924	환경	Extinct animals should be brought back	de.?extinct|dire wolf|mammoth|colossal
+c0925	환경	Public lands should not be sold	public land|federal land|national forest|\bblm\b land
+c0926	환경	National parks need more funding	national park
+c0927	환경	Logging in national forests should be allowed	logging|timber|old.growth|national forest
+c0928	환경	Forests should be managed with controlled burns	controlled burn|prescribed burn|wildfire|forest management
+c0929	환경	People should not rebuild in flood and fire zones	flood|fire|hurricane|insurance && rebuild|zone|florida|malibu|coast
+c0930	환경	Whaling should be banned	whal(e|ing)
+c0931	환경	Overfishing should be limited	overfish|trawl|fishing && limit|ocean|fish stocks
+c0932	환경	Organic farming is better for the environment	organic && farm|food|environment|yield|pesticide
+c0933	환경	Genetically modified crops help feed the world	\bgmos?\b|golden rice|monsanto && feed|crop|yield
+c0934	환경	Monsanto's Roundup should be banned	roundup|glyphosate|monsanto
+c0935	환경	PFAS chemicals should be banned	\bpfas\b|forever chemical|teflon
+c0936	환경	Lead pipes should be replaced by the government	lead pipe|flint|lead && water|paint
+c0937	환경	The EPA should be weakened	\bepa\b
+c0938	환경	Environmental reviews slow down building too much	environmental review|\bnepa\b|\bceqa\b|permitting
+c0939	환경	People should eat insects	eat && insect|bugs|cricket
+c0940	환경	Beef production should be cut	beef|cattle|cows && methane|environment|emission|eat less
+c0941	환경	Zero waste living is realistic	zero waste|minimalis|consumeris
+c0942	환경	Consumerism is destroying society	consumeris|overconsum|buy less
+c0943	환경	Light pollution should be regulated	light pollution
+c0944	환경	Noise pollution should be regulated	noise (pollution|ordinance)|loud (car|music|exhaust|motorcyc)
+c0945	환경	Mosquitoes should be eradicated	mosquito && eradicat|gene drive|wipe|extinct|malaria
+c0946	환경	Geoengineering should be researched	geoengineer|solar radiation manag|stratospheric|chemtrail
+c0947	교통	Bike helmets should be mandatory	helmet && bike|bicycl|cycl|motorcyc|law|mandat
+c0948	교통	Cyclists should follow the same rules as cars	cyclist|bicyclist|bikes? && rules|red light|stop sign|law|entitled
+c0949	교통	Electric scooters should be allowed on city streets	e?.?scooter|lime|bird && sidewalk|city|ban|street
+c0950	교통	E-bikes should need a license	e.?bike && licen|regist|regulat|ban|dangerous|teen
+c0951	교통	Large trucks and SUVs should be restricted	\bsuvs?\b|pickup|truck && big|huge|pedestrian|danger|large|size|ban
+c0952	교통	Headlights are too bright	headlight|led && bright|blind
+c0953	교통	Cars should have physical buttons	touch ?screen|physical (button|control)|knob && car|dash|button
+c0954	교통	The driving age should be raised	driving age|teen driver|16 && drive|licen
+c0955	교통	Older drivers should be retested	old|elder|senior && driv && test|licen|retest
+c0956	교통	Speed limits should be lowered	speed limit|20 ?mph|speeding
+c0957	교통	Roundabouts are better than traffic lights	roundabout|traffic circle
+c0958	교통	Seat belts should be required by law	seat ?belt
+c0959	교통	Phone use while driving should be punished more	text(ing)? (and|while) driv|distracted driv|phone && driving
+c0960	교통	Airlines should be regulated more	airline && regulat|seat|fee|delay|refund|deregulat
+c0961	교통	Airplane seats are too small	seat && airplane|airline|plane|recline|legroom
+c0962	교통	The TSA should be abolished	\btsa\b|airport security
+c0963	교통	Supersonic passenger flights should return	supersonic|concorde
+c0964	교통	Boeing executives should be jailed	boeing
+c0965	교통	Flying cars and air taxis are a bad idea	flying car|evtol|air taxi
+c0966	교통	Delivery drones should be allowed	delivery drone|drone deliver
+c0967	교통	Trucking should be automated	truck && autonom|self.driving|automat|driver
+c0968	교통	Right turns on red should be banned	right (turn )?on red|turn on red
+c0969	교통	Toll roads are fair	\btolls?\b && road|bridge|highway
+c0970	교통	Manual cars are better	manual (trans|car)|stick shift
+c0971	교통	Leasing a car is a bad deal	lease|leasing && car|buy
+c0972	언론	Journalists should be allowed to keep sources secret	journalis && source|anonymous source|leak|press freedom
+c0973	언론	Trump is attacking press freedom	trump|white house && press|journalis|media|lawsuit|fcc
+c0974	언론	The Fairness Doctrine should be brought back	fairness doctrine
+c0975	언론	Fox News should be held responsible for lies	fox news|dominion|murdoch
+c0976	언론	Local news should get public support	local (news|paper|journal)|newspaper && dying|support|fund|subsid
+c0977	언론	Joe Rogan and podcasters are bad for politics	rogan|podcast && misinform|politic|influence
+c0978	언론	The FCC should not threaten broadcasters	\bfcc\b|kimmel|colbert
+c0979	언론	Billionaires should not own newspapers	bezos|washington post|billionaire|musk && own|newspaper|media
+c0980	언론	Clickbait and engagement farming ruin the internet	clickbait|engagement|rage.?bait|slop
+c0981	언론	Influencers should disclose ads	influencer|sponsor && disclos|ad|scam|regulat
+c0982	언론	Advertising should be banned or limited	advertis && ban|evil|manipulat|limit|billboard|pollution
+c0983	언론	Defamation laws should be stronger	defam|libel|slander
+c0984	언론	Satire about religion and leaders should be protected	satire|comedian|comedy|joke && offend|free|censor
+c0985	언론	Free speech does not mean freedom from consequences	freedom of speech|free speech && consequence
+c0986	언론	Musk's view of free speech is hypocritical	musk|twitter && free speech|censor|ban
+c0987	언론	People should be fired for offensive posts	fired|lose && job && post|tweet|comment|charlie kirk|speech
+c0988	언론	Holocaust denial should be illegal	holocaust && den(y|ial|ier)|illegal
+c0989	과학	Scientists should be free from political control	scien && politic|censor|trump|independen
+c0990	과학	Human cloning should be banned	clon(e|ing) && human|animal|embryo
+c0991	과학	Stem cell research should be funded	stem cell
+c0992	과학	Genetic engineering of animals and plants is acceptable	genetic(ally)? && engineer|modif|crispr
+c0993	과학	Brain implants are a good idea	neuralink|brain (implant|computer|chip)
+c0994	과학	Genetic testing companies cannot be trusted	23andme|ancestry|dna test|genetic test
+c0995	과학	Humans will live on Mars this century	mars && coloni|live|settle|human|century|musk
+c0996	과학	NASA should be replaced by private companies	nasa|spacex && private|sls|artemis|replace
+c0997	과학	We should return to the Moon	moon && return|artemis|base|nasa|go back
+c0998	과학	Space tourism should be banned	space tourism|blue origin|katy perry
+c0999	과학	The COVID lab leak theory was unfairly dismissed	lab.?leak && dismiss|racist|conspir|censor
+c1000	과학	Intelligence is mostly genetic	intelligence|\biq\b && genetic|herit|inherit|environment|nature
+c1001	과학	Men and women differ biologically in behavior	men && women && biolog|differ|innate|brain
+c1002	과학	Race is a social construct	race && social construct|biolog|genetic
+c1003	과학	Psychology studies are unreliable	replicat(e|ion)|psycholog && crisis|study|studies
+c1004	과학	Mathematics is discovered, not invented	math && discover|invent
+c1005	과학	Time zones should be abolished	time ?zone
+c1006	과학	Simulation theory is plausible	simulation && universe|living|theory|hypothesis
+c1007	과학	Pluto should be a planet	pluto

@@ -51,6 +51,13 @@ def test_serve_without_ai():
     plus = sum(p['scores']['aggression'] == -1 for p in r['points']); assert plus == r['correction']['counts_after']['b'][0]              # 찬반 축을 안 보여 줘도 비율은 맞춘다
 
 
+def test_unscored_axis_stays_null():
+    d = tempfile.mkdtemp(); blank = lambda ps_: [dict(p, scores=dict(stance=p['scores']['stance'], aggression=None)) for p in ps_]
+    op._save(os.path.join(d, 'guns.json'), ps.prepare(dict(RAW, points=blank(RAW['points'])), SPEC, blank(EXTRA)))                     # 입장만 있고 나머지 축은 채점 전
+    r = ps.Samples(d).serve('총기 규제', A, 20, no_ai); assert len(r['points']) == 20 and r['counts']['null_by_axis'] == {'stance': 0, 'aggression': 20}
+    assert all(p['scores']['aggression'] is None for p in r['points'])
+
+
 def test_turned_and_new_axis():
     d, s = folder(); S = ps.Samples(d, os.path.join(d, 'c.db')); ax = [dict(id='view', low='규제하자', high='풀자'), dict(id='tone', low='차분', high='격앙')]; calls = []
     def ask(p):

@@ -162,7 +162,11 @@ Code: [`model.py`](calibration/embedding-axis/model.py), called by `estimate()` 
 
 1. The requested number is split into support and opposition by the estimate. Comments in the middle keep the share they had in the collected posts.
 2. Within each side, comments are picked one at a time so that the scores on the other axes and the mix of communities stay as close as possible to all collected comments on that side.
-3. If one side has too few comments, fewer are returned. Comments are never invented or copied to fill a gap. With a `filler`, only the missing side is searched for in the source databases, scored and saved. Comments added this way never enter the estimated split ([FILL.md](scoring/FILL.md), Korean).
+3. If one side has too few comments, fewer are returned. Comments are never invented or copied to fill a gap. With a `filler`, an AI reads more posts only when there is a shortage.
+   - For $n$ requested comments and an estimated support share $\hat p$, $n\hat p$ supporting and $n(1-\hat p)$ opposing comments are needed. If enough scored comments exist on both sides, no AI is called.
+   - Otherwise only the missing side is read, and reading stops once the needed number is reached. Posts already collected by the word rules are read first. Their side can be wrong, so they are not counted until they are scored.
+   - If every post has been read and there are still too few, fewer comments are returned at the same split and marked as short. Comments added this way never enter the estimated split ([FILL.md](scoring/FILL.md), Korean).
+   - For the 22 prepared issues, a request for 10 comments needs no AI at all. For 30, only religion in public schools is short, by 4 supporting comments. For 100, 21 issues are short.
 
 Code: [`representative_comments.py`](scoring/representative_comments.py) collects and scores on request. [`prepared_samples.py`](scoring/prepared_samples.py) picks from comments scored in advance and needs no AI when the issue and axes match.
 

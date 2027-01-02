@@ -42,7 +42,7 @@ def test_only_what_is_missing():
 
 def test_ratio_and_judgement_do_not_move():
     s, d, ai, S, F = make(); before = S.all['guns']['base'], S.all['guns']['estimate']; few = talk(38) + talk(2, -1, start=50)
-    x = [go(S, b, few) for b in cm.BASES]; c0 = [(c['community'], c['share']) for c in x[3]['communities']]; F.stock('guns', 60, 400); y = [go(ps.Samples(s), b, few) for b in cm.BASES]
+    x = [go(S, b, few) for b in cm.BASES]; c0 = [(c['community'], c['share']) for c in x[3]['communities']]; F.stock('guns', 140, 400); y = [go(ps.Samples(s), b, few) for b in cm.BASES]
     assert sum(p.get('found_by') == 'fill' for p in S.all['guns']['points']) > 20 and (S.all['guns']['base'], S.all['guns']['estimate']) == before
     strip = lambda r: [{k: v for k, v in g.items() if k != 'available'} for g in r['regions'] + r['unsure']]
     for a, b in zip(x, y): assert a['ratio'] == b['ratio'] and strip(a) == strip(b)
@@ -53,20 +53,43 @@ def test_ratio_and_judgement_do_not_move():
 def test_kept_and_not_read_twice():
     s, d, ai, S, F = make(); go(S, 'us', count=90, filler=F); first = list(ai.read); assert len(first) == len(set(first))
     T = ps.Samples(s); G = fill.Filler(T, ai, d, '가짜 AI'); r = go(T, 'us', count=90, filler=G); assert r['fill'] is None and len(r['points']) == 90 and ai.read == first       # 저장한 것만으로 충분하다
-    G.stock('guns', 90, 400); assert len(ai.read) == len(set(ai.read)) > len(first)
+    G.stock('guns', 180, 400); assert len(ai.read) == len(set(ai.read)) > len(first)
     kept = T.filled('guns'); assert not any('HARMFUL' in p['text'] or 'weather' in p['text'] for p in kept['points']) and {'off', 'harm'} <= set(kept['read'].values())
     assert all(p['scored_by'] == '가짜 AI' and 'harm' not in p['scores'] and p['on'] for p in kept['points'])
 
 
-def test_stock_target():
-    s, d, ai, S, F = make(); m = fill.stock_needs(S.all['guns']); assert [n['need'] for n in m] == [65, 75]       # 기본 목표는 찬성 100, 반대 100
-    r = F.stock('guns', 50); assert not fill.stock_needs(S.all['guns'], 50) and [x['found'] >= x['need'] for x in r['needs']] == [True, True]
+def sides(S): s = [cp.side(p, 'stance') for p in S.all['guns']['points']]; return {k: s.count(k) for k in (1, -1, 0)}
+
+
+def test_needs_follow_the_ratio():
+    """필요한 수는 요청한 수 x 추정 비율이다. 모자란 쪽만 읽고, 충분하면 읽지 않는다"""
+    s, d, ai, S, F = make(); have, p = sides(S), S.all['guns']['estimate']['share']; side = lambda n: fill._side(n['filters']['axes']['stance'])
+    for count in (10, 60, 90, 200):
+        goal = cm.split(count, p, min(S.all['guns']['base']['neutral'], have[0] / count)); assert {side(n): n['need'] for n in fill.ratio_needs(S, 'guns', count)} == {k: goal[k] - have[k] for k in (1, -1) if goal[k] > have[k]}
+    assert F.stock('guns', 10) == dict(read=0, added=0, calls=0, errors=0, needs=[]) and not ai.read
+    one = next(c for c in range(10, 300) if len(fill.ratio_needs(S, 'guns', c)) == 1); n, = fill.ratio_needs(S, 'guns', one); word = {1: YES, -1: NO}[side(n)]
+    r = F.stock('guns', one); assert r['needs'][0]['status'] == 'filled' and not fill.ratio_needs(S, 'guns', one) and word in ' '.join(ai.read) and len(ai.read) <= 10
+
+
+def picks(s, rows, community='블루스카이'):
+    """rows는 (글 번호, 글, 규칙이 본 쪽)"""
+    f = os.path.join(s, 'picks'); os.makedirs(f, exist_ok=True); op._save(os.path.join(f, 'guns.json'), dict(issue='guns', points=[dict(id=i, text=t, context=None, year=2020, community=community, source=dict(name='n', url='u', license='l'), by='rule', side=k, rule='x') for i, t, k in rows])); return f
+
+
+def test_picks_are_read_first_but_not_counted():
+    """규칙이 모은 글은 틀릴 수 있어서, 채점하기 전에는 세지 않고 먼저 읽기만 한다"""
+    s, d, ai, S, F = make(); rows = [('a%d' % i, '%s picked item%d neighbour%d' % (YES if i % 4 == 0 else NO, i, i), -1) for i in range(30)]; f = picks(s, rows, 'debate.org'); before = fill.ratio_needs(S, 'guns', 90)
+    n = fill.Filler(S, None, d, picks=f).stock('guns', 90)['needs']; assert [(x['need'], x['found']) for x in n] == [(x['need'], 0) for x in before] and [x['picked'] for x in n] == [30 if fill._side(x['filters']['axes']['stance']) < 0 else 0 for x in n] and not ai.read
+    low = [x for x in before if fill._side(x['filters']['axes']['stance']) < 0]; G = fill.Filler(S, ai, d, '가짜 AI', picks=f); r = G.fill('guns', low); assert r['needs'][0]['status'] == 'filled' and sum('picked' in t for t in ai.read) == 30 and 'picked' in ai.read[0]
+    kept = S.filled('guns')['points']; assert {p['scores']['stance'] for p in kept} == {1, -1} and all((p['scores']['stance'] > 0) == (YES in p['text']) for p in kept)        # 규칙이 틀린 글은 AI가 본 쪽으로 저장한다
+    left = G.fill('guns', low, max_read=10); assert not set(ai.read[:-left['read']]) & set(ai.read[-left['read']:])
+    r = go(S, 'community', count=10, filler=G); assert 'debate.org' not in {p['source']['file'] for p in r['points']} and go(S, 'us', count=90, filler=G)['points']
 
 
 def test_says_when_it_cannot_fill():
-    s, d, ai, S, F = make(); r = go(S, 'us', count=400, filler=F); assert r['selection']['short'] and '자료 부족' in r['note'] and F.fill('guns', r['needs'])['read'] <= 100
-    r = F.stock('guns', 500, 5000); assert {x['status'] for x in r['needs']} == {'not_in_db'} and len({p['id'] for p in S.all['guns']['points']}) == len(S.all['guns']['points'])
-    s, d, ai, S, F = make(); F.max_read = 10; r = go(S, 'us', count=90, filler=F); assert r['fill']['read'] == 10 == len(ai.read) and 'read_limit' in {x['status'] for x in r['fill']['needs']}
+    s, d, ai, S, F = make(); r = go(S, 'us', count=400, filler=F); assert r['selection']['short'] and '이어서' in r['note'] and abs(r['selected_share'] - r['ratio']['share']) < .02 and F.fill('guns', r['needs'])['read'] <= 100
+    r = F.stock('guns', 1000, 5000); assert {x['status'] for x in r['needs']} == {'not_in_db'} and len({p['id'] for p in S.all['guns']['points']}) == len(S.all['guns']['points'])
+    s, d, ai, S, F = make(); F.max_read = 10; r = go(S, 'us', count=90, filler=F); assert r['fill']['read'] == 10 == len(ai.read) and 'read_limit' in {x['status'] for x in r['fill']['needs']} and '이어서' in r['note']
     s, d, ai, S, F = make(broken=True); r = go(S, 'us', count=90, filler=F); assert r['fill']['needs'][0]['status'] == 'ai_error' and r['points'] and not S.filled('guns')['read']
     s, d, ai, S, F = make(); F.ask = None; r = go(S, 'us', count=90, filler=F); assert {x['status'] for x in r['fill']['needs']} == {'no_ai'} and r['points']
 

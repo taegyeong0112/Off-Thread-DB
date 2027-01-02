@@ -292,7 +292,7 @@ def _choose(r, s, flip, pool, talk, axes, main, f, want, limit, rounds):
     if not left and basis in ('us', 'community'): need(want)
     if not left: return [], steps, '필터에 맞는 댓글이 없어요. 필터를 줄여 주세요.'
     if basis == 'community':
-        names = {v: k for k, v in FILES.items()}; files = sorted({p['source']['file'] for p in outside}); picked = []
+        names = {v: k for k, v in FILES.items()}; files = sorted({p['source']['file'] for p in outside} & set(names)); picked = []      # 토론 사이트처럼 비율을 세지 않는 곳에서 채운 글은 뺀다
         for i, file in enumerate(files):
             mine = [p for p in outside if p['source']['file'] == file]; rate, z = ratio(s, flip, mine, dict({k: f[k] for k in ('years', 'group') if k in f}, community=[names[file]]), main); rows = [p for p in mine if _passes(p, {**say, **show})]
             try: w = weights(mine, main, .5 if rate['share'] is None else rate['share'], z); known = rate['share'] is not None

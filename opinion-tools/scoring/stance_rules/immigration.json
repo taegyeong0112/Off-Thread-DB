@@ -2,40 +2,43 @@
  "issue": "immigration",
  "topic": "불법 체류 이민자를 추방해야 하는가? (미국)",
  "high": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
-  "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "deport + them all|all illegals|every illegal|all illegal|illegals|illegal aliens|illegal immigrants|every single",
-  "illegals|illegal aliens|illegal immigrants + go home|have to go|must go|must leave|broke the law|should be deported|need to be deported|send them back|criminals"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "i'm against|i am against|i'm opposed to|i am opposed to > illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "deport > them all|all illegals|every illegal|all illegal|illegals|illegal aliens|illegal immigrants|every single|all the illegal",
+  "illegals|illegal aliens|illegal immigrants|illegal immigrant > have to go|must go|need to go|should be deported|need to be deported|must be deported|should go home|go home|must leave|should be sent",
+  "we need|support|need|want|voted for > mass deportation|mass deportations|deportations"
  ],
  "low": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
-  "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "abolish ice|no human is illegal|no one is illegal|stop the deportations|stop deportations|stop deporting|immigrants make america",
-  "undocumented|immigrants|dreamers + path to citizenship|amnesty|deserve|contribute|pay taxes|hard working|hardworking"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "no human is illegal|no one is illegal|stop the deportations|stop deportations|stop deporting",
+  "undocumented|undocumented immigrants|undocumented people > pay taxes|contribute|deserve|are not criminals|are human|paid|commit less|commit fewer|work hard",
+  "support|deserve|grant|give|need|want|offer > amnesty|a path to citizenship|path to citizenship|a pathway to citizenship",
+  "mass deportation|mass deportations > is wrong|would destroy|would devastate|is cruel|are cruel|are wrong|would cost|will destroy|will hurt|would hurt|is evil|is inhumane"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "authority|if we|judge"
  ],
  "titles": {
   "high": [
-   "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|deported|deport|deportation|deporting|punished|sent back|arrested"
+   "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|deported|deport|deportation|deporting|punished|sent back|arrested",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant"
   ],
   "low": [
-   "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|amnesty|citizenship|citizens|path|stay|licenses|benefits|accepted|welcome*"
+   "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|amnesty|citizenship|citizens|path|stay|licenses|benefits|accepted|welcome*",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "authority|if we|judge",
+   "berlin-type|charging"
   ],
-  "about": "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant|immigrants*|aliens*|illegals*|immigration*|immigrant*",
-  "exact": {
-   "illegal immigrants": -1,
-   "illegal aliens": -1,
-   "undocumented immigrants": -1,
-   "illegals": -1,
-   "illegal immigration": -1,
-   "illegal immigrant": -1
-  },
+  "about": "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant|aliens*|illegals*|immigrant*|immigrants*|immigration*",
+  "exact": {},
   "skip": [
    "not sure|undecided|both sides|playing"
   ]

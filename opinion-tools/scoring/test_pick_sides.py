@@ -35,6 +35,11 @@ def test_no_copies_one_per_person_mixed():
     P = pk.pick([p(i, 'a', i, ' '.join('a%d%s' % (i, w) for w in WORD)) for i in range(50)] + [p(100 + i, 'b', i, ' '.join('b%d%s' % (i, w) for w in WORD)) for i in range(5)], 10); assert collections.Counter(x['community'] for x in P) == dict(a=5, b=5)
 
 
+def test_long_posts_only_when_short():
+    P = [dict(id=str(i), text=' '.join('w%d_%d' % (i, j) for j in range(n)), author=i, community='debate.org', side=1, by='own_side') for i, n in [(i, 20) for i in range(5)] + [(i, 150) for i in range(5, 9)]]
+    assert all(len(p['text']) <= pk.LENGTH[1] for p in pk.pick(P, 5)) and len(pk.pick(P, 5)) == 5 and len(pk.pick(P, 7)) == 7
+
+
 def test_gate_loses_nothing():
     G = pk.gate({'zoo': R, 'b': dict(R, high=['ban + circus*'], low=['keep the tent'])}); assert G('please close those zoos') == {'zoo'} and G('ban all circuses') == {'b'} and not G('nice weather')
     for t in ('close the zoos', 'zoos should stay', 'all zoos must close'): assert not sr.side(t, R) or 'zoo' in G(t)

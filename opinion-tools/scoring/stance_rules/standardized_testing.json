@@ -2,38 +2,44 @@
  "issue": "standardized_testing",
  "topic": "표준화 시험을 없애야 하는가? (미국)",
  "high": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + standardized tests|standardized testing|standardized test|standardised testing|sat|exams",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + standardized tests|standardized testing|standardized test|standardised testing|sat|exams",
-  "standardized tests|standardized testing|standardized test|standardised testing|sat|exams + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "standardized tests|standardized testing|standardized test + useless|racist|biased|harm*|ruined|waste|don't measure|doesn't measure|stop|abolish|end|get rid"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > standardized tests|standardized testing|standardized test|standardised testing",
+  "i'm against|i am against|i'm opposed to|i am opposed to > standardized tests|standardized testing|standardized test|standardised testing",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > standardized tests|standardized testing|standardized test|standardised testing",
+  "standardized tests|standardized testing|standardized test|standardised testing > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "standardized tests|standardized testing|standardized test|high stakes testing > are useless|is useless|are racist|are biased|is biased|are a waste|is a waste|don't measure|do not measure|doesn't measure|is ruining|has ruined|ruined|is harmful|are terrible|are not a good|is not a good|are bad|only measure*|only work",
+  "abolish|end|eliminate|get rid of|stop|ban|less|hate > standardized testing|standardized tests|standardized test",
+  "teaching to the test|teach to the test"
  ],
  "low": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + standardized tests|standardized testing|standardized test|standardised testing|sat|exams",
-  "standardized tests|standardized testing|standardized test|standardised testing|sat|exams + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "standardized tests|standardized testing|the sat|test scores + objective|best predictor|predict*|fairest|meritocra*|help poor|less biased"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > standardized tests|standardized testing|standardized test|standardised testing",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > standardized tests|standardized testing|standardized test|standardised testing",
+  "standardized tests|standardized testing|standardized test|standardised testing > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "standardized tests|standardized testing|the sat|test scores > are objective|is objective|best predictor|predict*|fairest|are the fairest|are the best|is the best|help poor|less biased|are necessary|are useful",
+  "bring back > standardized|the sat|sat"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
   "drug|blood|polygraph"
  ],
  "titles": {
   "high": [
-   "standardized tests|standardized testing|standardized test|standardised testing|sat|exams + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|scrap"
+   "standardized tests|standardized testing|standardized test|standardised testing > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|scrap",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > standardized tests|standardized testing|standardized test|standardised testing"
   ],
   "low": [
-   "standardized tests|standardized testing|standardized test|standardised testing|sat|exams + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|required|objective|fair"
+   "standardized tests|standardized testing|standardized test|standardised testing > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|required|objective|fair",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > standardized tests|standardized testing|standardized test|standardised testing"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
    "drug|blood|polygraph"
   ],
-  "about": "standardized tests|standardized testing|standardized test|standardised testing|exams|tests*|testing*|test*|exams*",
+  "about": "standardized tests|standardized testing|standardized test|standardised testing|test*|testing*|tests*",
   "exact": {
    "standardized tests": -1,
    "standardized testing": -1,
    "standardized test": -1,
-   "standardised testing": -1,
-   "exams": -1
+   "standardised testing": -1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

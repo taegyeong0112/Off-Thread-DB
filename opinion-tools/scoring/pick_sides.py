@@ -13,7 +13,7 @@ from point_stats import wilson
 
 DB = ['블루스카이', '해커뉴스_사회이슈', '노스트르', '레딧', '레미', '마지널레볼루션', '마지널레볼루션_2019년까지', '바이오로고스', '카토크', '쿼터투스리', '피스풀사이언스', '스택익스체인지_최근']     # 트루스소셜은 약관 때문에 뺀다
 SIDED = ['토론글', '설문투표', '의견글']     # debate.org(2007~2018). 글쓴이가 고른 편이 적혀 있고, 의견글은 첫 단어가 Yes나 No인 것만 쓴다. 비상업 이용 조건
-PER_SIDE, LENGTH, PASS = 100, (30, 600), .5
+PER_SIDE, LENGTH, LONG, PASS = 100, (30, 600), 1200, .5     # LONG은 쪽마다 PER_SIDE를 못 채웠을 때만 쓰는 토론 글의 길이
 HARM = re.compile(r"\b(kill (your|him|her|them)sel(f|ves)|kys|(should|must|deserve to) (all )?(die|be (shot|killed|hanged|exterminated))|n[i1]gg\w*|fagg?ots?|kikes?|tranny|trannies|retards?|subhumans?|vermin)\b|\b\d{3}[-. ]\d{3}[-. ]\d{4}\b|\S+@\S+\.\w{2,}", re.I)      # 눈에 띄는 것만 거른다
 TALK = re.compile(r"\b(opponents?|forfeit\w*|(this|my|the|a|another) debate|debat(e|ing) (this|you|me)|i accept|acceptance|(first|next|last|final|this|second) round|rd\.? ?\d|round \d|rebut\w*|refut\w*|contentions?|burden of proof|bop|devil'?s advocate|resolution|vote (for )?(pro|con)|pro|con|good luck|voters)\b|\[user\]", re.I)      # 토론 진행에 대한 말. 댓글로 보여 주기에 알맞지 않다
 clean = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>|https?://\S+', ' ', t or ''))).strip()
@@ -34,20 +34,12 @@ def posts(path, community, want=lambda t: True, span=(0, 1 << 62)):
         if LENGTH[0] <= len(t) <= LENGTH[1]: yield dict(own=own(r['text']), id=str(r['uid']), text=t, context=r['title'], year=r['year'], community=community, author=r['author_no'], thread=r['context_id'], source=dict(name=r['name'], url=r['url'], license=r['license']))
 
 
-def keys(rules):
-    """규칙마다 꼭 나와야 하는 말. 이 말이 없는 글은 단어로 쪼개 보지 않아도 되므로 빨라진다"""
-    return [[[w.strip().strip('*').lower() for w in part.split('|')] for part in rule.split('+')] for side in ('high', 'low') for rule in rules[side]]
-
-
-def maybe(t, K): return any(all(any(w in t for w in part) for part in rule) for rule in K)
-
-
 def gate(R):
     """낱말 → 그 낱말이 있어야만 걸릴 수 있는 안건. 안건이 많아져도 글마다 낱말만 한 번 찾아보면 되게 한다"""
     whole, head = collections.defaultdict(set), collections.defaultdict(set)
     for k, r in R.items():
         for rule in r['high'] + r['low']:
-            long = [[max(w.split(), key=len) for w in part.strip().lower().split('|')] for part in rule.split('+')]
+            long = [[max(w.split(), key=len) for w in part.strip().lower().split('|')] for part in re.split('[+>]', rule)]
             for w in max(long, key=lambda p: (min(map(len, p)), -len(p))): (head if w.endswith('*') else whole)[w.rstrip('*')].add(k)
     cut = sorted({len(w) for w in head})
     def issues(t):
@@ -60,7 +52,7 @@ def gate(R):
 
 
 def _scan(job):
-    path, community, R, span = job; K = {k: keys(r) for k, r in R.items()}; G = gate(R); out = []
+    path, community, R, span = job; G = gate(R); out = []
     for p in posts(path, community, G, span):
         t = p['own'].lower().replace('’', "'"); near = sorted(G(t))
         if not near or HARM.search(p['text']): continue
@@ -74,12 +66,12 @@ def sided(path, community, R):
     """토론 사이트 글. 제목 규칙(titles)으로 제목이 찬성 쪽 주장인지 반대 쪽 주장인지 정하고, 글쓴이가 그 제목에 찬성했는지 반대했는지를 곱한다"""
     c = sqlite3.connect('file:%s?mode=ro' % path, uri=True); c.row_factory = sqlite3.Row; T = {k: r['titles'] for k, r in R.items() if r.get('titles')}; way = {}
     for r in c.execute("""select p.uid, p.author_no, p.year, p.text, p.context_id, x.title, s.name, s.url, s.license, p.own_stance from posts p join contexts x on x.context_id = p.context_id left join sources s on s.source_id = p.source_id
-          where (p.own_stance in ('support', 'oppose') or p.kind = 'opinion') and length(p.text) between ? and ?""", (LENGTH[0], LENGTH[1] * 2)):
+          where (p.own_stance in ('support', 'oppose') or p.kind = 'opinion') and length(p.text) between ? and ?""", (LENGTH[0], LONG * 2)):
         h = r['title'] or ''
         if h not in way: name = ' '.join(sr.words(h)); way[h] = {k: v for k, t in T.items() for v in [t.get('exact', {}).get(name) or sr.side(h, t)] if v}
         if not way[h]: continue
         t = clean(r['text']); W = sr.words(t)
-        if not LENGTH[0] <= len(t) <= LENGTH[1] or HARM.search(t) or TALK.search(t): continue
+        if not LENGTH[0] <= len(t) <= LONG or HARM.search(t) or TALK.search(t): continue
         for k, v in way[h].items():
             agree = r['own_stance'] or {'yes': 'support', 'no': 'oppose'}.get(W[0] if W else '')
             if not agree: continue
@@ -113,14 +105,15 @@ def grams(t): w = sr.words(t); return {' '.join(w[i:i + 3]) for i in range(max(1
 
 
 def pick(found, per_side=PER_SIDE, seed=1):
-    """겹치는 글과 같은 사람의 글을 빼고, 커뮤니티를 돌아가며 하나씩 고른다. 커뮤니티 글이 모자랄 때만 토론 사이트 글을 쓴다"""
-    out = []; found = sorted(found, key=lambda p: (p['community'], p['id'])); random.Random(seed).shuffle(found)
+    """겹치는 글과 같은 사람의 글을 빼고, 커뮤니티를 돌아가며 하나씩 고른다. 커뮤니티 글이 모자랄 때만 토론 사이트 글을 쓰고, 그래도 모자라면 긴 토론 글을 쓴다"""
+    step = lambda p: 0 if p['by'] == 'rule' else 1 if len(p['text']) <= LENGTH[1] else 2
+    out = []; r = random.Random(seed); found = sorted(found, key=lambda p: (p['community'], p['id'])); short, long = [p for p in found if step(p) < 2], [p for p in found if step(p) == 2]; r.shuffle(short); r.shuffle(long); found = short + long
     for side in (1, -1):
         who, seen, got = set(), collections.defaultdict(list), []
-        for by in ('rule', 'own_side'):
+        for now in (0, 1, 2):
             box = collections.defaultdict(list)
             for p in found:
-                if p['side'] == side and p['by'] == by: box[p['community']].append(p)
+                if p['side'] == side and step(p) == now: box[p['community']].append(p)
             while box and len(got) < per_side:
                 for c in sorted(box, key=lambda c: (len(box[c]), c)):
                     while box[c]:

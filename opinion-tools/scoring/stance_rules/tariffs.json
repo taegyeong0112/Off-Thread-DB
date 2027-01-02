@@ -2,34 +2,44 @@
  "issue": "tariffs",
  "topic": "수입품 관세를 올려야 하는가? (미국)",
  "high": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + free trade|free-trade",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + free trade|free-trade",
-  "free trade|free-trade + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "tariffs + protect american|bring back|bring jobs|protect our|are good|level the playing|are working|necessary|leverage|i support|american jobs|american workers",
-  "free trade + destroyed|killed|hollowed|sold out|disaster|scam|shipped"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > free trade|free-trade",
+  "i'm against|i am against|i'm opposed to|i am opposed to > free trade|free-trade",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > free trade|free-trade",
+  "free trade|free-trade > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "tariffs > are working|are necessary|are needed|protect american|protect our|are a good idea|help american|are a good thing|are the right + american*|china|industr*|jobs|manufactur*|trade|workers",
+  "i support|i'm for|i like|i love|i favor|i agree with|we need|i'm in favor of|we need more|we need higher > tariffs|higher tariffs|trump's tariffs|tariffs on|more tariffs",
+  "should|must|need to|have to > raise|impose|put|place|use|increase > tariffs|a tariff|high tariffs|heavy tariffs|higher tariffs|huge tariffs",
+  "free trade > has destroyed|destroyed|has killed|killed|hollowed|has been a disaster|is a scam|shipped|hurts|hurt|only benefits|sold out|is a lie|is a myth|has hurt|has failed"
  ],
  "low": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + free trade|free-trade",
-  "free trade|free-trade + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > free trade|free-trade",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > free trade|free-trade",
+  "free trade|free-trade > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
   "tariffs + are a tax|is a tax|hurt|stupid|raise prices|higher prices|paid by|inflation|disaster|idiotic|illegal|killing|are taxes",
   "free trade + good|benefits|prosperity|i support|makes us"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "zone|agreement with"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "zone|agreement with",
+  "still believe|justify|hypocri*|supporters|trying to explain|inflation biggest",
+  "delusion*|message|admits|believes|actually believe*|thinks|think tariffs|bombastic|retaliat*|explain how|people say"
  ],
  "titles": {
   "high": [
-   "free trade|free-trade + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+   "tariffs|protectionism > good|raised|increased|beneficial|necessary|justified|work|better",
+   "raise|increase|impose|support > tariffs|import tariffs",
+   "free trade > bad|harmful|ended|abolished|stopped|hurt*"
   ],
   "low": [
-   "free trade|free-trade + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+   "free trade > good|beneficial|best|better|necessary|benefits|work|right"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "zone|agreement with"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "zone|agreement with",
+   "still believe|justify|hypocri*|supporters|trying to explain|inflation biggest",
+   "delusion*|message|admits|believes|actually believe*|thinks|think tariffs|bombastic|retaliat*|explain how|people say"
   ],
-  "about": "free trade|free-trade|trade*|free-trade*",
+  "about": "tariff*|trade|protectionis*",
   "exact": {
    "free trade": -1,
    "free-trade": -1

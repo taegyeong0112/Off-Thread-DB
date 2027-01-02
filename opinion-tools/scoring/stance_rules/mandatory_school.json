@@ -2,38 +2,45 @@
  "issue": "mandatory_school",
  "topic": "학교 교육을 의무로 해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + high school|school attendance|compulsory education|compulsory schooling|school",
-  "high school|school attendance|compulsory education|compulsory schooling|school + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "school|education + should be mandatory|should be compulsory|should be required"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > compulsory education|compulsory schooling|mandatory schooling|mandatory education",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > compulsory education|compulsory schooling|mandatory schooling|mandatory education",
+  "compulsory education|compulsory schooling|mandatory schooling|mandatory education > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "education|school|schooling|high school > should be mandatory|should be compulsory|must be compulsory|should be required",
+  "children|kids > should|must|need to|have to > be in school|go to school|attend school",
+  "compulsory education|compulsory schooling|mandatory education > is good|is necessary|is important|protects|ensures|is one of"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + high school|school attendance|compulsory education|compulsory schooling|school",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + high school|school attendance|compulsory education|compulsory schooling|school",
-  "high school|school attendance|compulsory education|compulsory schooling|school + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "compulsory|mandatory|forced + schooling|school attendance|education + abolish|end|prison|wrong|immoral|indoctrination|tyranny"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > compulsory education|compulsory schooling|mandatory schooling|mandatory education",
+  "i'm against|i am against|i'm opposed to|i am opposed to > compulsory education|compulsory schooling|mandatory schooling|mandatory education",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > compulsory education|compulsory schooling|mandatory schooling|mandatory education",
+  "compulsory education|compulsory schooling|mandatory schooling|mandatory education > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "school|education|schooling > should not be mandatory|shouldn't be mandatory|should be optional|should be voluntary|should not be compulsory|shouldn't be compulsory",
+  "compulsory schooling|compulsory education|mandatory schooling|forced schooling > is wrong|is immoral|is a|violates|has failed|is slavery|is tyranny|was designed|was created",
+  "kids|children|students > forced to|forced > go to school|attend school|into school"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
   "uniform*|class*|community service|military|vaccin*|pray*|religio*|lunch*|sports|gym|p.e|pe|physical|language*|art|music|drug*|sex|pledge|year|test*|service|math|science|financ*|college|later|start*|hours|private|home*|phone*"
  ],
  "titles": {
   "high": [
-   "high school|school attendance|compulsory education|compulsory schooling|school + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|mandatory|compulsory|required|forced"
+   "school|education|schooling|high school|attendance > mandatory|compulsory|required",
+   "mandatory|compulsory > school|education|schooling|attendance|schooling"
   ],
   "low": [
-   "high school|school attendance|compulsory education|compulsory schooling|school + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|optional|voluntary"
+   "school|education|schooling|attendance > optional|voluntary"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "uniform*|class*|community service|military|vaccin*|pray*|religio*|lunch*|sports|gym|p.e|pe|physical|language*|art|music|drug*|sex|pledge|year|test*|service|math|science|financ*|college|later|start*|hours|private|home*|phone*"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "uniform*|class*|community service|military|vaccin*|pray*|religio*|lunch*|sports|gym|p.e|pe|physical|language*|art|music|drug*|sex|pledge|year|test*|service|math|science|financ*|college|later|start*|hours|private|home*|phone*",
+   "bilingual|seatbelt*|athletes|sciences|brains"
   ],
-  "about": "high school|school attendance|compulsory education|compulsory schooling|school|school*|attendance*|education*|schooling*",
+  "about": "school*|education|attend*",
   "exact": {
-   "high school": 1,
-   "school attendance": 1,
    "compulsory education": 1,
    "compulsory schooling": 1,
-   "school": 1
+   "mandatory schooling": 1,
+   "mandatory education": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

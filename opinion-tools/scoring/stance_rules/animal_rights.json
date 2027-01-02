@@ -2,37 +2,44 @@
  "issue": "animal_rights",
  "topic": "동물에게 권리를 더 주어야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + animal rights|animals",
-  "animal rights|animals + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "animals + have rights|deserve rights|are sentient|feel pain|deserve respect|deserve to live|deserve better|aren't ours|are not ours",
-  "stop animal testing|end animal testing|animal testing is cruel|animal cruelty is|go vegan|animal liberation"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > animal rights",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > animal rights",
+  "animal rights > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "animals > have rights|deserve rights|should have rights|deserve equal|deserve the same|deserve better|deserve respect|are not ours|aren't ours|deserve to live|deserve to be|deserve legal",
+  "ban|stop|end > animal testing|animal experiments|animal experimentation|testing on animals",
+  "animal testing > is cruel|is wrong|should be banned|is unnecessary|is unethical|should be illegal",
+  "animal rights > matter|are human|is important|are important|now|is a justice"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + animal rights|animals",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + animal rights|animals",
-  "animal rights|animals + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "animals + don't have rights|do not have rights|have no rights|are food|are not people|aren't people|are property|are not equal|shouldn't have rights",
-  "animal testing + necessary|saves lives|needed|essential"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > animal rights",
+  "i'm against|i am against|i'm opposed to|i am opposed to > animal rights",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > animal rights",
+  "animal rights > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "animals > don't have rights|do not have rights|have no rights|should not have rights|shouldn't have rights|are not people|aren't people|are property|are not equal|are not moral|cannot have rights|can't have rights",
+  "animal testing|animal research|animal experimentation > is necessary|saves lives|is needed|is essential|has saved|is vital|is important|is justified",
+  "animal rights > activists|people|movement|nuts|crowd > are|is > crazy|insane|hypocrites|nuts|extremists|terrorists|wrong|stupid|ridiculous",
+  "human|humans|people|human rights > are more important than|matter more than|come before|are superior to|over > animals|animal rights|animal"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "zoo*|test*|pets|circus*|hunt*|eat*|kill*|endangered"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "zoo*|pets|circus*|hunt*|endangered|pokemon|very wrong"
  ],
  "titles": {
   "high": [
-   "animal rights|animals + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|rights|same rights|protected|equal"
+   "animal* > rights|same rights|equal rights|equal|protected by",
+   "animal testing|animal experimentation|testing on animals|animal research > banned|stopped|illegal|wrong|cruel|abolished|immoral|unethical",
+   "ban|stop|end|banning|abolish > animal testing|animal experimentation|testing on animals"
   ],
   "low": [
-   "animal rights|animals + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+   "animal testing|animal experimentation|testing on animals|animal research > allowed|legal|justified|necessary|good|beneficial|continue|ethical|acceptable|permitted"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "zoo*|test*|pets|circus*|hunt*|eat*|kill*|endangered"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "zoo*|pets|circus*|hunt*|endangered|pokemon|very wrong"
   ],
-  "about": "animal rights|animals|rights*|animals*",
+  "about": "animal*",
   "exact": {
-   "animal rights": 1,
-   "animals": 1
+   "animal rights": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

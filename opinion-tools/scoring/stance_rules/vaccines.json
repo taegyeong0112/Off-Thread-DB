@@ -2,42 +2,52 @@
  "issue": "vaccines",
  "topic": "백신을 의무화해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate",
-  "vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "vaccines|vaccination|vaccinations|vaccine mandates + should be mandatory|should be required|save lives|saved millions|must be required|protect everyone|public health",
-  "get vaccinated|vaccinate your kids|vaccinate your children|vaccines work"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > vaccine mandates|vaccine mandate|mandatory vaccination|mandatory vaccines|mandatory vaccinations|vaccine requirements",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > vaccine mandates|vaccine mandate|mandatory vaccination|mandatory vaccines|mandatory vaccinations|vaccine requirements",
+  "vaccine mandates|vaccine mandate|mandatory vaccination|mandatory vaccines|mandatory vaccinations|vaccine requirements > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "vaccines|vaccinations|vaccination|vaccine > should be mandatory|should be required|must be mandatory|should be compulsory|need to be mandatory|must be required|should be mandated",
+  "should|must|need to > mandate|require > vaccines|vaccination|the vaccine|vaccinations|all vaccin*|the covid|covid|proof of vaccin*",
+  "vaccine mandates|vaccine requirements|school vaccine|vaccine mandate|mandatory vaccination > work|worked|save lives|saved|are necessary|are good|protect|is necessary|is good|are a good|is a good|have been",
+  "unvaccinated|anti-vaxxers|antivaxxers > should not be allowed|shouldn't be allowed|should be banned|should be kept|should be denied|should not be|should lose|should be fired|should pay",
+  "everyone|everybody|all children|all kids|kids|children > should be|must be|must get|should get|needs to be|needs to get|need to be > vaccinated"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate",
-  "vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "vaccine mandates|forced vaccination|mandatory vaccines|mandatory vaccination|forced vaccines|vaccine mandate + tyranny|wrong|unconstitutional|medical freedom|bodily autonomy|no more|illegal|immoral|end|never comply",
-  "my body my choice|medical freedom|informed consent|do not comply + vaccin*|jab|shot"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > vaccine mandates|vaccine mandate|mandatory vaccination|mandatory vaccines|mandatory vaccinations|vaccine requirements",
+  "i'm against|i am against|i'm opposed to|i am opposed to > vaccine mandates|vaccine mandate|mandatory vaccination|mandatory vaccines|mandatory vaccinations|vaccine requirements",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > vaccine mandates|vaccine mandate|mandatory vaccination|mandatory vaccines|mandatory vaccinations|vaccine requirements",
+  "vaccine mandates|vaccine mandate|mandatory vaccination|mandatory vaccines|mandatory vaccinations|vaccine requirements > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "vaccine mandates|vaccine mandate|forced vaccination|mandatory vaccines|mandatory vaccination|forced vaccinations > is wrong|are wrong|are tyranny|is tyranny|unconstitutional|are immoral|are unethical|are evil|violate*|is unethical|is immoral|were wrong|were a mistake|should be illegal|need to end|were unconstitutional",
+  "no more|no > vaccine mandates|vaccine mandate|forced vaccines|forced vaccination",
+  "forced|coerced|forcing|force > to get|to take|people to take|people to get|people to be|on people > vaccine|vaccinated|jab|shot|the vaccine|a vaccine|the jab|the shot|an experimental",
+  "medical freedom|do not comply|never comply|my body my choice + vaccin*|jab"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "autism"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "autism|abortion",
+  "mask*|masking|conformity"
  ],
  "titles": {
   "high": [
-   "vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|mandatory|required|compulsory|forced|mandated"
+   "vaccine*|vaccination*|immunization* > mandatory|required|compulsory|forced|mandated",
+   "mandatory|compulsory|forced|require > vaccine*|vaccination*|immunization*|child* vaccin*|childhood vaccin*",
+   "vaccinated > mandatory|required|forced"
   ],
   "low": [
-   "vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|optional|dangerous|choice"
+   "vaccine*|vaccination* > optional|choice|voluntary"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "autism"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "autism|abortion",
+   "mask*|masking|conformity"
   ],
-  "about": "vaccines|vaccinations|vaccination|vaccine|vaccine mandates|vaccinated|vaccinate|vaccines*|vaccinations*|vaccination*|vaccine*|mandates*|vaccinated*|vaccinate*",
+  "about": "vaccin*|immuni*|shots",
   "exact": {
-   "vaccines": 1,
-   "vaccinations": 1,
-   "vaccination": 1,
-   "vaccine": 1,
    "vaccine mandates": 1,
-   "vaccinated": 1,
-   "vaccinate": 1
+   "vaccine mandate": 1,
+   "mandatory vaccination": 1,
+   "mandatory vaccines": 1,
+   "mandatory vaccinations": 1,
+   "vaccine requirements": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

@@ -2,33 +2,43 @@
  "issue": "foreign_aid",
  "topic": "해외 원조를 늘리거나 유지해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid",
-  "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "usaid|foreign aid + saves lives|saved lives|saved millions|restore|soft power|less than 1%|less than one percent|people will die|children will die|have died|small fraction|millions of lives|worth"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries",
+  "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "usaid|foreign aid > saves lives|saved lives|saved millions|has saved|is soft power|is a tiny|is less than|does a lot|is good|is worth|is one of the|buys|is an investment|is important|does enhance|was a|has done|benefits",
+  "restore|save|bring back|increase|protect|support|fund > usaid|foreign aid",
+  "usaid|foreign aid + soft power|less than 1%|less than one percent|people will die|children will die|have died|small fraction|millions of lives",
+  "cutting|destroying|gutting|dismantling|killing|ending|shutting down|destroyed|gutted > usaid|foreign aid + wrong|die|died|deaths|kill*|mistake|stupid|evil|lives|china"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid",
-  "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "stop sending money overseas|stop sending our money|no more foreign aid|end foreign aid|end all foreign aid|stop foreign aid|cut foreign aid|abolish foreign aid|stop all foreign aid",
-  "usaid|foreign aid + waste*|slush fund|corrupt*|scam|fraud|unconstitutional|take care of our own|our own people first|poor people in rich|dictators|money laundering"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries",
+  "i'm against|i am against|i'm opposed to|i am opposed to > foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries",
+  "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "stop|end|cut|eliminate|abolish|no more|ending|defund > foreign aid|all foreign aid|sending money overseas|sending money to other|sending our money|usaid|giving money to other|sending aid|giving foreign aid|sending money to foreign",
+  "foreign aid|usaid > is a waste|is a scam|is corrupt|is a slush|is unconstitutional|should be abolished|should be eliminated|should be cut|should end|does more harm|is theft|doesn't work|was a slush|was corrupt|is money laundering|ends up|promotes|is a racket|goes to corrupt|goes to dictators|was a scam|is fraud|was a fraud|has been a|is taking money|was a money|props up|needs to go|needs to end|does not work",
+  "take care of|help|focus on > our own|americans|our people|our own people|america + foreign aid|overseas|other countries"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "financial aid|first aid|legal aid|hearing|band aid|drink*|medical aid|visual|student aid|israel"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "financial aid|first aid|legal aid|hearing|band aid|drink*|medical aid|visual|student aid|israel",
+  "can you|source on|frames it"
  ],
  "titles": {
   "high": [
-   "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|help|give|provide"
+   "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|help|give|provide",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries"
   ],
   "low": [
-   "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|helping"
+   "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|helping",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "financial aid|first aid|legal aid|hearing|band aid|drink*|medical aid|visual|student aid|israel"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "financial aid|first aid|legal aid|hearing|band aid|drink*|medical aid|visual|student aid|israel",
+   "can you|source on|frames it"
   ],
-  "about": "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|usaid*|countries*",
+  "about": "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|countries*|usaid*",
   "exact": {
    "foreign aid": 1,
    "usaid": 1,

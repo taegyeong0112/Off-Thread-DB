@@ -2,37 +2,49 @@
  "issue": "gambling_all",
  "topic": "도박을 합법으로 두어야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + gambling|online gambling|sports betting|sports gambling|casinos|casino",
-  "gambling|online gambling|sports betting|sports gambling|casinos|casino + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "gambling|sports betting|casinos + should be legal|legalize|personal choice|adults should be|their own money|freedom"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > gambling|online gambling|sports betting|sports gambling|casinos|online poker",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > gambling|online gambling|sports betting|sports gambling|casinos|online poker",
+  "gambling|online gambling|sports betting|sports gambling|casinos|online poker > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "gambling|sports betting|casinos|online poker > should be legal|should be legalized|should be allowed|is a personal choice|is fine|is entertainment|should stay legal|should remain legal|are fine|are good|should be regulated not",
+  "adults|people > should be|be > able to gamble|free to gamble|allowed to gamble|able to bet|allowed to bet|free to bet",
+  "should|let's|just|please|must > legalize > gambling|sports betting|online poker|casinos|sports gambling|it all|online gambling"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + gambling|online gambling|sports betting|sports gambling|casinos|casino",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + gambling|online gambling|sports betting|sports gambling|casinos|casino",
-  "gambling|online gambling|sports betting|sports gambling|casinos|casino + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "gambling|sports betting|casinos|betting apps + should be illegal|should be banned|predatory|ruin*|destroy*|parasit*|scourge|ban|cancer|evil|addict*|outlaw"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > gambling|online gambling|sports betting|sports gambling|casinos|online poker",
+  "i'm against|i am against|i'm opposed to|i am opposed to > gambling|online gambling|sports betting|sports gambling|casinos|online poker",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > gambling|online gambling|sports betting|sports gambling|casinos|online poker",
+  "gambling|online gambling|sports betting|sports gambling|casinos|online poker > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "gambling|sports betting|online gambling|betting apps|casinos|sports gambling|prediction markets|legalized gambling|legal sports betting > should be illegal|should be banned|is a scourge|is predatory|are predatory|is a cancer|is evil|destroys|ruins|is ruining|is destroying|has ruined|is a plague|should never have been|never should have|is a tax on|is a disaster|is parasitic|are parasitic|is a social|is a disease|are a scourge|are evil",
+  "should|must|just|need to|please|let's > ban|outlaw|re-ban|prohibit > gambling|sports betting|all gambling|online gambling|sports gambling|sports betting|all sports|online sports|casinos"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "ads|advertis*|kids|ad|advertising",
+  "grid|nuclear|insider"
  ],
  "titles": {
   "high": [
-   "gambling|online gambling|sports betting|sports gambling|casinos|casino + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+   "gambling|online gambling|sports betting|sports gambling|casinos|online poker > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > gambling|online gambling|sports betting|sports gambling|casinos|online poker"
   ],
   "low": [
-   "gambling|online gambling|sports betting|sports gambling|casinos|casino + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+   "gambling|online gambling|sports betting|sports gambling|casinos|online poker > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > gambling|online gambling|sports betting|sports gambling|casinos|online poker"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "ads|advertis*|kids|ad|advertising",
+   "grid|nuclear|insider",
+   "age|restrictions|minors|children|arcade*|churches|california"
   ],
-  "about": "gambling|online gambling|sports betting|sports gambling|casinos|casino|gambling*|betting*|casinos*|casino*",
+  "about": "gambling|online gambling|sports betting|sports gambling|casinos|online poker|betting*|casinos*|gambling*|poker*",
   "exact": {
    "gambling": 1,
    "online gambling": 1,
    "sports betting": 1,
    "sports gambling": 1,
    "casinos": 1,
-   "casino": 1
+   "online poker": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

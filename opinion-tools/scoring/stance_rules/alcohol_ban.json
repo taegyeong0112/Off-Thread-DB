@@ -2,30 +2,38 @@
  "issue": "alcohol_ban",
  "topic": "술을 금지해야 하는가? (미국)",
  "high": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + alcohol|drinking alcohol|alcoholic beverages|liquor",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + alcohol|drinking alcohol|alcoholic beverages|liquor",
-  "alcohol|drinking alcohol|alcoholic beverages|liquor + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "alcohol + poison|destroys|kills|ruins|evil|worst drug|most dangerous drug"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "i'm against|i am against|i'm opposed to|i am opposed to > alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "alcohol|drinking alcohol|alcoholic beverages|liquor > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "alcohol > is poison|is a poison|ruins lives|destroys lives|destroys families|is the worst|kills more|is worse than",
+  "ban|outlaw|prohibit|criminalize > alcohol|all alcohol|booze|liquor + should|must|need to|let's|why not|support"
  ],
  "low": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + alcohol|drinking alcohol|alcoholic beverages|liquor",
-  "alcohol|drinking alcohol|alcoholic beverages|liquor + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "prohibition + didn't work|failed|failure|doesn't work|never works + alcohol|booze"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "alcohol|drinking alcohol|alcoholic beverages|liquor > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "prohibition > didn't work|failed|doesn't work|does not work|never works|was a failure|was a disaster|did not work|failing + alcohol|booze|drinking"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "age|21|18|marijuana|weed|cannabis|teen*|minors"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "age|21|18|marijuana|weed|cannabis|teen*|minors|kids|ads|advertis*|gambling|muslim*",
+  "books|games|whatever"
  ],
  "titles": {
   "high": [
-   "alcohol|drinking alcohol|alcoholic beverages|liquor + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+   "alcohol|drinking alcohol|alcoholic beverages|liquor > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > alcohol|drinking alcohol|alcoholic beverages|liquor"
   ],
   "low": [
-   "alcohol|drinking alcohol|alcoholic beverages|liquor + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+   "alcohol|drinking alcohol|alcoholic beverages|liquor > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > alcohol|drinking alcohol|alcoholic beverages|liquor"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "age|21|18|marijuana|weed|cannabis|teen*|minors"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "age|21|18|marijuana|weed|cannabis|teen*|minors|kids|ads|advertis*|gambling|muslim*",
+   "books|games|whatever",
+   "negatively|system|cars|price|marihuana|tested"
   ],
   "about": "alcohol|drinking alcohol|alcoholic beverages|liquor|alcohol*|beverages*|liquor*",
   "exact": {

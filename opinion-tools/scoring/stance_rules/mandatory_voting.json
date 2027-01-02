@@ -2,39 +2,45 @@
  "issue": "mandatory_voting",
  "topic": "투표를 의무로 해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + mandatory voting|compulsory voting|voting|vote",
-  "mandatory voting|compulsory voting|voting|vote + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "mandatory voting|compulsory voting + we need|should have|support|would fix|good idea|australia|great",
-  "voting + should be mandatory|should be compulsory|should be required|should be a requirement"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > mandatory voting|compulsory voting",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > mandatory voting|compulsory voting",
+  "mandatory voting|compulsory voting > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "voting > should be mandatory|should be compulsory|should be required|should be obligatory|needs to be mandatory|must be mandatory|ought to be mandatory",
+  "make|making > voting > mandatory|compulsory|required",
+  "mandatory voting|compulsory voting > is a good|is great|works|would fix|would solve|would help|is good|is the|is one of|like australia|as in australia",
+  "we need|need|want|should have|have > mandatory voting|compulsory voting"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + mandatory voting|compulsory voting|voting|vote",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + mandatory voting|compulsory voting|voting|vote",
-  "mandatory voting|compulsory voting|voting|vote + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "mandatory voting|compulsory voting|forced to vote|forcing people to vote|force people to vote + bad|wrong|stupid|terrible|uninformed|right not to|against|freedom|ignorant",
-  "uninformed|ignorant|stupid people|low information + shouldn't vote|should not vote|stay home"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > mandatory voting|compulsory voting",
+  "i'm against|i am against|i'm opposed to|i am opposed to > mandatory voting|compulsory voting",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > mandatory voting|compulsory voting",
+  "mandatory voting|compulsory voting > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "mandatory voting|compulsory voting|forced voting > is a bad|is a terrible|is wrong|is stupid|is undemocratic|would be a bad|would just|makes no|is not|violates|is tyranny|won't|will not|is authoritarian",
+  "right not to vote|right to not vote|shouldn't be forced to vote|should not be forced to vote|forcing people to vote|force people to vote|no one should be forced to vote",
+  "uninformed|ignorant|stupid|low information|low-information > people|voters|citizens > shouldn't vote|should not vote|stay home|should stay home|shouldn't be voting|voting",
+  "if you don't know|if you're uninformed|if you are uninformed|if you haven't > don't vote|please don't vote|shouldn't vote|stay home"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
   "age|16|18|id|test|felon*|illegal|electronic|convict*|prisoner*|women|early|mail"
  ],
  "titles": {
   "high": [
-   "mandatory voting|compulsory voting|voting|vote + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|mandatory|compulsory|required|obligatory|forced"
+   "voting|vote > mandatory|compulsory|required|obligatory|forced|law",
+   "mandatory|compulsory > voting|vote",
+   "forced|required > vote|to vote"
   ],
   "low": [
-   "mandatory voting|compulsory voting|voting|vote + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|optional|voluntary"
+   "voting > optional|voluntary"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
    "age|16|18|id|test|felon*|illegal|electronic|convict*|prisoner*|women|early|mail"
   ],
-  "about": "mandatory voting|compulsory voting|voting|vote|voting*|vote*",
+  "about": "vot*",
   "exact": {
    "mandatory voting": 1,
-   "compulsory voting": 1,
-   "voting": 1,
-   "vote": 1
+   "compulsory voting": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

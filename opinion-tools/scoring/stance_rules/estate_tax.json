@@ -2,39 +2,51 @@
  "issue": "estate_tax",
  "topic": "상속세를 두어야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance",
-  "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "estate tax|inheritance tax|inherited wealth|inheritance + raise|higher|aristocracy|dynast*|100%|fair|should be taxed|increase|strengthen|loophole*"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > estate tax|inheritance tax|death tax|estate taxes|inheritance taxes",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > estate tax|inheritance tax|death tax|estate taxes|inheritance taxes",
+  "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "estate tax|inheritance tax|inheritance taxes|estate taxes > should be higher|should be raised|is fair|is good|is the fairest|should be 100|is the best|should be increased|are good|are the best|prevents|is not double|isn't double|would be better|are fair|should be much|is one of the",
+  "should|must|need to|could|just|let's|support|favor|i'd|opportunity to > raise|increase|raising|higher|strengthen|bring back|increasing|have a higher > the estate tax|estate tax|estate taxes|inheritance tax|inheritance taxes|the inheritance tax|taxes on inheritance",
+  "inherited wealth|dynastic wealth|unearned wealth|inherited money|large inheritances > is un-american|is unfair|should be taxed|creates|is the problem|undermines|is unearned|leads to|is bad",
+  "tax > inheritance*|inherited wealth|dead people|dynastic wealth|the dead + should|better|good|fair*|prefer"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance",
-  "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "death tax|estate tax|inheritance tax|inheritance taxes + theft|double tax*|already taxed|taxed already|family farm*|abolish|repeal|unfair|immoral|eliminate|small business*|evil|end"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > estate tax|inheritance tax|death tax|estate taxes|inheritance taxes",
+  "i'm against|i am against|i'm opposed to|i am opposed to > estate tax|inheritance tax|death tax|estate taxes|inheritance taxes",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > estate tax|inheritance tax|death tax|estate taxes|inheritance taxes",
+  "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "death tax|estate tax|inheritance tax|inheritance taxes|estate taxes > is theft|is double|double taxation|is unfair|is immoral|should be abolished|should be repealed|is wrong|is evil|destroys|hurts|punishes|are theft|are immoral|are unfair|should be eliminated|is an immoral|are double",
+  "should|must|need to|would|i'd|let's|just|support|favor > abolish|repeal|eliminate|kill|end|abolishing|repealing|eliminating > the estate tax|the death tax|estate tax|estate taxes|inheritance taxes|inheritance tax|death tax|the inheritance tax",
+  "already|twice > taxed|paid|been taxed + inheritance|estate tax|estate taxes|death tax|inheritance tax*"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "real estate"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "real estate",
+  "over and over|no reasoning|don't care|the dead do not|suppose|republicans|would be better",
+  "white working|aspirational|million|aggressively"
  ],
  "titles": {
   "high": [
-   "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|higher|raise|tax|fair"
+   "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|higher|raise|tax|fair",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > estate tax|inheritance tax|death tax|estate taxes|inheritance taxes"
   ],
   "low": [
-   "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|repeal|repealed"
+   "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|repeal|repealed",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > estate tax|inheritance tax|death tax|estate taxes|inheritance taxes"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "real estate"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "real estate",
+   "over and over|no reasoning|don't care|the dead do not|suppose|republicans|would be better",
+   "white working|aspirational|million|aggressively"
   ],
-  "about": "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance|taxes*|inheritance*",
+  "about": "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|taxes*",
   "exact": {
    "estate tax": 1,
    "inheritance tax": 1,
    "death tax": 1,
    "estate taxes": 1,
-   "inheritance taxes": 1,
-   "inheritance": 1
+   "inheritance taxes": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

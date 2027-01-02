@@ -2,30 +2,42 @@
  "issue": "factory_farming",
  "topic": "공장식 축산을 금지해야 하는가? (미국)",
  "high": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + factory farming|factory farms|factory farm|factory-farming",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + factory farming|factory farms|factory farm|factory-farming",
-  "factory farming|factory farms|factory farm|factory-farming + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "factory farming|factory farms|factory farmed|factory farm + cruel*|horrific|horrible|evil|torture|disgusting|abomination|ban|end|suffering|hell|immoral|monstrous|atrocity|pandemic*|stop"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > factory farming|factory farms|factory farm|factory-farming",
+  "i'm against|i am against|i'm opposed to|i am opposed to > factory farming|factory farms|factory farm|factory-farming",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > factory farming|factory farms|factory farm|factory-farming",
+  "factory farming|factory farms|factory farm|factory-farming > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "factory farming|factory farms|factory farm|factory farmed > is cruel|is horrific|is evil|is torture|should be banned|is an abomination|is disgusting|is immoral|are cruel|is hell|are horrific|is the worst|is horrible|needs to end|must end|is wrong|is a moral|are evil|are disgusting|is one of the|should be illegal|is an atrocity|is so cruel",
+  "ban|end|stop|abolish|against > factory farming|factory farms|factory farm",
+  "suffering|cruelty|horrors|atrocity|cruel|abuse > of|in|on|from > factory farm*|factory-farm*|our factory"
  ],
  "low": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + factory farming|factory farms|factory farm|factory-farming",
-  "factory farming|factory farms|factory farm|factory-farming + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "factory farming|factory farms|industrial agriculture + necessary|affordable|cheap food|feeds the world|feed the world|efficient"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > factory farming|factory farms|factory farm|factory-farming",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > factory farming|factory farms|factory farm|factory-farming",
+  "factory farming|factory farms|factory farm|factory-farming > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "factory farming|factory farms|industrial agriculture|industrial farming|factory farmed > is necessary|is efficient|feeds|is fine|is good|keeps food|makes food|are necessary|are efficient|is not evil|isn't evil|is more efficient|are more efficient",
+  "without > factory farm*|industrial farm*|industrial agriculture + food|prices|feed|starve|afford",
+  "i don't care|don't care|i'm fine|okay with > about|with > factory farm*|how animals|farm animals"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "antibiotics|effective altruism|ea",
+  "humane world|absolutely necessary"
  ],
  "titles": {
   "high": [
-   "factory farming|factory farms|factory farm|factory-farming + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|cruel|cruelty|torture"
+   "factory farming|factory farms|factory farm|factory-farming > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|cruel|cruelty|torture",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > factory farming|factory farms|factory farm|factory-farming"
   ],
   "low": [
-   "factory farming|factory farms|factory farm|factory-farming + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|feeds"
+   "factory farming|factory farms|factory farm|factory-farming > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|feeds",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > factory farming|factory farms|factory farm|factory-farming"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "antibiotics|effective altruism|ea",
+   "humane world|absolutely necessary"
   ],
-  "about": "factory farming|factory farms|factory farm|factory-farming|farming*|farms*|farm*|factory-farming*",
+  "about": "factory farming|factory farms|factory farm|factory-farming|factory-farming*|farm*|farming*|farms*",
   "exact": {
    "factory farming": -1,
    "factory farms": -1,

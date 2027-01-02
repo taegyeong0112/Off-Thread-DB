@@ -2,41 +2,48 @@
  "issue": "free_college",
  "topic": "대학 등록금을 무료로 해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + free college|college tuition|tuition|tuition-free|college|colleges|university",
-  "free college|college tuition|tuition|tuition-free|college|colleges|university + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "college|university|tuition|community college + should be free|free for all|tuition-free|free for everyone"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > free college|free tuition|tuition-free college",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > free college|free tuition|tuition-free college",
+  "free college|free tuition|tuition-free college > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "college|university|community college|tuition|higher education|public college > should be free|tuition-free|should be tuition|should be publicly",
+  "should|must|need to|let's|we can > make|be making > college|university|community college|tuition|education > free",
+  "abolish|eliminate > tuition|college tuition",
+  "free college > is a good|would|for all|for everyone|should"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + free college|college tuition|tuition|tuition-free|college|colleges|university",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + free college|college tuition|tuition|tuition-free|college|colleges|university",
-  "free college|college tuition|tuition|tuition-free|college|colleges|university + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "free college|free tuition|tuition free + nothing is free|taxpayers|isn't free|not free|who pays|bad idea|devalue*",
-  "taxpayers + shouldn't pay|should not pay|don't want to pay + college|degree*|student loans|tuition"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > free college|free tuition|tuition-free college",
+  "i'm against|i am against|i'm opposed to|i am opposed to > free college|free tuition|tuition-free college",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > free college|free tuition|tuition-free college",
+  "free college|free tuition|tuition-free college > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "free college|free tuition|free education|free university > isn't free|is not free|is a bad|is a terrible|would devalue|is stupid|won't|will not|means",
+  "college should not be free|college shouldn't be free|nobody is entitled to college|not entitled to > college|education",
+  "pay|paying > for > your|their|other people's|someone else's|everyone's > college|degree*|education|tuition + shouldn't|should not|why should|don't want|tired",
+  "if college|if university > is free|was free|were free > degree*|worth*|everyone|value"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "athletes|electoral|sports|condoms|speech|debt"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "athletes|electoral|sports|condoms|speech|debt",
+  "looks|look at"
  ],
  "titles": {
   "high": [
-   "free college|college tuition|tuition|tuition-free|college|colleges|university + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|free|tuition-free|affordable|publicly funded"
+   "college|tuition|community college|university|education > free|tuition-free",
+   "free > college|tuition|university|community college|higher education|education"
   ],
   "low": [
-   "free college|college tuition|tuition|tuition-free|college|colleges|university + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+   "college|university > cost money|be paid for"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "athletes|electoral|sports|condoms|speech|debt"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "athletes|electoral|sports|condoms|speech|debt",
+   "looks|look at",
+   "driver*|drivers|transport*|advanced"
   ],
-  "about": "free college|college tuition|tuition|tuition-free|college|colleges|university|college*|tuition*|tuition-free*|colleges*|university*",
+  "about": "college*|tuition|universit*|education",
   "exact": {
    "free college": 1,
-   "college tuition": 1,
-   "tuition": 1,
-   "tuition-free": 1,
-   "college": 1,
-   "colleges": 1,
-   "university": 1
+   "free tuition": 1,
+   "tuition-free college": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

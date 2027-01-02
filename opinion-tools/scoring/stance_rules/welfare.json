@@ -2,32 +2,43 @@
  "issue": "welfare",
  "topic": "복지를 늘리거나 유지해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
-  "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "welfare|food stamps|snap|safety net + helps|feeds|feed|lifeline|protect|expand|lifts|need it|saved|survive|children"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "welfare|food stamps|snap|safety net|social safety net|snap benefits|safety nets > helps|feeds|saves lives|protects people|is a lifeline|lifts|should be expanded|is necessary|keeps people|lifts people|is essential|are necessary|are essential|help people|is incredibly|is a good|saved my|kept me|helped me",
+  "should|must|need to|let's|please|we > expand|protect|fund|strengthen|save|restore > snap|food stamps|welfare|the safety net|social programs|the social safety net|snap benefits|our social",
+  "cutting|cut|cuts to > snap|food stamps|welfare|snap benefits|the safety net + cruel|hungry|starve|hurt*|evil|children|kids|wrong"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
-  "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "welfare|food stamps|snap + lazy|abuse*|leech*|fraud|freeloaders|dependency|get a job|end|abolish|cheats|queens|moochers|work for it|handouts"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "i'm against|i am against|i'm opposed to|i am opposed to > welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "welfare|food stamps|snap|the welfare state|welfare state > is abused|creates dependency|create dependency|makes people lazy|encourages|discourages|breeds|traps|should end|rewards|recipients should|destroys|is unsustainable|destroyed|incentivizes|is theft|is immoral",
+  "should|must|need to|let's|just|solution|time to > end|abolish|eliminate|cut|reform > welfare|food stamps|all welfare|welfare programs|the welfare state|welfare spending|welfare benefits",
+  "should|must|need to|just|them > get off|kicked off|stop living off|be kicked off|be cut off > welfare|food stamps|the government|taxpayers"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "animal*|corporate|child welfare"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "animal*|corporate|corporations|walmart|companies|billionaires|orthodox|jew*|child welfare|republican party|scorn",
+  "foreign shareholders|gini|disincentive|israel*|immigra*"
  ],
  "titles": {
   "high": [
-   "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|help"
+   "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|help",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare"
   ],
   "low": [
-   "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|drug|lazy|reform|limited"
+   "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|drug|lazy|reform|limited",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "animal*|corporate|child welfare"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "animal*|corporate|corporations|walmart|companies|billionaires|orthodox|jew*|child welfare|republican party|scorn",
+   "foreign shareholders|gini|disincentive|israel*|immigra*",
+   "webcorp|children's|tested|work|vouchers|socialism"
   ],
-  "about": "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare|welfare*|programs*|stamps*|snap*|system*",
+  "about": "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare|programs*|snap*|stamps*|system*|welfare*",
   "exact": {
    "welfare": 1,
    "welfare programs": 1,

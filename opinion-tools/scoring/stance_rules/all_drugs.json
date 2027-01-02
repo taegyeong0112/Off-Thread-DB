@@ -2,38 +2,48 @@
  "issue": "all_drugs",
  "topic": "모든 마약을 합법화해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + drugs|all drugs|hard drugs|drug use",
-  "drugs|all drugs|hard drugs|drug use + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "legalize|decriminalize + all drugs|drugs|hard drugs|cocaine|heroin",
-  "end the war on drugs|drug war is a failure|war on drugs has failed|war on drugs is a failure|end the drug war"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > all drugs|hard drugs|drugs",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > all drugs|hard drugs|drugs",
+  "all drugs|hard drugs|drugs > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "should|must|need to|let's|just|please > legalize|decriminalize > all drugs|drugs|hard drugs|them all",
+  "end the war on drugs|drug war is a failure|end the drug war",
+  "war on drugs|drug war > has failed|is a failure|failed|is a disaster|was a mistake|has been a disaster|never worked",
+  "prohibition of drugs|drug prohibition > doesn't work|does not work|failed|fails|causes"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + drugs|all drugs|hard drugs|drug use",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + drugs|all drugs|hard drugs|drug use",
-  "drugs|all drugs|hard drugs|drug use + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "legalizing|legalizing all|decriminalizing|decriminalization + drugs|hard drugs|fentanyl|drug use + disaster|failed|mistake|failure|bad idea"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > all drugs|hard drugs|drugs",
+  "i'm against|i am against|i'm opposed to|i am opposed to > all drugs|hard drugs|drugs",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > all drugs|hard drugs|drugs",
+  "all drugs|hard drugs|drugs > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "legalizing|decriminalizing|legalization|decriminalization > drugs|hard drugs|all drugs|drug use|of drugs|of hard drugs + disaster|failed|mistake|failure|bad idea|worse",
+  "drugs > destroy|ruin|are bad|kill people|ruin lives|destroy lives"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "marijuana|weed|cannabis|prescription|drug test*|drug prices"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "marijuana|weed|cannabis|prescription|drug test*|drug prices|death penalty|medicare|pharma*|sport*|performance|store*"
  ],
  "titles": {
   "high": [
-   "drugs|all drugs|hard drugs|drug use + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|legalization|decriminalized|decriminalize"
+   "drugs|all drugs > legal|legalized|legalised|decriminalized|decriminalised",
+   "legalize|legalise|legalizing|decriminalize|decriminalizing > all drugs|drugs|hard drugs|recreational drugs|illegal drugs",
+   "end|stop > the war on drugs|war on drugs|the drug war|drug war|drug prohibition",
+   "war on drugs|drug war > failure|failed|immoral|unconstitutional|ended|abolished|wrong|lost"
   ],
   "low": [
-   "drugs|all drugs|hard drugs|drug use + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+   "drugs|all drugs > illegal|banned|remain illegal",
+   "ban|banning > all drugs|drugs",
+   "war on drugs > continue|justified|good|necessary"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "marijuana|weed|cannabis|prescription|drug test*|drug prices"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "marijuana|weed|cannabis|prescription|drug test*|drug prices|death penalty|medicare|pharma*|sport*|performance|store*",
+   "teen|medical|hurt"
   ],
-  "about": "drugs|all drugs|hard drugs|drug use|drugs*",
+  "about": "all drugs|hard drugs|drugs|abolished*|banned*|banning*|continue*|decriminalised*|decriminalize*|decriminalized*|decriminalizing*|drugs*|ended*|failed*|failure*|good*|illegal*|immoral*|justified*|legal*|legalise*|legalised*|legalize*|legalized*|legalizing*|lost*|necessary*|prohibition*|stop*|unconstitutional*|wrong*",
   "exact": {
-   "drugs": 1,
    "all drugs": 1,
    "hard drugs": 1,
-   "drug use": 1
+   "drugs": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

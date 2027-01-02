@@ -2,38 +2,48 @@
  "issue": "nuclear",
  "topic": "원자력 발전을 늘려야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors",
-  "nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "nuclear power|nuclear energy|nuclear + is the safest|safest|cleanest|is clean|is safe|build more|need more|best option|we should build|the future|the answer|is the best"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > nuclear power|nuclear energy|nuclear power plants|nuclear plants",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > nuclear power|nuclear energy|nuclear power plants|nuclear plants",
+  "nuclear power|nuclear energy|nuclear power plants|nuclear plants > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "nuclear power|nuclear energy|nuclear > is the safest|is the cleanest|is clean|is safe|is the future|is the answer|is the best|is the only|is safer|is our best|is extremely safe|is the way",
+  "should|must|need to|needs to|have to|let's > build|building|be building|have built|invest in|expand > nuclear|more nuclear|new nuclear|more reactors|nuclear power",
+  "we need|we should have|we want > more nuclear|nuclear power|nuclear energy|nuclear plants|nuclear reactors|new nuclear"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors",
-  "nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "nuclear power|nuclear energy|nuclear plants|nuclear + too expensive|too dangerous|waste problem|not safe|isn't safe|unsafe|chernobyl|fukushima|cost overruns|no thanks|not the answer|too slow|uneconomic*"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > nuclear power|nuclear energy|nuclear power plants|nuclear plants",
+  "i'm against|i am against|i'm opposed to|i am opposed to > nuclear power|nuclear energy|nuclear power plants|nuclear plants",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > nuclear power|nuclear energy|nuclear power plants|nuclear plants",
+  "nuclear power|nuclear energy|nuclear power plants|nuclear plants > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "nuclear power|nuclear energy|nuclear plants|nuclear > is too expensive|too expensive|is too dangerous|too dangerous|is not safe|isn't safe|is unsafe|not the answer|isn't the answer|is not the answer|too slow|takes too long|is uneconomic*|is not clean|isn't clean|is not economic*|is a waste|is dangerous|will never be|is not worth|is not viable|is dead|costs too much|is the most expensive",
+  "no more nuclear power|please no nuclear|no to nuclear power|don't need nuclear|do not need nuclear|don't want nuclear|phase out nuclear",
+  "nuclear waste > is|remains|lasts|stays|has > dangerous|a problem|an unsolved|unsolved|thousands|forever|no solution|radioactive",
+  "new nuclear|nuclear > is slow*|is far more expensive|is more expensive|is the slowest|costs more than|cannot compete|can't compete"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
-  "weapons|bomb*|iran|war"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming",
+  "weapons|bomb*|iran|war",
+  "existing|why should|revenue neutral"
  ],
  "titles": {
   "high": [
-   "nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|build|better|safe|clean"
+   "nuclear power|nuclear energy|nuclear power plants|nuclear plants > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|build|better|safe|clean",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > nuclear power|nuclear energy|nuclear power plants|nuclear plants"
   ],
   "low": [
-   "nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|phase|dangerous|closed|shut"
+   "nuclear power|nuclear energy|nuclear power plants|nuclear plants > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|phase|dangerous|closed|shut",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > nuclear power|nuclear energy|nuclear power plants|nuclear plants"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
-   "weapons|bomb*|iran|war"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some",
+   "weapons|bomb*|iran|war",
+   "existing|why should|revenue neutral"
   ],
-  "about": "nuclear power|nuclear energy|nuclear power plants|nuclear plants|nuclear reactors|power*|energy*|plants*|reactors*",
+  "about": "nuclear power|nuclear energy|nuclear power plants|nuclear plants|energy*|plants*|power*",
   "exact": {
    "nuclear power": 1,
    "nuclear energy": 1,
    "nuclear power plants": 1,
-   "nuclear plants": 1,
-   "nuclear reactors": 1
+   "nuclear plants": 1
   },
   "skip": [
    "not sure|undecided|both sides|playing"

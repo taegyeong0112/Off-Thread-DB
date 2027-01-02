@@ -5,6 +5,7 @@
 
 규칙 한 줄은 '+'로 나눈 부분이 모두 GAP 단어 안에 모여 있으면 맞는다(순서는 상관없다). '|'는 이 가운데 하나, '*'는 뒤에 무엇이 붙어도 된다는 뜻.
   "ban + assault weapon*|ar-15*"
+'>'는 이 순서로 바로 이어진다는 뜻이다(사이에 NEXT 단어까지). "ban > assault weapon*"은 "assault weapon ban"에 맞지 않는다. 대상의 이름이 흔한 말일 때 쓴다.
 바로 앞에 부정하는 말(not, don't, against 등)이 있으면 맞지 않은 것으로 본다. 찬성 규칙과 반대 규칙에 모두 걸린 글은 고르지 않는다.
 비꼬는 글이나 남의 말을 옮긴 글은 거르지 못하므로, 쓰기 전에 measure()로 찬반을 아는 글에서 맞는 비율을 재야 한다.
 규칙은 AI에게 안건마다 한 번만 쓰게 할 수 있다: draft_prompt()로 묻고 read_draft()로 검사한다.
@@ -12,7 +13,7 @@
 import functools, json, os, re
 from point_stats import wilson
 
-GAP, BEFORE = 12, 3
+GAP, BEFORE, NEXT = 12, 3, 3
 NO = {'not', 'no', 'never', "don't", "doesn't", "didn't", "won't", "can't", "shouldn't", "isn't", "aren't", 'against', 'oppose', 'opposes', 'opposed', 'stop', 'without', 'anti'}
 FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stance_rules')
 
@@ -27,14 +28,14 @@ def load(issue, folder=FOLDER):
 def check(r):
     for k in ('high', 'low', 'drop'):
         v = r.get(k, [])
-        if not isinstance(v, list) or any(not isinstance(x, str) or any(not p.strip() or any(not w.strip(' *') for w in p.split('|')) for p in x.split('+')) for x in v): raise ValueError('%s 규칙이 잘못됐어요: %r' % (k, v))
+        if not isinstance(v, list) or any(not isinstance(x, str) or any(not p.strip() or any(not w.strip(' *') for w in p.split('|')) for p in re.split('[+>]', x)) for x in v): raise ValueError('%s 규칙이 잘못됐어요: %r' % (k, v))
     if 'titles' in r: check(dict(r['titles'], about=None)); assert r['titles']['about'].strip(' |*'), 'titles에는 about이 있어야 해요'
     if not r.get('high') or not r.get('low'): raise ValueError('찬성 규칙(high)과 반대 규칙(low)이 모두 있어야 해요')
     return r
 
 
 @functools.lru_cache(maxsize=None)
-def _parts(rule): return [[[w.lower() for w in x.split()] for x in part.split('|')] for part in rule.split('+')]
+def _parts(rule): return [[[[w.lower() for w in x.split()] for x in step.split('|')] for step in part.split('>')] for part in rule.split('+')]
 
 
 def words(text): return re.findall(r"[a-z0-9]+(?:['-][a-z0-9]+)*", text.lower().replace('’', "'"))
@@ -58,11 +59,20 @@ def _at(W, part, at):
     return out
 
 
+def _chain(W, part, at):
+    """'가 > 나'처럼 이어진 말의 자리들. 앞말이 끝나고 NEXT 단어 안에서 뒷말이 시작해야 하고, 사이에 부정하는 말이 있으면 안 된다"""
+    out = _at(W, part[0], at)
+    for step in part[1:]:
+        if not out: break
+        after = _at(W, step, at); out = [(a, d) for a, b in out for c, d in after if 0 <= c - b <= NEXT and not NO & set(W[b:c])]
+    return out
+
+
 def hit(W, rule, at=None):
     """규칙에 맞는 자리가 있는가. 첫 부분이 나온 곳 둘레에서 나머지를 찾는다."""
     at = at or _where(W); found = []
     for p in _parts(rule):
-        x = _at(W, p, at)
+        x = _chain(W, p, at)
         if not x: return False
         found.append(x)
     first, *rest = found

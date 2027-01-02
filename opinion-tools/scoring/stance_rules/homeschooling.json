@@ -2,31 +2,38 @@
  "issue": "homeschooling",
  "topic": "홈스쿨링을 허용해야 하는가? (미국)",
  "high": [
-  "i|we|we'd + support|favor|favour|approve of|believe in + homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
-  "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
-  "homeschool*|home school* + best decision|love|better education|thriving|outperform|freedom|so glad|best thing",
-  "i|we + homeschool|homeschooled|homeschooling + my kids|our kids|my children|our children|our"
+  "i|we|i'd|we'd|i've > support|favor|favour|approve of|believe in|agree with > homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
+  "i'm in favor of|i am in favor of|i'm generally in favor of|i'm in favour of|i'd be in favor of|all in favor of|i'm for|i am for|i'm all for > homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
+  "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling > should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "homeschooling|home schooling|homeschool > was the best|is the best|is better|is great|allows|is wonderful|is awesome|is a great|best decision|outperform|has been great|worked",
+  "i|we > homeschool|homeschooled|love homeschooling|are homeschooling > my|our|them|for|and|because"
  ],
  "low": [
-  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
-  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
-  "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
-  "homeschool*|home school* + should be illegal|should be banned|abuse|indoctrinat*|neglect*|unregulated|socially|isolat*|brainwash*|harm*"
+  "i|we|i'd|we'd|i've > oppose|hate|despise|can't support|don't support|do not support|am against|disagree with > homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
+  "i'm against|i am against|i'm opposed to|i am opposed to > homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
+  "should|must|need to|please|let's|just|time to > ban|abolish|outlaw|eliminate|get rid of|end|prohibit > homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling",
+  "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling > should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "homeschooling|home schooling|homeschool|home school > should be illegal|should be banned|should not be allowed|is abuse|is child abuse|is a bad|is terrible|should be regulated|needs regulation|needs to be regulated|harms|is harmful|should be outlawed|isn't good|is not good|is a disservice",
+  "homeschooled|homeschool|home schooled > kids|children|students|kid > are weird|lack|struggle|are behind|are isolated|miss out|were behind|are often behind|have no social|are socially",
+  "ban|regulate|outlaw > homeschooling|home schooling|homeschool",
+  "homeschool*|home school* + indoctrinat*|neglect*|isolat* + abuse|harm|hide|religious"
  ],
  "drop": [
-  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent|do you support|if you support|people who|anyone who|would you|he said|she said|they say|accused|one of those|screaming"
  ],
  "titles": {
   "high": [
-   "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|better"
+   "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling > legal|legalized|legalised|allowed|permitted|permissible|kept|continue|justified|acceptable|moral|necessary|needed|good|beneficial|increased|expanded|right|okay|ok|effective|better|better",
+   "legalize|legalise|legalizing|allow|allowing|permit|support|keep|expand|increase|reinstate|pro|for > homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling"
   ],
   "low": [
-   "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|regulated|abuse"
+   "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling > banned|ban|illegal|abolished|eliminated|removed|outlawed|stopped|ended|prohibited|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduced|cut|decreased|harmful|unethical|murder|lowered|regulated|abuse",
+   "ban|banning|abolish|abolishing|eliminate|outlaw|end|ending|stop|prohibit|get rid of|rid of|remove|removing|reduce|cut|illegalize|criminalize|anti > homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling"
   ],
   "drop": [
-   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only|lifted|lift|strike|been|partially|some"
   ],
-  "about": "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling|homeschooling*|schooling*|homeschool*|school*|homeschooled*|home-schooling*",
+  "about": "homeschooling|home schooling|homeschool|home school|homeschooled|home-schooling|home-schooling*|homeschool*|homeschooled*|homeschooling*|school*|schooling*",
   "exact": {
    "homeschooling": 1,
    "home schooling": 1,

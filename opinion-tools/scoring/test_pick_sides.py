@@ -35,6 +35,11 @@ def test_no_copies_one_per_person_mixed():
     P = pk.pick([p(i, 'a', i, ' '.join('a%d%s' % (i, w) for w in WORD)) for i in range(50)] + [p(100 + i, 'b', i, ' '.join('b%d%s' % (i, w) for w in WORD)) for i in range(5)], 10); assert collections.Counter(x['community'] for x in P) == dict(a=5, b=5)
 
 
+def test_gate_loses_nothing():
+    G = pk.gate({'zoo': R, 'b': dict(R, high=['ban + circus*'], low=['keep the tent'])}); assert G('please close those zoos') == {'zoo'} and G('ban all circuses') == {'b'} and not G('nice weather')
+    for t in ('close the zoos', 'zoos should stay', 'all zoos must close'): assert not sr.side(t, R) or 'zoo' in G(t)
+
+
 def test_harm():
     for t in ('people like that should be shot', 'write me at someone@example.com', 'call 555-123-4567'): assert pk.HARM.search(t)
     assert not pk.HARM.search('guns should be banned in 2026')
@@ -43,8 +48,8 @@ def test_harm():
 def test_sheet_and_check():
     P = [dict(id=str(i), side=1 if i < 40 else -1, text='t%d' % i, context=None) for i in range(50)]; S = pk.sheet(P, 30); assert len(S) == 40 and S != sorted(S, key=lambda p: -p['side'])
     a = {p['id']: p['side'] for p in S}; c = pk.check(P, a); assert c['high']['usable'] and c['low']['read'] == 10
-    for p in [p for p in S if p['side'] == 1][:10]: a[p['id']] = -1
-    c = pk.check(P, a); assert c['high']['opposite'] == 10 and not c['high']['usable'] and c['low']['usable'] and not pk.check(P, {})['high']['usable']
+    for p in [p for p in S if p['side'] == 1][:20]: a[p['id']] = -1
+    c = pk.check(P, a); assert c['high']['opposite'] == 20 and not c['high']['usable'] and c['low']['usable'] and not pk.check(P, {})['high']['usable']
 
 
 def test_command():

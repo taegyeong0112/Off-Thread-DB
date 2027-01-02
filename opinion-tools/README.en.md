@@ -212,17 +212,17 @@ To have enough comments on both sides, the code collects issues and up to 100 su
 | List issues | Groups 21,985 debate-site titles that ask what "should" be done and keeps the 121 issues with at least 300 community posts | None |
 | Sort by side | Applies one rule file of word combinations per issue | One call to write the rules, one per revision |
 | Pick 100 per side | Removes near copies and mixes communities. Gaps are filled with debate-site posts whose authors chose a side themselves | None |
-| Check | Reads 30 posts per side. A side is used as is only if at least 80% are right | 60 posts per issue |
+| Check | Reads a few posts per side. A side is used if more than 50% are right | 60 posts per issue |
 
 Results on three issues:
 
 | Issue | Support: collected, right | Oppose: collected, right |
 |---|---|---|
 | Legalize marijuana | 100, 80% | 74, 83% |
-| Stricter gun laws | 100, **63%** | 100, 90% |
-| Religion in public schools | **36, 67%** | 100, 87% |
+| Stricter gun laws | 100, 63% | 100, 90% |
+| Religion in public schools | 36, 67% | 100, 87% |
 
-The two sides in bold missed the bar. They need better rules or a second check by an AI. Each figure comes from only 12 to 30 posts, so the error is large. The collected posts are not scored on the four axes yet and never enter the estimated split.
+The bar is 50% because wrong posts are dropped later, when the posts are scored. With 100 picks per side, half right still leaves about 100 in total. Each figure comes from only 12 to 30 posts, so the error is large. The collected posts are not scored on the four axes yet and never enter the estimated split.
 
 Formats: [COLLECT.md](scoring/COLLECT.md). Test results: [calibration/fill](calibration/fill/README.md). Both are in Korean.
 

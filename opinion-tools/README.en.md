@@ -144,7 +144,11 @@ $$
 (\hat a,\hat b) = \arg\min_{a,b} \sum_i \left(\mathrm{logit}(p_i) - \mathrm{logit}(\hat p_i)\right)^2 + \lambda\left(\lVert a\rVert^2+\lVert b\rVert^2\right)
 $$
 
-The variables are scaled before the penalty is applied. Posts say only a little about public opinion, so the penalty $\lambda$ shrinks the coefficients toward 0 and the estimates move toward 50%. There is no intercept, so swapping support and opposition turns the estimate into exactly $1-\hat p$.
+The variables are scaled before the penalty is applied. The main reason the estimates sit closer to 50% than the support rates do is not the penalty. Support rates in posts are only weakly related to polls (correlations of 0.24 to 0.43 by community), so the least-squares coefficients $a_c$ are small even with almost no penalty: 0.10, 0.16 and 0.01.
+
+The main job of the penalty $\lambda$ is to keep the coefficients stable. The three lean terms are all $x_i^\top w$ times a constant $v_c$, so they carry almost the same information, and without a penalty the coefficients $b_c$ swing widely. With almost no penalty ($\lambda=10^{-6}$) the mean error is similar, 15.2 points instead of 15.1. Estimates change by 1.8 points on average and by up to 12 points for a single issue.
+
+There is no intercept, so swapping support and opposition turns the estimate into exactly $1-\hat p$.
 
 **④ Cross-validate by cluster.** Similar issues form one cluster, for example the 6 issues about guns. $\lambda$ is the value with the smallest error when whole clusters are left out. To estimate a new issue, the clusters on the same topic are left out and $w$, $v$, $a$ and $b$ are learned again, so the code never sees the poll that would be the answer.
 

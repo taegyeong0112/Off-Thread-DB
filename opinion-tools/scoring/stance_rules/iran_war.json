@@ -1,0 +1,47 @@
+{
+ "issue": "iran_war",
+ "topic": "미국이 이란과 전쟁을 해야 하는가?",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran",
+  "war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "iran|iranian regime|mullahs + must be stopped|had to be stopped|finish the job|can't have a nuclear|cannot have a nuclear|regime change|deserved|bomb them|right to strike"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran",
+  "war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "no war with iran|no war on iran|stop the war on iran|stop the war with iran|end the war with iran|end the war on iran|no war in iran|hands off iran",
+  "iran war|war with iran|war on iran|war in iran|attack on iran + illegal|unnecessary|stupid|disaster|unjustified|war crime*|for israel|pointless|unprovoked"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "iraq|sanction*"
+ ],
+ "titles": {
+  "high": [
+   "war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|attack|invade|bomb|war|strike"
+  ],
+  "low": [
+   "war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "iraq|sanction*"
+  ],
+  "about": "war with iran|war on iran|iran war|attack iran|bomb iran|bombing iran|invade iran|strike iran|iran|iran*",
+  "exact": {
+   "war with iran": 1,
+   "war on iran": 1,
+   "iran war": 1,
+   "attack iran": 1,
+   "bomb iran": 1,
+   "bombing iran": 1,
+   "invade iran": 1,
+   "strike iran": 1,
+   "iran": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

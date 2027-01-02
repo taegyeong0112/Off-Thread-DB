@@ -1,0 +1,43 @@
+{
+ "issue": "immigration",
+ "topic": "불법 체류 이민자를 추방해야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "deport + them all|all illegals|every illegal|all illegal|illegals|illegal aliens|illegal immigrants|every single",
+  "illegals|illegal aliens|illegal immigrants + go home|have to go|must go|must leave|broke the law|should be deported|need to be deported|send them back|criminals"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant",
+  "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "abolish ice|no human is illegal|no one is illegal|stop the deportations|stop deportations|stop deporting|immigrants make america",
+  "undocumented|immigrants|dreamers + path to citizenship|amnesty|deserve|contribute|pay taxes|hard working|hardworking"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+ ],
+ "titles": {
+  "high": [
+   "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|deported|deport|deportation|deporting|punished|sent back|arrested"
+  ],
+  "low": [
+   "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|amnesty|citizenship|citizens|path|stay|licenses|benefits|accepted|welcome*"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+  ],
+  "about": "illegal immigrants|illegal aliens|undocumented immigrants|illegals|illegal immigration|illegal immigrant|immigrants*|aliens*|illegals*|immigration*|immigrant*",
+  "exact": {
+   "illegal immigrants": -1,
+   "illegal aliens": -1,
+   "undocumented immigrants": -1,
+   "illegals": -1,
+   "illegal immigration": -1,
+   "illegal immigrant": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

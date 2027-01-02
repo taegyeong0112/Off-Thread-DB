@@ -1,0 +1,39 @@
+{
+ "issue": "factory_farming",
+ "topic": "공장식 축산을 금지해야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + factory farming|factory farms|factory farm|factory-farming",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + factory farming|factory farms|factory farm|factory-farming",
+  "factory farming|factory farms|factory farm|factory-farming + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "factory farming|factory farms|factory farmed|factory farm + cruel*|horrific|horrible|evil|torture|disgusting|abomination|ban|end|suffering|hell|immoral|monstrous|atrocity|pandemic*|stop"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + factory farming|factory farms|factory farm|factory-farming",
+  "factory farming|factory farms|factory farm|factory-farming + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "factory farming|factory farms|industrial agriculture + necessary|affordable|cheap food|feeds the world|feed the world|efficient"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+ ],
+ "titles": {
+  "high": [
+   "factory farming|factory farms|factory farm|factory-farming + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|cruel|cruelty|torture"
+  ],
+  "low": [
+   "factory farming|factory farms|factory farm|factory-farming + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|feeds"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+  ],
+  "about": "factory farming|factory farms|factory farm|factory-farming|farming*|farms*|farm*|factory-farming*",
+  "exact": {
+   "factory farming": -1,
+   "factory farms": -1,
+   "factory farm": -1,
+   "factory-farming": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

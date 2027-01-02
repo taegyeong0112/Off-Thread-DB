@@ -1,0 +1,46 @@
+{
+ "issue": "school_funding",
+ "topic": "공립학교 예산을 늘려야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + public schools|school funding|education funding|education spending|teachers|education|public education|schools",
+  "public schools|school funding|education funding|education spending|teachers|education|public education|schools + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "fund public schools|fully fund public|fully fund our|fund our schools|pay teachers more|invest in public education|fund public education|increase school funding|teachers deserve more|schools are underfunded|public schools are underfunded|fully fund education|fully funded public schools|underfunded schools"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + public schools|school funding|education funding|education spending|teachers|education|public education|schools",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + public schools|school funding|education funding|education spending|teachers|education|public education|schools",
+  "public schools|school funding|education funding|education spending|teachers|education|public education|schools + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "more money|throwing money|spend more|spending more|increased funding|per pupil|per student|funding + schools|education + doesn't|won't|no improvement|not improve|never|worse results|failing|not the problem|wasted|administrators|isn't the",
+  "abolish the department of education|end the department of education|abolish public schools|abolish public education|end public schools|abolish government schools|defund public schools"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "guns|armed|pray*|religio*|sex|creation*|phones|uniform*|sports|arts|music|homework"
+ ],
+ "titles": {
+  "high": [
+   "public schools|school funding|education funding|education spending|teachers|education|public education|schools + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|funded|funding|money|paid more|raise|fund"
+  ],
+  "low": [
+   "public schools|school funding|education funding|education spending|teachers|education|public education|schools + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "guns|armed|pray*|religio*|sex|creation*|phones|uniform*|sports|arts|music|homework"
+  ],
+  "about": "public schools|school funding|education funding|education spending|teachers|education|public education|schools|schools*|funding*|spending*|teachers*|education*",
+  "exact": {
+   "public schools": 1,
+   "school funding": 1,
+   "education funding": 1,
+   "education spending": 1,
+   "teachers": 1,
+   "education": 1,
+   "public education": 1,
+   "schools": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

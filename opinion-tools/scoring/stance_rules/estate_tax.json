@@ -1,0 +1,43 @@
+{
+ "issue": "estate_tax",
+ "topic": "상속세를 두어야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance",
+  "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "estate tax|inheritance tax|inherited wealth|inheritance + raise|higher|aristocracy|dynast*|100%|fair|should be taxed|increase|strengthen|loophole*"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance",
+  "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "death tax|estate tax|inheritance tax|inheritance taxes + theft|double tax*|already taxed|taxed already|family farm*|abolish|repeal|unfair|immoral|eliminate|small business*|evil|end"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "real estate"
+ ],
+ "titles": {
+  "high": [
+   "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|higher|raise|tax|fair"
+  ],
+  "low": [
+   "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|repeal|repealed"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "real estate"
+  ],
+  "about": "estate tax|inheritance tax|death tax|estate taxes|inheritance taxes|inheritance|taxes*|inheritance*",
+  "exact": {
+   "estate tax": 1,
+   "inheritance tax": 1,
+   "death tax": 1,
+   "estate taxes": 1,
+   "inheritance taxes": 1,
+   "inheritance": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "issue": "death_penalty",
+ "topic": "사형 제도를 두어야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + death penalty|capital punishment",
+  "death penalty|capital punishment + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "murderers|killers|rapists|he|they + deserve* the death penalty|deserve* death"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + death penalty|capital punishment",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + death penalty|capital punishment",
+  "death penalty|capital punishment + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "death penalty|capital punishment + barbaric|state sanctioned murder|state-sanctioned murder|innocent people|doesn't deter|not a deterrent|no place|cruel"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+ ],
+ "titles": {
+  "high": [
+   "death penalty|capital punishment + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+  ],
+  "low": [
+   "death penalty|capital punishment + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|barbaric|cruel"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+  ],
+  "about": "death penalty|capital punishment|penalty*|punishment*",
+  "exact": {
+   "death penalty": 1,
+   "capital punishment": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

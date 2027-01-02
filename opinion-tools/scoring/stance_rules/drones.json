@@ -1,0 +1,42 @@
+{
+ "issue": "drones",
+ "topic": "미국이 군사용 드론을 써야 하는가?",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + drones|drone strikes|drone warfare|military drones|drone",
+  "drones|drone strikes|drone warfare|military drones|drone + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "drones|drone strikes + save lives|saves lives|fewer casualties|precise|effective|necessary|better than"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + drones|drone strikes|drone warfare|military drones|drone",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + drones|drone strikes|drone warfare|military drones|drone",
+  "drones|drone strikes|drone warfare|military drones|drone + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "drone strikes|drone strike|drone warfare|killer drones|drones + war crime*|innocent civilians|kill civilians|killed civilians|immoral|terror|murder|illegal|extrajudicial|children|assassinat*"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "delivery|ukraine*|russia*|hobby|police|jersey|amazon|light"
+ ],
+ "titles": {
+  "high": [
+   "drones|drone strikes|drone warfare|military drones|drone + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|effective|permitted"
+  ],
+  "low": [
+   "drones|drone strikes|drone warfare|military drones|drone + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "delivery|ukraine*|russia*|hobby|police|jersey|amazon|light"
+  ],
+  "about": "drones|drone strikes|drone warfare|military drones|drone|drones*|strikes*|warfare*|drone*",
+  "exact": {
+   "drones": 1,
+   "drone strikes": 1,
+   "drone warfare": 1,
+   "military drones": 1,
+   "drone": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

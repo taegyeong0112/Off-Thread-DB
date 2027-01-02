@@ -1,0 +1,41 @@
+{
+ "issue": "tariffs",
+ "topic": "수입품 관세를 올려야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + free trade|free-trade",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + free trade|free-trade",
+  "free trade|free-trade + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "tariffs + protect american|bring back|bring jobs|protect our|are good|level the playing|are working|necessary|leverage|i support|american jobs|american workers",
+  "free trade + destroyed|killed|hollowed|sold out|disaster|scam|shipped"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + free trade|free-trade",
+  "free trade|free-trade + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "tariffs + are a tax|is a tax|hurt|stupid|raise prices|higher prices|paid by|inflation|disaster|idiotic|illegal|killing|are taxes",
+  "free trade + good|benefits|prosperity|i support|makes us"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "zone|agreement with"
+ ],
+ "titles": {
+  "high": [
+   "free trade|free-trade + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "low": [
+   "free trade|free-trade + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "zone|agreement with"
+  ],
+  "about": "free trade|free-trade|trade*|free-trade*",
+  "exact": {
+   "free trade": -1,
+   "free-trade": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

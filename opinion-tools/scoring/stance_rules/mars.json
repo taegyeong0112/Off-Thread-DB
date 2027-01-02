@@ -1,0 +1,45 @@
+{
+ "issue": "mars",
+ "topic": "사람을 화성에 보내야 하는가? (우주 탐사)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space",
+  "mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "mars|space exploration|nasa|space + multi-planetary|multiplanetary|backup|survival|inspire*|worth it|our future|humanity needs|must explore|spinoff*|should go"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space",
+  "mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "mars|space exploration|colonizing mars|space colon*|nasa + waste|fix earth|stupid|pointless|uninhabitable|dead planet|problems here|vanity|fantasy|never going to|dumb|delusion*|feed*"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "bruno|snickers|candy|homosexual*|black|parking|living space|personal space|safe space*|veronica"
+ ],
+ "titles": {
+  "high": [
+   "mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|explore|colonize|go|funding|funded|fund|worth|invest|spending"
+  ],
+  "low": [
+   "mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|waste"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "bruno|snickers|candy|homosexual*|black|parking|living space|personal space|safe space*|veronica"
+  ],
+  "about": "mars|space exploration|colonize mars|nasa|space program|space travel|manned mission to mars|space|mars*|exploration*|nasa*|program*|travel*|space*",
+  "exact": {
+   "mars": 1,
+   "space exploration": 1,
+   "colonize mars": 1,
+   "nasa": 1,
+   "space program": 1,
+   "space travel": 1,
+   "manned mission to mars": 1,
+   "space": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

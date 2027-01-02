@@ -1,0 +1,43 @@
+{
+ "issue": "uniforms",
+ "topic": "학교 교복을 의무로 해야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + school uniforms|uniforms|uniform|school uniform|dress codes|dress code",
+  "school uniforms|uniforms|uniform|school uniform|dress codes|dress code + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "school uniform*|uniforms + reduce|equal*|less bullying|easier|saves|prevents|bullying|love|better"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + school uniforms|uniforms|uniform|school uniform|dress codes|dress code",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + school uniforms|uniforms|uniform|school uniform|dress codes|dress code",
+  "school uniforms|uniforms|uniform|school uniform|dress codes|dress code + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "school uniform*|uniforms|dress code* + individuality|self expression|self-expression|sexist|stupid|uncomfortable|expensive|control|conformity|hate"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "military|police|army|ice|nazi*|soldier*|officer*|agents"
+ ],
+ "titles": {
+  "high": [
+   "school uniforms|uniforms|uniform|school uniform|dress codes|dress code + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|mandatory|required|wear|compulsory|worn|necessary"
+  ],
+  "low": [
+   "school uniforms|uniforms|uniform|school uniform|dress codes|dress code + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|individuality|optional"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "military|police|army|ice|nazi*|soldier*|officer*|agents"
+  ],
+  "about": "school uniforms|uniforms|uniform|school uniform|dress codes|dress code|uniforms*|uniform*|codes*|code*",
+  "exact": {
+   "school uniforms": 1,
+   "uniforms": 1,
+   "uniform": 1,
+   "school uniform": 1,
+   "dress codes": 1,
+   "dress code": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "issue": "tax_cuts",
+ "topic": "세금을 줄여야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + taxes|income tax|income taxes|tax cuts|taxation",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + taxes|income tax|income taxes|tax cuts|taxation",
+  "taxes|income tax|income taxes|tax cuts|taxation + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "taxation is theft|taxes are theft|cut taxes|lower taxes|abolish the irs|abolish the income tax|end the income tax|abolish income tax|income tax is theft|taxed to death|taxes are too high|stop taxing"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + taxes|income tax|income taxes|tax cuts|taxation",
+  "taxes|income tax|income taxes|tax cuts|taxation + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "raise taxes|taxes are the price|i don't mind paying taxes|happy to pay taxes|happy to pay my taxes|gladly pay more|willing to pay more in taxes|tax cuts for the rich|tax cuts for billionaires|taxes pay for"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "rich|wealthy|church*|property tax|carbon|billionaires should|tariff*|cigarette*|soda|sales|estate|pet"
+ ],
+ "titles": {
+  "high": [
+   "taxes|income tax|income taxes|tax cuts|taxation + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|lower|lowered|theft|slavery|robbery"
+  ],
+  "low": [
+   "taxes|income tax|income taxes|tax cuts|taxation + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|higher|raise|raised|pay|necessary|needed"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "rich|wealthy|church*|property tax|carbon|billionaires should|tariff*|cigarette*|soda|sales|estate|pet"
+  ],
+  "about": "taxes|income tax|income taxes|tax cuts|taxation|taxes*|cuts*|taxation*",
+  "exact": {
+   "taxes": -1,
+   "income tax": -1,
+   "income taxes": -1,
+   "tax cuts": -1,
+   "taxation": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

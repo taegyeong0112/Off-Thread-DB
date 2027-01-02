@@ -1,0 +1,42 @@
+{
+ "issue": "torture",
+ "topic": "고문을 허용할 수 있는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + torture|waterboarding|torturing|enhanced interrogation|torturing terrorists",
+  "torture|waterboarding|torturing|enhanced interrogation|torturing terrorists + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "torture|waterboarding|enhanced interrogation + works|saved lives|saves lives|necessary|justified|terrorists deserve"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + torture|waterboarding|torturing|enhanced interrogation|torturing terrorists",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + torture|waterboarding|torturing|enhanced interrogation|torturing terrorists",
+  "torture|waterboarding|torturing|enhanced interrogation|torturing terrorists + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "torture + is wrong|never justified|doesn't work|does not work|war crime|is illegal|immoral|is never|is evil|inhumane|barbaric"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "animal*|music|bull*|cat*|dog*|book*"
+ ],
+ "titles": {
+  "high": [
+   "torture|waterboarding|torturing|enhanced interrogation|torturing terrorists + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|effective|works"
+  ],
+  "low": [
+   "torture|waterboarding|torturing|enhanced interrogation|torturing terrorists + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|never"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "animal*|music|bull*|cat*|dog*|book*"
+  ],
+  "about": "torture|waterboarding|torturing|enhanced interrogation|torturing terrorists|torture*|waterboarding*|torturing*|interrogation*|terrorists*",
+  "exact": {
+   "torture": 1,
+   "waterboarding": 1,
+   "torturing": 1,
+   "enhanced interrogation": 1,
+   "torturing terrorists": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "issue": "military_spending",
+ "topic": "군사비를 줄여야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + military spending|defense spending|military budget|defense budget|pentagon budget",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + military spending|defense spending|military budget|defense budget|pentagon budget",
+  "military spending|defense spending|military budget|defense budget|pentagon budget + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "cut|slash|reduce|defund + military spending|the military budget|defense spending|the pentagon|the defense budget|military budget",
+  "military budget|defense budget|pentagon|military spending|war machine + bloated|waste|obscene|too much|instead of|could pay for|healthcare"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + military spending|defense spending|military budget|defense budget|pentagon budget",
+  "military spending|defense spending|military budget|defense budget|pentagon budget + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "military|defense + underfunded|need more funding|increase defense spending|increase military spending|spend more on defense|rebuild our military|peace through strength"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "europe*|nato|germany"
+ ],
+ "titles": {
+  "high": [
+   "military spending|defense spending|military budget|defense budget|pentagon budget + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|slash|lowered|lower|too high|too much"
+  ],
+  "low": [
+   "military spending|defense spending|military budget|defense budget|pentagon budget + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|raise|raised|maintain"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "europe*|nato|germany"
+  ],
+  "about": "military spending|defense spending|military budget|defense budget|pentagon budget|spending*|budget*",
+  "exact": {
+   "military spending": -1,
+   "defense spending": -1,
+   "military budget": -1,
+   "defense budget": -1,
+   "pentagon budget": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

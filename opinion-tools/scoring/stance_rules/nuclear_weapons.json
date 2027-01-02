@@ -1,0 +1,41 @@
+{
+ "issue": "nuclear_weapons",
+ "topic": "미국이 핵무기를 계속 가져야 하는가?",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + nuclear weapons|nukes|nuclear arsenal|nuclear weapon",
+  "nuclear weapons|nukes|nuclear arsenal|nuclear weapon + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "nuclear weapons|nukes|nuclear deterrence|nuclear deterrent + kept the peace|keep the peace|prevented|necessary|deterrence works"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + nuclear weapons|nukes|nuclear arsenal|nuclear weapon",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + nuclear weapons|nukes|nuclear arsenal|nuclear weapon",
+  "nuclear weapons|nukes|nuclear arsenal|nuclear weapon + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "abolish nuclear weapons|ban nuclear weapons|nuclear disarmament|eliminate nuclear weapons|get rid of nuclear weapons|rid of all nukes|no one should have nuclear|nobody should have nuclear"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "iran|north korea|israel"
+ ],
+ "titles": {
+  "high": [
+   "nuclear weapons|nukes|nuclear arsenal|nuclear weapon + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+  ],
+  "low": [
+   "nuclear weapons|nukes|nuclear arsenal|nuclear weapon + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|disarm|disarmament|dismantle"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "iran|north korea|israel"
+  ],
+  "about": "nuclear weapons|nukes|nuclear arsenal|nuclear weapon|weapons*|nukes*|arsenal*|weapon*",
+  "exact": {
+   "nuclear weapons": 1,
+   "nukes": 1,
+   "nuclear arsenal": 1,
+   "nuclear weapon": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

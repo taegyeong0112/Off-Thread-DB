@@ -1,0 +1,42 @@
+{
+ "issue": "fast_food",
+ "topic": "패스트푸드를 금지하거나 규제해야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + fast food|junk food|soda|sugary drinks|fast food restaurants",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + fast food|junk food|soda|sugary drinks|fast food restaurants",
+  "fast food|junk food|soda|sugary drinks|fast food restaurants + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "junk food|fast food|soda|sugary drinks + tax|poison|should be taxed|should be banned|regulate|off snap|from snap"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + fast food|junk food|soda|sugary drinks|fast food restaurants",
+  "fast food|junk food|soda|sugary drinks|fast food restaurants + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "let people eat|eat what they want|eat what i want|personal responsibility + fast food|junk food|soda|food"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "minimum|wage*|workers"
+ ],
+ "titles": {
+  "high": [
+   "fast food|junk food|soda|sugary drinks|fast food restaurants + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|regulated|taxed|tax|restricted"
+  ],
+  "low": [
+   "fast food|junk food|soda|sugary drinks|fast food restaurants + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "minimum|wage*|workers"
+  ],
+  "about": "fast food|junk food|soda|sugary drinks|fast food restaurants|food*|soda*|drinks*|restaurants*",
+  "exact": {
+   "fast food": -1,
+   "junk food": -1,
+   "soda": -1,
+   "sugary drinks": -1,
+   "fast food restaurants": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

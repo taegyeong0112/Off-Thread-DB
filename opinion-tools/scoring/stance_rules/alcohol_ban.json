@@ -1,0 +1,41 @@
+{
+ "issue": "alcohol_ban",
+ "topic": "술을 금지해야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "alcohol|drinking alcohol|alcoholic beverages|liquor + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "alcohol + poison|destroys|kills|ruins|evil|worst drug|most dangerous drug"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + alcohol|drinking alcohol|alcoholic beverages|liquor",
+  "alcohol|drinking alcohol|alcoholic beverages|liquor + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "prohibition + didn't work|failed|failure|doesn't work|never works + alcohol|booze"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "age|21|18|marijuana|weed|cannabis|teen*|minors"
+ ],
+ "titles": {
+  "high": [
+   "alcohol|drinking alcohol|alcoholic beverages|liquor + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "low": [
+   "alcohol|drinking alcohol|alcoholic beverages|liquor + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "age|21|18|marijuana|weed|cannabis|teen*|minors"
+  ],
+  "about": "alcohol|drinking alcohol|alcoholic beverages|liquor|alcohol*|beverages*|liquor*",
+  "exact": {
+   "alcohol": -1,
+   "drinking alcohol": -1,
+   "alcoholic beverages": -1,
+   "liquor": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

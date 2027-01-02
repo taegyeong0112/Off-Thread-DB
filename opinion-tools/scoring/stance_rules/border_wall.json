@@ -1,0 +1,43 @@
+{
+ "issue": "border_wall",
+ "topic": "국경 장벽을 지어야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + border wall|a wall|the wall|border fence|wall|wall on the border",
+  "border wall|a wall|the wall|border fence|wall|wall on the border + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "build the wall|build that wall|finish the wall|finish building the wall|secure the border|secure our border*|close the border|walls work|we need the wall|we need a wall"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + border wall|a wall|the wall|border fence|wall|wall on the border",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + border wall|a wall|the wall|border fence|wall|wall on the border",
+  "border wall|a wall|the wall|border fence|wall|wall on the border + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "border wall|the wall|trump's wall|wall on the border + waste|stupid|useless|doesn't work|won't work|racist|environmental|ineffective|ladder*|vanity|didn't pay|mexico pay|wildlife"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "wall street|berlin|paper wall|firewall|facebook|great wall|china|off the wall|paywall|sea wall|street"
+ ],
+ "titles": {
+  "high": [
+   "border wall|a wall|the wall|border fence|wall|wall on the border + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|build|built|finish|effective|secure"
+  ],
+  "low": [
+   "border wall|a wall|the wall|border fence|wall|wall on the border + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|racist|waste"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "wall street|berlin|paper wall|firewall|facebook|great wall|china|off the wall|paywall|sea wall|street"
+  ],
+  "about": "border wall|a wall|the wall|border fence|wall|wall on the border|wall*|fence*|border*",
+  "exact": {
+   "border wall": 1,
+   "a wall": 1,
+   "the wall": 1,
+   "border fence": 1,
+   "wall": 1,
+   "wall on the border": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

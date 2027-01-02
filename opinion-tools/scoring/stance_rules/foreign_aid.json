@@ -1,0 +1,44 @@
+{
+ "issue": "foreign_aid",
+ "topic": "해외 원조를 늘리거나 유지해야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid",
+  "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "usaid|foreign aid + saves lives|saved lives|saved millions|restore|soft power|less than 1%|less than one percent|people will die|children will die|have died|small fraction|millions of lives|worth"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid",
+  "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "stop sending money overseas|stop sending our money|no more foreign aid|end foreign aid|end all foreign aid|stop foreign aid|cut foreign aid|abolish foreign aid|stop all foreign aid",
+  "usaid|foreign aid + waste*|slush fund|corrupt*|scam|fraud|unconstitutional|take care of our own|our own people first|poor people in rich|dictators|money laundering"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "financial aid|first aid|legal aid|hearing|band aid|drink*|medical aid|visual|student aid|israel"
+ ],
+ "titles": {
+  "high": [
+   "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|help|give|provide"
+  ],
+  "low": [
+   "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|aid + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|helping"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "financial aid|first aid|legal aid|hearing|band aid|drink*|medical aid|visual|student aid|israel"
+  ],
+  "about": "foreign aid|usaid|aid to other countries|aid to foreign countries|help other countries|helping other countries|usaid*|countries*",
+  "exact": {
+   "foreign aid": 1,
+   "usaid": 1,
+   "aid to other countries": 1,
+   "aid to foreign countries": 1,
+   "help other countries": 1,
+   "helping other countries": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

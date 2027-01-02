@@ -1,0 +1,42 @@
+{
+ "issue": "all_drugs",
+ "topic": "모든 마약을 합법화해야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + drugs|all drugs|hard drugs|drug use",
+  "drugs|all drugs|hard drugs|drug use + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "legalize|decriminalize + all drugs|drugs|hard drugs|cocaine|heroin",
+  "end the war on drugs|drug war is a failure|war on drugs has failed|war on drugs is a failure|end the drug war"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + drugs|all drugs|hard drugs|drug use",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + drugs|all drugs|hard drugs|drug use",
+  "drugs|all drugs|hard drugs|drug use + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "legalizing|legalizing all|decriminalizing|decriminalization + drugs|hard drugs|fentanyl|drug use + disaster|failed|mistake|failure|bad idea"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "marijuana|weed|cannabis|prescription|drug test*|drug prices"
+ ],
+ "titles": {
+  "high": [
+   "drugs|all drugs|hard drugs|drug use + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|legalization|decriminalized|decriminalize"
+  ],
+  "low": [
+   "drugs|all drugs|hard drugs|drug use + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "marijuana|weed|cannabis|prescription|drug test*|drug prices"
+  ],
+  "about": "drugs|all drugs|hard drugs|drug use|drugs*",
+  "exact": {
+   "drugs": 1,
+   "all drugs": 1,
+   "hard drugs": 1,
+   "drug use": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

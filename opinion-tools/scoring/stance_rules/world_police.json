@@ -1,0 +1,51 @@
+{
+ "issue": "world_police",
+ "topic": "미국이 세계 경찰 노릇을 해야 하는가?",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention",
+  "world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "america|the us|united states|american leadership + must lead|keeps the peace|keep the peace|if we don't|leader of the free world|vacuum|stabilizes"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention",
+  "world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "world police|world's police|world's policeman|police the world|policing the world|policemen of the world|global policeman|police of the world + stop|not|tired|shouldn't|enough|aren't|end|no longer|isn't|don't",
+  "stop meddling|stop interfering|mind our own business|bring our troops home|bring the troops home|end foreign wars|no more foreign wars"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "movie",
+  "stop being|no longer"
+ ],
+ "titles": {
+  "high": [
+   "world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|be|responsibility|duty|intervene"
+  ],
+  "low": [
+   "world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "movie",
+   "stop being|no longer"
+  ],
+  "about": "world police|police of the world|world's police|world's policeman|police force of the world|world policeman|police the world|global policeman|policing the world|interventionism|military intervention|police*|world*|policeman*|interventionism*|intervention*",
+  "exact": {
+   "world police": 1,
+   "police of the world": 1,
+   "world's police": 1,
+   "world's policeman": 1,
+   "police force of the world": 1,
+   "world policeman": 1,
+   "police the world": 1,
+   "global policeman": 1,
+   "policing the world": 1,
+   "interventionism": 1,
+   "military intervention": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

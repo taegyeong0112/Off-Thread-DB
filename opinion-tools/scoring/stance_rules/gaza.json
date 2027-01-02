@@ -1,0 +1,42 @@
+{
+ "issue": "gaza",
+ "topic": "미국이 이스라엘을 지원해야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + israel|aid to israel|support israel|support for israel|supporting israel",
+  "israel|aid to israel|support israel|support for israel|supporting israel + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "i stand with israel|stand with israel|i support israel|israel has the right to defend|israel has a right to defend|israel has every right|israel is our ally|israel is our greatest ally|am yisrael chai|pro-israel and"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + israel|aid to israel|support israel|support for israel|supporting israel",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + israel|aid to israel|support israel|support for israel|supporting israel",
+  "israel|aid to israel|support israel|support for israel|supporting israel + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "stop arming israel|stop funding israel|end aid to israel|no more aid to israel|not another penny for israel|arms embargo|stop sending money to israel|stop sending weapons to israel|no more weapons to israel|cut off israel|end all aid to israel|defund israel|free palestine"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "muslim*|jews|jewish|hitler|music|nazi*"
+ ],
+ "titles": {
+  "high": [
+   "israel|aid to israel|support israel|support for israel|supporting israel + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|ally|aid|defend|defended"
+  ],
+  "low": [
+   "israel|aid to israel|support israel|support for israel|supporting israel + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|sanction|sanctioned|boycott|genocide|occupation|funding|apartheid"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "muslim*|jews|jewish|hitler|music|nazi*"
+  ],
+  "about": "israel|aid to israel|support israel|support for israel|supporting israel|israel*",
+  "exact": {
+   "israel": 1,
+   "aid to israel": 1,
+   "support israel": 1,
+   "support for israel": 1,
+   "supporting israel": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

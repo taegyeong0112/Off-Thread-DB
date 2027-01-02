@@ -1,0 +1,42 @@
+{
+ "issue": "mandatory_school",
+ "topic": "학교 교육을 의무로 해야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + high school|school attendance|compulsory education|compulsory schooling|school",
+  "high school|school attendance|compulsory education|compulsory schooling|school + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "school|education + should be mandatory|should be compulsory|should be required"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + high school|school attendance|compulsory education|compulsory schooling|school",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + high school|school attendance|compulsory education|compulsory schooling|school",
+  "high school|school attendance|compulsory education|compulsory schooling|school + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "compulsory|mandatory|forced + schooling|school attendance|education + abolish|end|prison|wrong|immoral|indoctrination|tyranny"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "uniform*|class*|community service|military|vaccin*|pray*|religio*|lunch*|sports|gym|p.e|pe|physical|language*|art|music|drug*|sex|pledge|year|test*|service|math|science|financ*|college|later|start*|hours|private|home*|phone*"
+ ],
+ "titles": {
+  "high": [
+   "high school|school attendance|compulsory education|compulsory schooling|school + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|mandatory|compulsory|required|forced"
+  ],
+  "low": [
+   "high school|school attendance|compulsory education|compulsory schooling|school + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|optional|voluntary"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "uniform*|class*|community service|military|vaccin*|pray*|religio*|lunch*|sports|gym|p.e|pe|physical|language*|art|music|drug*|sex|pledge|year|test*|service|math|science|financ*|college|later|start*|hours|private|home*|phone*"
+  ],
+  "about": "high school|school attendance|compulsory education|compulsory schooling|school|school*|attendance*|education*|schooling*",
+  "exact": {
+   "high school": 1,
+   "school attendance": 1,
+   "compulsory education": 1,
+   "compulsory schooling": 1,
+   "school": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

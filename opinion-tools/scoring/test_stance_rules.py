@@ -22,6 +22,13 @@ def test_bad_rules():
     assert sr.read_draft('답: {"high": ["a"], "low": ["b"]}', 'x', 't')['drop'] == [] and sr.load('없는 안건') is None
 
 
+def test_made_rules():
+    """make_rules.py 표와 저장된 규칙 파일이 같은가"""
+    import make_rules as m, inspect
+    for k in m.ISSUES:
+        r = sr.load(k); assert r['issue'] == k and r['high'] and r['low'] and r['topic'] == m.ISSUES[k][0], k
+
+
 def test_files():
     for p in glob.glob(os.path.join(sr.FOLDER, '*.json')): r = sr.load(os.path.basename(p)[:-5]); assert r['issue'] == os.path.basename(p)[:-5] and r['topic']
 

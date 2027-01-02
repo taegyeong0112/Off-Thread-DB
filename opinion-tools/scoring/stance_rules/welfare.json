@@ -1,0 +1,44 @@
+{
+ "issue": "welfare",
+ "topic": "복지를 늘리거나 유지해야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "welfare|food stamps|snap|safety net + helps|feeds|feed|lifeline|protect|expand|lifts|need it|saved|survive|children"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare",
+  "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "welfare|food stamps|snap + lazy|abuse*|leech*|fraud|freeloaders|dependency|get a job|end|abolish|cheats|queens|moochers|work for it|handouts"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "animal*|corporate|child welfare"
+ ],
+ "titles": {
+  "high": [
+   "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|help"
+  ],
+  "low": [
+   "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|drug|lazy|reform|limited"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "animal*|corporate|child welfare"
+  ],
+  "about": "welfare|welfare programs|food stamps|social programs|snap|welfare system|social welfare|welfare*|programs*|stamps*|snap*|system*",
+  "exact": {
+   "welfare": 1,
+   "welfare programs": 1,
+   "food stamps": 1,
+   "social programs": 1,
+   "snap": 1,
+   "welfare system": 1,
+   "social welfare": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

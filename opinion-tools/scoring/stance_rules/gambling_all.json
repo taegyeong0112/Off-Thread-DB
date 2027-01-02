@@ -1,0 +1,41 @@
+{
+ "issue": "gambling_all",
+ "topic": "도박을 합법으로 두어야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + gambling|online gambling|sports betting|sports gambling|casinos|casino",
+  "gambling|online gambling|sports betting|sports gambling|casinos|casino + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "gambling|sports betting|casinos + should be legal|legalize|personal choice|adults should be|their own money|freedom"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + gambling|online gambling|sports betting|sports gambling|casinos|casino",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + gambling|online gambling|sports betting|sports gambling|casinos|casino",
+  "gambling|online gambling|sports betting|sports gambling|casinos|casino + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "gambling|sports betting|casinos|betting apps + should be illegal|should be banned|predatory|ruin*|destroy*|parasit*|scourge|ban|cancer|evil|addict*|outlaw"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+ ],
+ "titles": {
+  "high": [
+   "gambling|online gambling|sports betting|sports gambling|casinos|casino + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+  ],
+  "low": [
+   "gambling|online gambling|sports betting|sports gambling|casinos|casino + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+  ],
+  "about": "gambling|online gambling|sports betting|sports gambling|casinos|casino|gambling*|betting*|casinos*|casino*",
+  "exact": {
+   "gambling": 1,
+   "online gambling": 1,
+   "sports betting": 1,
+   "sports gambling": 1,
+   "casinos": 1,
+   "casino": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

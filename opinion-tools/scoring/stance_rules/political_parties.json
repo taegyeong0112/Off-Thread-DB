@@ -1,0 +1,41 @@
+{
+ "issue": "political_parties",
+ "topic": "정당 제도를 없애야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + political parties|two party system|two-party system|party system",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + political parties|two party system|two-party system|party system",
+  "political parties|two party system|two-party system|party system + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "abolish|end|eliminate|get rid of|ban|outlaw + political parties|the two party|the two-party|party system",
+  "washington + warned + parties|factions",
+  "two party system|two-party system + broken|is the problem|failed|destroying|corrupt|sucks"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + political parties|two party system|two-party system|party system",
+  "political parties|two party system|two-party system|party system + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "political parties + are necessary|are inevitable|are essential|are useful"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+ ],
+ "titles": {
+  "high": [
+   "political parties|two party system|two-party system|party system + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful"
+  ],
+  "low": [
+   "political parties|two party system|two-party system|party system + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+  ],
+  "about": "political parties|two party system|two-party system|party system|parties*|system*",
+  "exact": {
+   "political parties": -1,
+   "two party system": -1,
+   "two-party system": -1,
+   "party system": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

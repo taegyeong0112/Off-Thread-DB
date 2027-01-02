@@ -1,0 +1,41 @@
+{
+ "issue": "hunting",
+ "topic": "사냥을 허용해야 하는가? (미국)",
+ "high": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + hunting|trophy hunting|animal hunting|sport hunting",
+  "hunting|trophy hunting|animal hunting|sport hunting + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "hunting + conservation|population control|ethical|feeds|feed my family|food|love|overpopulation|tradition"
+ ],
+ "low": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + hunting|trophy hunting|animal hunting|sport hunting",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + hunting|trophy hunting|animal hunting|sport hunting",
+  "hunting|trophy hunting|animal hunting|sport hunting + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "trophy hunting|hunting|hunters + cruel|barbaric|disgusting|should be banned|cowards|cowardly|sick|ban|murder|evil"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent",
+  "witch*|job|house|bargain|ghost|treasure|nazi*|ice|immigrants|seal|bounty|headhunt*"
+ ],
+ "titles": {
+  "high": [
+   "hunting|trophy hunting|animal hunting|sport hunting + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|ethical"
+  ],
+  "low": [
+   "hunting|trophy hunting|animal hunting|sport hunting + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|cruel"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only",
+   "witch*|job|house|bargain|ghost|treasure|nazi*|ice|immigrants|seal|bounty|headhunt*"
+  ],
+  "about": "hunting|trophy hunting|animal hunting|sport hunting|hunting*",
+  "exact": {
+   "hunting": 1,
+   "trophy hunting": 1,
+   "animal hunting": 1,
+   "sport hunting": 1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

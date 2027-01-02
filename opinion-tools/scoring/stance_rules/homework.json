@@ -1,0 +1,37 @@
+{
+ "issue": "homework",
+ "topic": "학교 숙제를 없애야 하는가? (미국)",
+ "high": [
+  "i|we + oppose|hate|despise|can't support|don't support|do not support|am against|i'm against + homework|home work",
+  "should|must|need to|please|let's|just|time to + ban|abolish|outlaw|eliminate|get rid of|end|prohibit + homework|home work",
+  "homework|home work + should be illegal|should be banned|should be abolished|should be outlawed|should not exist|shouldn't exist|should not be allowed|shouldn't be allowed",
+  "homework + is useless|is pointless|is stupid|waste of time|busywork|too much|busy work|no benefit|should be abolished"
+ ],
+ "low": [
+  "i|we|we'd + support|favor|favour|approve of|believe in + homework|home work",
+  "homework|home work + should be legal|should be allowed|should exist|should stay legal|should remain legal|should be protected",
+  "homework + reinforces|teaches responsibility|is important|is necessary|practice|helps students"
+ ],
+ "drop": [
+  "saying|will tell you|tell me|claim*|argument*|republicans|conservatives|liberals|democrats|if you want|if they|supposedly|sarcasm|lol|wants to|want to|according to|poll|percent"
+ ],
+ "titles": {
+  "high": [
+   "homework|home work + banned|ban|banning|illegal|abolished|abolish|abolition|eliminated|eliminate|removed|outlawed|outlaw|stopped|stop|end|ended|prohibited|prohibit|wrong|immoral|evil|bad|rid|gone|outdated|unjust|reduce|reduced|cut|decrease|decreased|less|harmful|pointless|waste|useless"
+  ],
+  "low": [
+   "homework|home work + legal|legalized|legalised|legalize|legalise|allowed|allow|permitted|permissible|kept|keep|exist|continue|justified|acceptable|moral|necessary|needed|good|beneficial|support|have|used|increase|increased|expand|more|important|helpful|helps|assigned|essential"
+  ],
+  "drop": [
+   "not|never|no|don't|doesn't|shouldn't|isn't|can't|against|why|or|vs|how|what|which|who|when|unjustified|without|only"
+  ],
+  "about": "homework|home work|homework*|work*",
+  "exact": {
+   "homework": -1,
+   "home work": -1
+  },
+  "skip": [
+   "not sure|undecided|both sides|playing"
+  ]
+ }
+}

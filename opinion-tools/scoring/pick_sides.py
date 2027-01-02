@@ -62,7 +62,7 @@ def gate(R):
 def _scan(job):
     path, community, R, span = job; K = {k: keys(r) for k, r in R.items()}; G = gate(R); out = []
     for p in posts(path, community, G, span):
-        t = p['own'].lower().replace('’', "'"); near = [k for k in sorted(G(t)) if maybe(t, K[k])]
+        t = p['own'].lower().replace('’', "'"); near = sorted(G(t))
         if not near or HARM.search(p['text']): continue
         for k in near:
             s = sr.side(p['own'], R[k])
@@ -81,7 +81,7 @@ def sided(path, community, R):
         t = clean(r['text']); W = sr.words(t)
         if not LENGTH[0] <= len(t) <= LENGTH[1] or HARM.search(t) or TALK.search(t): continue
         for k, v in way[h].items():
-            agree = r['own_stance'] or {'yes': 'support', 'no': 'oppose'}.get(W[0])
+            agree = r['own_stance'] or {'yes': 'support', 'no': 'oppose'}.get(W[0] if W else '')
             if not agree: continue
             s = v * (1 if agree == 'support' else -1)
             if sr.hit(W, T[k]['about']) and not any(sr.hit(W, x) for x in T[k].get('skip', ())) and sr.side(t, R[k]) != -s: yield k, dict(id=str(r['uid']), text=t, context=h, year=r['year'], community=community, author=r['author_no'], thread=r['context_id'], source=dict(name=r['name'], url=r['url'], license=r['license']), side=s, by='own_side', rule=None)

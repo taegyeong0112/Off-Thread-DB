@@ -43,12 +43,29 @@ def words(text): return re.findall(r"[a-z0-9]+(?:['-][a-z0-9]+)*", text.lower().
 def _same(w, want): return w.startswith(want[:-1]) if want[-1] == '*' else w == want
 
 
-def _at(W, part): return [(i, i + len(p)) for p in part for i in range(len(W) - len(p) + 1) if all(_same(a, b) for a, b in zip(W[i:], p))]
+def _where(W):
+    """낱말 → 나온 자리들. 글마다 한 번만 만든다"""
+    at = {}
+    for i, w in enumerate(W): at.setdefault(w, []).append(i)
+    return at
 
 
-def hit(W, rule):
+def _at(W, part, at):
+    out = []
+    for p in part:
+        start = at.get(p[0], ()) if p[0][-1] != '*' else [i for w, v in at.items() if w.startswith(p[0][:-1]) for i in v]
+        out += [(i, i + len(p)) for i in start if i + len(p) <= len(W) and all(_same(a, b) for a, b in zip(W[i + 1:], p[1:]))]
+    return out
+
+
+def hit(W, rule, at=None):
     """규칙에 맞는 자리가 있는가. 첫 부분이 나온 곳 둘레에서 나머지를 찾는다."""
-    first, *rest = [_at(W, p) for p in _parts(rule)]
+    at = at or _where(W); found = []
+    for p in _parts(rule):
+        x = _at(W, p, at)
+        if not x: return False
+        found.append(x)
+    first, *rest = found
     for a, b in first:
         near = [[x for x in r if x[1] <= a + GAP + (b - a) and x[0] >= b - GAP - (b - a) and (x[1] <= a or x[0] >= b)] for r in rest]
         start = min([a] + [min(r)[0] for r in near if r])
@@ -58,7 +75,7 @@ def hit(W, rule):
 
 def side(text, rules):
     """1 찬성 쪽(high), -1 반대 쪽(low), 0 모름"""
-    W = words(text); any_ = lambda k: any(hit(W, x) for x in rules.get(k, ()))
+    W = words(text); at = _where(W); any_ = lambda k: any(hit(W, x, at) for x in rules.get(k, ()))
     return 0 if any_('drop') else int(any_('high')) - int(any_('low'))
 
 

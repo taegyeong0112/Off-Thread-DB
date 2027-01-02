@@ -22,6 +22,14 @@ def test_bad_rules():
     assert sr.read_draft('답: {"high": ["a"], "low": ["b"]}', 'x', 't')['drop'] == [] and sr.load('없는 안건') is None
 
 
+def test_order():
+    """'>'는 순서와 거리를 본다"""
+    R = dict(high=['should > ban > hunting'], low=['hunting > is fine'])
+    assert sr.side('We should ban all hunting', R) == 1 and sr.side('a hunting ban should fail', R) == 0
+    assert sr.side('hunting, as far as I know, is fine', R) == 0 and sr.side('hunting is fine', R) == -1
+    assert sr.side('we should not ban hunting', R) == 0
+
+
 def test_made_rules():
     """make_rules.py 표와 저장된 규칙 파일이 같은가"""
     import make_rules as m, inspect

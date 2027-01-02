@@ -100,6 +100,7 @@ def measure(rules, known):
 def draft_prompt(topic, low, high):
     return ('미국 커뮤니티의 영어 글에서 아래 안건의 찬성 글과 반대 글을 단어 조합으로 골라낼 규칙을 쓴다.\n\n안건: %s\nhigh = %s\nlow = %s\n\n'
             "- 규칙 한 줄은 '+'로 나눈 부분이 모두 %d단어 안에 있으면 맞는다. 순서는 상관없다. '|'는 이 가운데 하나, '*'는 뒤에 무엇이 붙어도 된다.\n"
+            "- '>'로 나누면 이 순서로 바로 이어져야 맞는다. 안건 이름이 흔한 말이면 '>'를 쓴다.\n"
             '- 그쪽 사람만 쓰는 표현을 쓴다. 안건 이름처럼 양쪽이 다 쓰는 말만으로 규칙을 만들지 않는다. 한쪽에 5~15줄.\n'
             '- drop에는 안건과 상관없는 글이 자주 걸리게 하는 말을 적는다. 없으면 [].\n'
             'JSON 객체만 답한다. 예: {"high": ["ban + assault weapon*|ar-15*"], "low": ["shall not be infringed"], "drop": []}') % (topic, high, low, GAP)
